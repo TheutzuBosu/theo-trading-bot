@@ -229,55 +229,60 @@
   },
   "spy_start_price": 767.64,
   "weekend_briefing": {
-    "updated_at": "2026-11-22T22:59:43.296289+00:00",
-    "period": "23 - 27 Noiembrie 2026",
-    "executive_summary_ro": "Performanța recentă a botului Theo arată un win rate fragil de 36.0%, compensat însă de un PnL total pozitiv de +16.42 $, susținut de o gestionare strictă a riscului. Tensiunile geopolitice din Orientul Mijlociu și riscurile macroeconomice impun o prudență extremă în sesiunea care urmează. Vom evita intrările impulsive pe baza știrilor de moment și ne vom concentra pe validarea tehnică riguroasă înainte de fiecare poziție.",
+    "updated_at": "2026-11-29T23:32:16.363221+00:00",
+    "period": "30 Noiembrie - 4 Decembrie 2026",
+    "executive_summary_ro": "Performanța recentă arată un win rate scăzut de 37.2%, dar un PnL total pozitiv (+16.04 $), ceea ce indică o bună gestionare a riscului și un raport favorabil risc-recompensă prin tăierea rapidă a pierderilor. Tensiunile geopolitice din Orientul Mijlociu și impasul OPEC+ aduc volatilitate ridicată, necesitând o vigilență sporită în piețe. Ne vom concentra pe evitarea capcanelor de preț generate de entuziasmul din pre-market și pe valorificarea oportunităților pe acțiuni cu raportări financiare.",
     "weekly_performance": {
-      "total_trades": 89,
-      "win_rate_pct": 36.0,
-      "total_pnl": 16.42,
+      "total_trades": 113,
+      "win_rate_pct": 37.2,
+      "total_pnl": 16.04,
       "best_trade": "SDS (LONG) +6.60 $",
       "worst_trade": "QID (LONG) -1.31 $"
     },
     "lessons_learned": [
-      "Evităm cumpărările bazate exclusiv pe entuziasmul din pre-market sau pe știri de ultimă oră, acestea generând frecvent capcane de preț și stop-loss-uri imediate.",
-      "Menținem disciplina riscului: chiar și atunci când o poziție se întoarce după un avans inițial favorabil, stop-loss-ul bine plasat limitează pierderea la niveluri controlate.",
-      "Validează impulsul tehnic real înainte de intrare, filtrând zgomotul generat de optimismul post-câștiguri sau știrile externe."
+      "Evităm cumpărarea pe impulsul de moment generat de știri bune în pre-market, deoarece acestea se dovedesc adesea capcane de preț care declanșează imediat stop-loss-ul.",
+      "Menținem disciplina strictă a riscului prin menținerea pierderilor sub control (sub 1R), profitând de câștigurile asigurate prin mize mici corect gestionate.",
+      "Filtrăm mai atent falsul impuls din pre-market pentru a nu intra în poziții direct înainte ca prețul să se întoarcă împotriva noastră."
     ],
-    "macro_outlook_ro": "Contextul macro este dominat de escaladarea conflictelor din Orientul Mijlociu (atacuri în regiunea Golfului și rafinării saudite) și de avertismentele oficiale privind vulnerabilitățile tehnologice. Piețele equity (SPY și QQQ) rămân sensibile la aceste știri geopolitice și la presiunile inflaționiste persistente, sugerând o volatilitate ridicată și o tendință de precauție din partea investitorilor.",
+    "macro_outlook_ro": "Contextul macro este dominat de tensiunile geopolitice din Orientul Mijlociu (atacuri Houthi, decizii OPEC+) și de optimismul generat de raliul recent de vineri care a ridicat și Nvidia. SPY și QQQ se află într-un punct de cotitură tehnic, fiind vulnerabile la știri externe bruște, dar oferind în același timp oportunități de swing trading pe volatilitate ridicată.",
     "key_events": [
       {
         "day": "Luni",
-        "event": "Raportări financiare companii listate (A, AAPI, ABIT, etc.) și evaluarea impactului geopolitic asupra pieței energetice",
-        "impact": "HIGH"
-      },
-      {
-        "day": "Marți",
-        "event": "Monitorizarea fluxurilor de știri macroeconomice și a tensiunilor din Orientul Mijlociu",
+        "event": "Raportări financiare multiple (BOSC, CANG, GORO)",
         "impact": "MEDIUM"
       },
       {
         "day": "Miercuri",
-        "event": "Analiza indicatorilor tehnici pe SPY și QQQ pentru identificarea nivelurilor de suport",
-        "impact": "MEDIUM"
+        "event": "Evoluția negocierilor OPEC+ și impactul asupra prețului petrolului",
+        "impact": "HIGH"
+      },
+      {
+        "day": "Joi",
+        "event": "Urmărirea evoluției sectorului tech și a efectului raliului de vineri asupra QQQ",
+        "impact": "HIGH"
+      },
+      {
+        "day": "Vineri",
+        "event": "Raportări financiare Salesforce (CRM) și impactul asupra sectorului software",
+        "impact": "HIGH"
       }
     ],
-    "tactical_plan_ro": "Se recomandă reducerea dimensiunii pozițiilor pe fondul volatilității ridicate din Orientul Mijlociu. Evităm tranzacționarea în primele 15 minute ale deschiderii pieței pentru a ocoli falsul impuls din pre-market. Respectarea strictă a ordinelor stop-loss și vizarea unor profituri rapide (profit target conservator) sunt obligatorii.",
+    "tactical_plan_ro": "Se recomandă evitarea intrărilor agresive în primele 15 minute ale deschiderii pieței pentru a filtra zgomotul din pre-market. Risc maxim per trade setat strict la 1% din capital, cu utilizarea ordinelor de stop-loss obligatorii și validarea prealabilă a volumului.",
     "watchlist": [
       {
         "symbol": "SPY",
         "direction": "long",
-        "thesis_ro": "Urmărim reacția indicelui la zonele de suport cheie în contextul volatilității regionale și al rotației sectoriale."
+        "thesis_ro": "Urmărim confirmarea sprijinului tehnic după raliul de vineri și persistența impulsului pozitiv în macro."
       },
       {
         "symbol": "QQQ",
         "direction": "long",
-        "thesis_ro": "Monitorizăm acțiunea prețului pe sectorul tehnologic, atenți la potențiale semnale de epuizare a vânzărilor după recentele avertismente de infrastructură."
+        "thesis_ro": "Monitorizăm acțiunea prețului pe sectorul de tehnologie și posibilele respingeri la niveluri cheie de rezistență."
       },
       {
-        "symbol": "SDS",
+        "symbol": "CRM",
         "direction": "long",
-        "thesis_ro": "Menținut ca instrument de hedging pe termen scurt în cazul intensificării conflictelor geopolitice din Orientul Mijlociu."
+        "thesis_ro": "Oportunitate de tranzacționare bazată pe volatilitatea dinaintea sau din timpul raportării financiare din 2 Decembrie."
       }
     ]
   }
