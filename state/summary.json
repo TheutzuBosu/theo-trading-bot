@@ -12,81 +12,31 @@
   "updated_at": "2026-11-27T12:31:08.765820-05:00",
   "positions": [],
   "premarket": {
-    "updated_at": "2026-11-30T13:43:59.341194+00:00",
+    "updated_at": "2026-11-30T14:29:36.047483+00:00",
     "risk_regime": "NORMAL",
     "quotes": {
       "SPY": {
-        "price": 730.96,
+        "price": 730.07,
         "prev_close": 728.86,
-        "gap_pct": 0.29
+        "gap_pct": 0.17
       },
       "QQQ": {
-        "price": 654.88,
+        "price": 654.61,
         "prev_close": 650.8,
-        "gap_pct": 0.63
+        "gap_pct": 0.58
       }
     },
-    "explanation_ro": "Piața deschide ușor pe verde (SPY +0.29%, QQQ +0.63%), susținută de datele optimiste privind PIB-ul Indiei care temperază temerile legate de consumul global, în lipsa unor raportări financiare majore. Tensiunile din Orientul Mijlociu și evoluția prețului petrolului mențin o prudență moderată, însă lipsa unor știri negative majore favorizează o direcție de tip Long la deschidere pentru ambele ETF-uri.",
+    "explanation_ro": "Piața deschide în ușoară creștere (SPY +0.17%, QQQ +0.58%), susținută de optimismul generat de datele solide privind PIB-ul Indiei și interesul continuu pentru acțiunile din sectorul semiconductorilor, în lipsa unor raportări financiare majore astăzi. Contextul macro stabil și evoluția moderată a prețului petrolului favorizează o ușoară direcție de cumpărare (Long) la deschidere pentru ambele instrumente.",
     "headlines": [
+      "We're making a second buy in our other chip stock",
       "India's GDP growth beats forecasts as consumers keep spending - Reuters",
       "Toyflation? US holiday shoppers face rare price rises for playthings - Reuters",
       "Is Israel's Eisenkot close to forming a government? - Reuters",
       "Iran calls seized Starlink gear 'lawful spoils', does not address reported military use - Reuters",
-      "Oil gains but heads for first monthly loss since June on Middle East exports - Reuters",
-      "COMMENTARY: OPEC+ fails to agree on how to handle an oil market that doesn't exist - Reuters"
+      "Oil gains but heads for first monthly loss since June on Middle East exports - Reuters"
     ],
     "earnings_today": [],
     "opportunities": [
-      {
-        "action": "enter",
-        "symbol": "MU",
-        "direction": "long",
-        "price": 673.1,
-        "prev_close": 600.4,
-        "gap_pct": 12.11,
-        "change_pct": 12.11,
-        "stake_dollars": 25.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 663.0,
-        "target_price": 708.44,
-        "expected_profit_dollars": 1.31,
-        "max_loss_dollars": 0.38,
-        "headlines": [
-          "AI stocks may be ready for a comeback as investors rebuild positions, Lynx says",
-          "Premarket movers: Microchip, Circle and Globus Medical gain",
-          "Nvidia Is Reserving Memory Years Ahead. Here's What That Means for Micron."
-        ],
-        "reason_ro": "Micron beneficiază de un catalizator puternic prin vestea că Nvidia rezervă capacități de memorie ani înainte, susținut și de un impuls intraday de +12.11% pe fondul revenirii acțiunilor AI. Intrare LONG cu miză 25 $, Risc:Reward 1:3.5 (risc -0.38 $ / țintă profit +1.31 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-11-30T13:43:31.178841+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "MRVL",
-        "direction": "long",
-        "price": 144.83,
-        "prev_close": 130.86,
-        "gap_pct": 10.68,
-        "change_pct": 10.68,
-        "stake_dollars": 25.0,
-        "rr_ratio": 4.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0675,
-        "stop_price": 142.66,
-        "target_price": 154.61,
-        "expected_profit_dollars": 1.69,
-        "max_loss_dollars": 0.38,
-        "headlines": [
-          "Broadcom: The AI Chip Opportunity Wall Street May Be Underestimating",
-          "Five things to watch in markets in the week ahead",
-          "Nasdaq Futures Rise As Tech Stocks Extend Gains — NVDA, SKHY, MRVL, SNDK In Focus"
-        ],
-        "reason_ro": "MRVL înregistrează o creștere de peste 10% susținută de sentimentul pozitiv puternic pe sectorul de cipuri AI, menționat în rapoartele recente alături de giganți precum Nvidia. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-11-30T13:43:36.736417+00:00"
-      },
       {
         "action": "enter",
         "symbol": "RDW",
@@ -95,53 +45,53 @@
         "prev_close": 5.89,
         "gap_pct": 9.34,
         "change_pct": 9.34,
-        "stake_dollars": 25.0,
-        "rr_ratio": 4.5,
+        "stake_dollars": 20.0,
+        "rr_ratio": 4.0,
         "stop_pct": 0.015,
-        "target_pct": 0.0675,
+        "target_pct": 0.06,
         "stop_price": 6.34,
-        "target_price": 6.87,
-        "expected_profit_dollars": 1.69,
-        "max_loss_dollars": 0.38,
+        "target_price": 6.83,
+        "expected_profit_dollars": 1.2,
+        "max_loss_dollars": 0.3,
         "headlines": [
           "Redwire’s Ontario Facility Qualifies for Canada’s Defence Drone Initiative Marketplace, Bringing Combat Proven UAS Experience from Ukraine"
         ],
-        "reason_ro": "Redwire s-a calificat pe piața inițiativei pentru drone de apărare a Canadei, aducând experiență UAS dovedită în luptă din Ucraina, ceea ce reprezintă un catalizator puternic de creștere pentru contracte guvernamentale. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $).",
+        "reason_ro": "Redwire a calificat facilitatea din Ontario pentru piața de inițiativă a dronelor de apărare ale Canadei, aducând experiență din Ucraina și generând un impuls puternic de +9.34% pre-market. Intrare LONG cu miză 20 $, Risc:Reward 1:4.0 (risc -0.30 $ / țintă profit +1.20 $).",
         "fractionable": true,
-        "evaluated_at": "2026-11-30T13:43:48.137513+00:00"
+        "evaluated_at": "2026-11-30T14:29:23.989685+00:00"
       },
       {
         "action": "enter",
         "symbol": "TSLA",
         "direction": "long",
-        "price": 411.9,
+        "price": 414.14,
         "prev_close": 380.2,
-        "gap_pct": 8.34,
-        "change_pct": 8.34,
+        "gap_pct": 8.93,
+        "change_pct": 8.93,
         "stake_dollars": 25.0,
         "rr_ratio": 4.5,
         "stop_pct": 0.015,
         "target_pct": 0.0675,
-        "stop_price": 405.72,
-        "target_price": 439.7,
+        "stop_price": 407.93,
+        "target_price": 442.09,
         "expected_profit_dollars": 1.69,
         "max_loss_dollars": 0.38,
         "headlines": [
-          "Tesla (NASDAQ:TSLA): Strong Growth With a Technical Setup to Watch",
-          "Everyone is looking at Elon wrong",
-          "YieldMax® ETFs Announces Distributions on MSST, NVIT, and TEST"
+          "Tesla stock rises, SpaceX shares slip as merger talks advance",
+          "Tesla Upgraded For 'Speeding Toward A Merger' With SpaceX",
+          "What Tesla Holders Pay For Beyond Cars"
         ],
-        "reason_ro": "TSLA înregistrează o creștere puternică de peste 8% susținută de știri majore privind o posibilă fuziune cu SpaceX și un setup tehnic favorabil. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $).",
+        "reason_ro": "TSLA înregistrează o creștere de aproape 9% susținută de știri majore privind avansarea discuțiilor pentru o fuziune cu SpaceX și un upgrade recent. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $).",
         "fractionable": true,
-        "evaluated_at": "2026-11-30T13:43:59.341143+00:00"
+        "evaluated_at": "2026-11-30T14:29:36.047440+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "MU",
-        "price": 673.1,
+        "price": 677.18,
         "prev_close": 600.4,
-        "gap_pct": 12.11,
+        "gap_pct": 12.79,
         "source": "watchlist_snapshot"
       },
       {
@@ -166,17 +116,17 @@
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "ARM",
-        "price": 175.49,
-        "prev_close": 161.66,
-        "gap_pct": 8.55,
+        "symbol": "RKLB",
+        "price": 51.3,
+        "prev_close": 47.02,
+        "gap_pct": 9.1,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "TSLA",
-        "price": 411.9,
+        "price": 414.14,
         "prev_close": 380.2,
-        "gap_pct": 8.34,
+        "gap_pct": 8.93,
         "source": "watchlist_snapshot"
       },
       {
@@ -208,7 +158,7 @@
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-11-30T13:43:28.678802+00:00",
+    "last_scan_at": "2026-11-30T14:29:03.409562+00:00",
     "telegram_sent_date": "2026-11-30"
   },
   "spy_start_price": 767.64,
