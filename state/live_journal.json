@@ -1,6 +1,7 @@
 {
   "processed_signals": [
     "MOVER|ASTS|2026-11-30|long",
+    "MOVER|CRWD|2026-11-30|long",
     "MOVER|LUNR|2026-11-30|long",
     "MOVER|MARA|2026-11-30|long",
     "MOVER|MRNA|2026-11-30|long",
@@ -36,7 +37,7 @@
       "initial_risk_dollars": 0.188,
       "equity_at_entry": 514.51,
       "partial_done": false,
-      "last_price": 680.89,
+      "last_price": 679.635,
       "entry_reason": "Micron înregistrează o creștere de 7.24% susținută de știri extrem de optimiste privind cererea de cipuri AI și proiecții puternice pe termen lung, depășind perioada de zgomot de la deschidere. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $). · D33 Scanner: MU LONG -> BUY MU (miză ~12.52$, R:R 1:4.5)",
       "features": {
         "minute_of_day": 9.0,
@@ -76,7 +77,7 @@
       "initial_risk_dollars": 0.1503,
       "equity_at_entry": 514.51,
       "partial_done": false,
-      "last_price": 397.06,
+      "last_price": 398.04,
       "entry_reason": "PANW înregistrează o creștere intraday puternică de +6.41% pe volum masiv, indicând un impuls tehnic clar, ideal pentru o intrare long respectând limitele stricte de risc. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: PANW LONG -> BUY PANW (miză ~10.02$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 9.0,
@@ -116,7 +117,7 @@
       "initial_risk_dollars": 0.1108,
       "equity_at_entry": 514.51,
       "partial_done": false,
-      "last_price": 10.925,
+      "last_price": 10.9,
       "entry_reason": "LUNR înregistrează o mișcare tehnică puternică bazată pe volum în sesiunea activă, fără știri negative majore. Aplicăm o intrare long controlată, menținând un stop-loss strict pentru a evita stagnarea. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: LUNR LONG -> BUY LUNR (miză ~7.51$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 9.0,
@@ -156,7 +157,7 @@
       "initial_risk_dollars": 0.2985,
       "equity_at_entry": 514.63,
       "partial_done": false,
-      "last_price": 53.83,
+      "last_price": 53.59,
       "entry_reason": "RKLB înregistrează o creștere solidă de +5.15% susținută de interesul ridicat din retail pentru expunerea pe sectorul spațial și AI, precum și de vizibilitatea ridicată în comparație cu competitorii. Suntem la ora 10:01 ET, depășind pragul de prudență de 15 minute post-deschidere, iar impulsul actual justifică o intrare long cu risc controlat. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: RKLB LONG -> BUY RKLB (miză ~20.00$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 31.0,
@@ -169,6 +170,46 @@
         "vol_ratio_14d": 1.5,
         "day_of_week": 0.0,
         "cost_to_risk": 0.0375
+      }
+    },
+    "CRWD": {
+      "trade_id": "theo-CRWD-L-202611301032",
+      "signal_symbol": "CRWD",
+      "signal_direction": "long",
+      "exec_symbol": "CRWD",
+      "exec_direction": "long",
+      "leverage": 1,
+      "signal_time": "2026-11-30T10:32:05.984728-05:00",
+      "entry_time": "2026-11-30T10:32:05.984728-05:00",
+      "entry_price": 228.424,
+      "qty": 0.0875,
+      "qty0": 0.0875,
+      "signal_entry_price": 228.42,
+      "signal_stop": 224.99,
+      "signal_initial_stop": 224.99,
+      "signal_target": 240.41,
+      "signal_stop_after_target": 230.13,
+      "exec_stop": 224.99,
+      "exec_initial_stop": 224.99,
+      "exec_target": 240.45,
+      "stop_order_id": "4768a14e-5959-4677-9da0-fb769cfa0db4",
+      "stop_seq": 0,
+      "initial_risk_dollars": 0.3005,
+      "equity_at_entry": 514.36,
+      "partial_done": false,
+      "last_price": 228.424,
+      "entry_reason": "CrowdStrike a depășit 1 miliard ARR la Cloud Security și a anunțat achiziția Zscaler pentru 44 miliarde $, CEO-ul confirmând că tranzacția este imediat accretivă pentru fluxul de numerar, catalizator ce susține o mișcare puternică pozitivă intraday. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: CRWD LONG -> BUY CRWD (miză ~19.99$, R:R 1:3.5)",
+      "features": {
+        "minute_of_day": 62.0,
+        "dist_from_band_bps": 271.5,
+        "dist_from_vwap_bps": 162.9,
+        "rv_30m": 0.0075,
+        "sigma_14d": 0.015,
+        "overnight_gap_bps": 543.0,
+        "ret_since_open_bps": 543.0,
+        "vol_ratio_14d": 1.5,
+        "day_of_week": 0.0,
+        "cost_to_risk": 0.0087
       }
     }
   },
