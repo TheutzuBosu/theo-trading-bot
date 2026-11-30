@@ -35,7 +35,7 @@
       "initial_risk_dollars": 0.188,
       "equity_at_entry": 514.51,
       "partial_done": false,
-      "last_price": 686.41,
+      "last_price": 687.8,
       "entry_reason": "Micron înregistrează o creștere de 7.24% susținută de știri extrem de optimiste privind cererea de cipuri AI și proiecții puternice pe termen lung, depășind perioada de zgomot de la deschidere. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $). · D33 Scanner: MU LONG -> BUY MU (miză ~12.52$, R:R 1:4.5)",
       "features": {
         "minute_of_day": 9.0,
@@ -75,7 +75,7 @@
       "initial_risk_dollars": 0.1503,
       "equity_at_entry": 514.51,
       "partial_done": false,
-      "last_price": 393.9,
+      "last_price": 393.035,
       "entry_reason": "PANW înregistrează o creștere intraday puternică de +6.41% pe volum masiv, indicând un impuls tehnic clar, ideal pentru o intrare long respectând limitele stricte de risc. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: PANW LONG -> BUY PANW (miză ~10.02$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 9.0,
@@ -115,7 +115,7 @@
       "initial_risk_dollars": 0.1108,
       "equity_at_entry": 514.51,
       "partial_done": false,
-      "last_price": 10.99,
+      "last_price": 11.04,
       "entry_reason": "LUNR înregistrează o mișcare tehnică puternică bazată pe volum în sesiunea activă, fără știri negative majore. Aplicăm o intrare long controlată, menținând un stop-loss strict pentru a evita stagnarea. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: LUNR LONG -> BUY LUNR (miză ~7.51$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 9.0,
@@ -128,46 +128,6 @@
         "vol_ratio_14d": 1.5,
         "day_of_week": 0.0,
         "cost_to_risk": 0.1875
-      }
-    },
-    "ASTS": {
-      "trade_id": "theo-ASTS-L-202611300950",
-      "signal_symbol": "ASTS",
-      "signal_direction": "long",
-      "exec_symbol": "ASTS",
-      "exec_direction": "long",
-      "leverage": 1,
-      "signal_time": "2026-11-30T09:50:06.782556-05:00",
-      "entry_time": "2026-11-30T09:50:06.782556-05:00",
-      "entry_price": 29.144,
-      "qty": 0.2577,
-      "qty0": 0.2577,
-      "signal_entry_price": 29.14,
-      "signal_stop": 28.71,
-      "signal_initial_stop": 28.71,
-      "signal_target": 30.66,
-      "signal_stop_after_target": 29.36,
-      "exec_stop": 28.71,
-      "exec_initial_stop": 28.71,
-      "exec_target": 30.68,
-      "stop_order_id": "585d2a4a-1d7d-4f5e-a05a-cea166618594",
-      "stop_seq": 0,
-      "initial_risk_dollars": 0.1118,
-      "equity_at_entry": 514.75,
-      "partial_done": false,
-      "last_price": 28.99,
-      "entry_reason": "ASTS înregistrează o creștere solidă de +7.59% după deschiderea ședinței NYSE, susținută de actualizarea ratingului Barclays la 'Equal-ওয়েট' și interesul constant din sector, depășind zona de zgomot de la deschidere. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: ASTS LONG -> BUY ASTS (miză ~7.51$, R:R 1:3.5)",
-      "features": {
-        "minute_of_day": 20.0,
-        "dist_from_band_bps": 379.5,
-        "dist_from_vwap_bps": 227.7,
-        "rv_30m": 0.0074,
-        "sigma_14d": 0.0149,
-        "overnight_gap_bps": 759.0,
-        "ret_since_open_bps": 759.0,
-        "vol_ratio_14d": 1.5,
-        "day_of_week": 0.0,
-        "cost_to_risk": 0.0698
       }
     },
     "MARA": {
@@ -195,7 +155,7 @@
       "initial_risk_dollars": 0.1142,
       "equity_at_entry": 514.75,
       "partial_done": false,
-      "last_price": 5.925,
+      "last_price": 5.9,
       "entry_reason": "MARA înregistrează o mișcare tehnică puternică cu volum ridicat în sesiunea activă, depășind pragul de deschidere fără știri negative, ceea ce justifică o intrare long intraday. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MARA LONG -> BUY MARA (miză ~7.51$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 20.0,
