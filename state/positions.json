@@ -5,11 +5,11 @@
     "entry_time": "2026-11-30T09:39:19.283636-05:00",
     "qty": 0.7103,
     "entry_price": 10.566,
-    "current_price": 10.935,
+    "current_price": 10.925,
     "stop": 10.41,
     "initial_stop": 10.41,
-    "unrealized_pnl": 0.26,
-    "unrealized_r": 2.37,
+    "unrealized_pnl": 0.25,
+    "unrealized_r": 2.3,
     "entry_reason": "LUNR înregistrează o mișcare tehnică puternică bazată pe volum în sesiunea activă, fără știri negative majore. Aplicăm o intrare long controlată, menținând un stop-loss strict pentru a evita stagnarea. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: LUNR LONG -> BUY LUNR (miză ~7.51$, R:R 1:3.5)"
   },
   {
@@ -18,11 +18,11 @@
     "entry_time": "2026-11-30T09:39:19.283636-05:00",
     "qty": 0.0182,
     "entry_price": 687.998,
-    "current_price": 686.355,
+    "current_price": 686.85,
     "stop": 677.67,
     "initial_stop": 677.67,
-    "unrealized_pnl": -0.03,
-    "unrealized_r": -0.16,
+    "unrealized_pnl": -0.02,
+    "unrealized_r": -0.11,
     "entry_reason": "Micron înregistrează o creștere de 7.24% susținută de știri extrem de optimiste privind cererea de cipuri AI și proiecții puternice pe termen lung, depășind perioada de zgomot de la deschidere. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $). · D33 Scanner: MU LONG -> BUY MU (miză ~12.52$, R:R 1:4.5)"
   },
   {
@@ -31,11 +31,11 @@
     "entry_time": "2026-11-30T09:39:19.283636-05:00",
     "qty": 0.0258,
     "entry_price": 388.584,
-    "current_price": 395.44,
+    "current_price": 394.33,
     "stop": 382.76,
     "initial_stop": 382.76,
-    "unrealized_pnl": 0.18,
-    "unrealized_r": 1.18,
+    "unrealized_pnl": 0.15,
+    "unrealized_r": 0.99,
     "entry_reason": "PANW înregistrează o creștere intraday puternică de +6.41% pe volum masiv, indicând un impuls tehnic clar, ideal pentru o intrare long respectând limitele stricte de risc. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: PANW LONG -> BUY PANW (miză ~10.02$, R:R 1:3.5)"
   },
   {
