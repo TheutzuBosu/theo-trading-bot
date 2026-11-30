@@ -35,7 +35,7 @@
       "initial_risk_dollars": 0.188,
       "equity_at_entry": 514.51,
       "partial_done": false,
-      "last_price": 690.255,
+      "last_price": 690.56,
       "entry_reason": "Micron înregistrează o creștere de 7.24% susținută de știri extrem de optimiste privind cererea de cipuri AI și proiecții puternice pe termen lung, depășind perioada de zgomot de la deschidere. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $). · D33 Scanner: MU LONG -> BUY MU (miză ~12.52$, R:R 1:4.5)",
       "features": {
         "minute_of_day": 9.0,
@@ -75,7 +75,7 @@
       "initial_risk_dollars": 0.1503,
       "equity_at_entry": 514.51,
       "partial_done": false,
-      "last_price": 392.14,
+      "last_price": 392.06,
       "entry_reason": "PANW înregistrează o creștere intraday puternică de +6.41% pe volum masiv, indicând un impuls tehnic clar, ideal pentru o intrare long respectând limitele stricte de risc. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: PANW LONG -> BUY PANW (miză ~10.02$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 9.0,
@@ -115,7 +115,7 @@
       "initial_risk_dollars": 0.1108,
       "equity_at_entry": 514.51,
       "partial_done": false,
-      "last_price": 11.045,
+      "last_price": 10.975,
       "entry_reason": "LUNR înregistrează o mișcare tehnică puternică bazată pe volum în sesiunea activă, fără știri negative majore. Aplicăm o intrare long controlată, menținând un stop-loss strict pentru a evita stagnarea. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: LUNR LONG -> BUY LUNR (miză ~7.51$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 9.0,
@@ -155,7 +155,7 @@
       "initial_risk_dollars": 0.1142,
       "equity_at_entry": 514.75,
       "partial_done": false,
-      "last_price": 5.925,
+      "last_price": 5.94,
       "entry_reason": "MARA înregistrează o mișcare tehnică puternică cu volum ridicat în sesiunea activă, depășind pragul de deschidere fără știri negative, ceea ce justifică o intrare long intraday. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MARA LONG -> BUY MARA (miză ~7.51$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 20.0,
