@@ -1,17 +1,5 @@
 {
-  "processed_signals": [
-    "MOVER|ASTS|2026-11-30|long",
-    "MOVER|CRWD|2026-11-30|long",
-    "MOVER|GOOGL|2026-11-30|long",
-    "MOVER|LUNR|2026-11-30|long",
-    "MOVER|MARA|2026-11-30|long",
-    "MOVER|MRNA|2026-11-30|long",
-    "MOVER|MU|2026-11-30|long",
-    "MOVER|PANW|2026-11-30|long",
-    "MOVER|RDW|2026-11-30|long",
-    "MOVER|RKLB|2026-11-30|long",
-    "MOVER|TSLA|2026-11-30|long"
-  ],
+  "processed_signals": [],
   "open_trades": {},
-  "last_eod_date": "2026-11-27"
+  "last_eod_date": "2026-11-30"
 }
