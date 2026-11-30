@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 516.21,
-  "total_pnl": 16.21,
+  "equity": 516.22,
+  "total_pnl": 16.22,
   "total_pnl_pct": 3.24,
-  "today_pnl": 1.5,
+  "today_pnl": 1.51,
   "today_pnl_pct": 0.29,
   "current_drawdown_pct": 0.0,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-11-30T12:15:52.181636-05:00",
+  "updated_at": "2026-11-30T12:17:00.222476-05:00",
   "positions": [
     {
       "symbol": "CRWD",
@@ -17,11 +17,11 @@
       "entry_time": "2026-11-30T10:32:05.984728-05:00",
       "qty": 0.0875,
       "entry_price": 228.424,
-      "current_price": 233.72,
+      "current_price": 233.605,
       "stop": 224.99,
       "initial_stop": 224.99,
-      "unrealized_pnl": 0.46,
-      "unrealized_r": 1.54,
+      "unrealized_pnl": 0.45,
+      "unrealized_r": 1.51,
       "entry_reason": "CrowdStrike a depășit 1 miliard ARR la Cloud Security și a anunțat achiziția Zscaler pentru 44 miliarde $, CEO-ul confirmând că tranzacția este imediat accretivă pentru fluxul de numerar, catalizator ce susține o mișcare puternică pozitivă intraday. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: CRWD LONG -> BUY CRWD (miză ~19.99$, R:R 1:3.5)"
     },
     {
@@ -30,11 +30,11 @@
       "entry_time": "2026-11-30T11:35:19.892104-05:00",
       "qty": 0.0689,
       "entry_price": 290.332,
-      "current_price": 291.7348,
+      "current_price": 291.83,
       "stop": 285.98,
       "initial_stop": 285.98,
       "unrealized_pnl": 0.1,
-      "unrealized_r": 0.32,
+      "unrealized_r": 0.34,
       "entry_reason": "GOOGL înregistrează o creștere intraday puternică de +5.64% pe fondul discuțiilor legate de monetizarea profiturilor și poziționarea strategică în segmentul AI, depășind clar zgomotul de la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: GOOGL LONG -> BUY GOOGL (miză ~20.00$, R:R 1:3.5)"
     },
     {
@@ -43,11 +43,11 @@
       "entry_time": "2026-11-30T09:39:19.283636-05:00",
       "qty": 0.3552,
       "entry_price": 10.566,
-      "current_price": 11.165,
+      "current_price": 11.15,
       "stop": 10.65,
       "initial_stop": 10.41,
       "unrealized_pnl": 0.21,
-      "unrealized_r": 1.92,
+      "unrealized_r": 1.87,
       "entry_reason": "LUNR înregistrează o mișcare tehnică puternică bazată pe volum în sesiunea activă, fără știri negative majore. Aplicăm o intrare long controlată, menținând un stop-loss strict pentru a evita stagnarea. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: LUNR LONG -> BUY LUNR (miză ~7.51$, R:R 1:3.5)"
     },
     {
@@ -56,11 +56,11 @@
       "entry_time": "2026-11-30T09:39:19.283636-05:00",
       "qty": 0.0182,
       "entry_price": 687.998,
-      "current_price": 697.442,
+      "current_price": 698.275,
       "stop": 677.67,
       "initial_stop": 677.67,
-      "unrealized_pnl": 0.17,
-      "unrealized_r": 0.91,
+      "unrealized_pnl": 0.19,
+      "unrealized_r": 0.99,
       "entry_reason": "Micron înregistrează o creștere de 7.24% susținută de știri extrem de optimiste privind cererea de cipuri AI și proiecții puternice pe termen lung, depășind perioada de zgomot de la deschidere. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $). · D33 Scanner: MU LONG -> BUY MU (miză ~12.52$, R:R 1:4.5)"
     },
     {
@@ -69,11 +69,11 @@
       "entry_time": "2026-11-30T09:39:19.283636-05:00",
       "qty": 0.0129,
       "entry_price": 388.584,
-      "current_price": 407.99,
+      "current_price": 408.85,
       "stop": 391.5,
       "initial_stop": 382.76,
-      "unrealized_pnl": 0.25,
-      "unrealized_r": 1.67,
+      "unrealized_pnl": 0.26,
+      "unrealized_r": 1.74,
       "entry_reason": "PANW înregistrează o creștere intraday puternică de +6.41% pe volum masiv, indicând un impuls tehnic clar, ideal pentru o intrare long respectând limitele stricte de risc. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: PANW LONG -> BUY PANW (miză ~10.02$, R:R 1:3.5)"
     },
     {
@@ -82,11 +82,11 @@
       "entry_time": "2026-11-30T10:01:05.519723-05:00",
       "qty": 0.3722,
       "entry_price": 53.802,
-      "current_price": 54.9399,
+      "current_price": 54.904,
       "stop": 53.0,
       "initial_stop": 53.0,
-      "unrealized_pnl": 0.42,
-      "unrealized_r": 1.42,
+      "unrealized_pnl": 0.41,
+      "unrealized_r": 1.37,
       "entry_reason": "RKLB înregistrează o creștere solidă de +5.15% susținută de interesul ridicat din retail pentru expunerea pe sectorul spațial și AI, precum și de vizibilitatea ridicată în comparație cu competitorii. Suntem la ora 10:01 ET, depășind pragul de prudență de 15 minute post-deschidere, iar impulsul actual justifică o intrare long cu risc controlat. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: RKLB LONG -> BUY RKLB (miză ~20.00$, R:R 1:3.5)"
     }
   ],
@@ -122,8 +122,8 @@
         "direction": "long",
         "price": 11.14,
         "prev_close": 10.0,
-        "gap_pct": 11.45,
-        "change_pct": 11.45,
+        "gap_pct": 11.4,
+        "change_pct": 11.4,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
@@ -133,49 +133,24 @@
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
         "headlines": [],
-        "reason_ro": "LUNR înregistrează o mișcare tehnică puternică cu un impuls pozitiv de +11.45% pe volum ridicat în timpul sesiunii active, depășind faza inițială de volatilitate de la deschidere. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "LUNR înregistrează o mișcare tehnică puternică cu un impuls pozitiv de +11.40% în sesiunea activă, susținută de volum ridicat, depășind perioada de zgomot de după deschidere. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-11-30T17:06:17.109584+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "CRWD",
-        "direction": "long",
-        "price": 234.09,
-        "prev_close": 217.0,
-        "gap_pct": 7.87,
-        "change_pct": 7.87,
-        "stake_dollars": 20.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 230.58,
-        "target_price": 246.38,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
-        "headlines": [
-          "Cybersecurity Stocks: Internet Rumors Swirl Over AI, RSA Encryption",
-          "Vercel’s CEO Says “My Main Customer Is an Agent.” That’s the Bet Behind CrowdStrike’s $43.9 Billion Zscaler Deal",
-          "How Hard Has It Been To Hold CrowdStrike Stock?"
-        ],
-        "reason_ro": "CRWD înregistrează o creștere puternică de +7.87%, susținută de depășirea pragului de 1 miliard ARR pentru securitatea cloud și optimismul analștilor Wall Street. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-11-30T17:06:34.592175+00:00"
+        "evaluated_at": "2026-11-30T17:17:07.657555+00:00"
       },
       {
         "action": "enter",
         "symbol": "MU",
         "direction": "long",
-        "price": 692.79,
+        "price": 697.82,
         "prev_close": 644.56,
-        "gap_pct": 7.48,
-        "change_pct": 7.48,
+        "gap_pct": 8.26,
+        "change_pct": 8.26,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 682.4,
-        "target_price": 729.16,
+        "stop_price": 687.35,
+        "target_price": 734.46,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -183,24 +158,24 @@
           "Chip Index Jumps 4.7% Heading Into a Busy Stretch of Earnings",
           "Is Micron Stock Cheap Or A Record-Margin Trap?"
         ],
-        "reason_ro": "Micon crește cu peste 7% pe fondul unui nou impuls în industria de memorii și al estimărilor KB Securities că cererea AI este subestimată, beneficiind de un trend intraday puternic și stabil după deschiderea pieței. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "Micron crește puternic cu peste 8% susținută de cererea robustă pentru AI și un raliu general al sectorului de semiconductori, iar analiștii de la KB Securities consideră cererea subestimată. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-11-30T17:06:41.580316+00:00"
+        "evaluated_at": "2026-11-30T17:17:18.869618+00:00"
       },
       {
         "action": "enter",
         "symbol": "RKLB",
         "direction": "long",
-        "price": 54.55,
+        "price": 54.87,
         "prev_close": 50.9,
-        "gap_pct": 7.16,
-        "change_pct": 7.16,
+        "gap_pct": 7.8,
+        "change_pct": 7.8,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 53.73,
-        "target_price": 57.41,
+        "stop_price": 54.05,
+        "target_price": 57.75,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -208,84 +183,109 @@
           "AST SpaceMobile Just Dropped 36% in a Month: Should You Buy or Sell ASTS Stock After the Barclays Upgrade and Price Target Cut to $30?",
           "3 Aerospace Stocks Retail Investors Are Watching For Space And AI Exposure"
         ],
-        "reason_ro": "RKLB înregistrează o creștere solidă de peste 7% susținută de interesul ridicat pentru acțiunile din sectorul aerospațial și tehnologic, depășind cu succes volatilitatea inițială a deschiderii. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "RKLB înregistrează o creștere puternică de +7.80% susținută de interesul ridicat din sectorul spațial și articole recente favorabile privind poziția sa în industrie și îmbunătățirile aduse rachetei Neutron. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-11-30T17:06:47.187908+00:00"
+        "evaluated_at": "2026-11-30T17:17:24.330615+00:00"
+      },
+      {
+        "action": "enter",
+        "symbol": "CRWD",
+        "direction": "long",
+        "price": 233.69,
+        "prev_close": 217.0,
+        "gap_pct": 7.69,
+        "change_pct": 7.69,
+        "stake_dollars": 20.0,
+        "rr_ratio": 3.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0525,
+        "stop_price": 230.18,
+        "target_price": 245.96,
+        "expected_profit_dollars": 1.05,
+        "max_loss_dollars": 0.3,
+        "headlines": [
+          "Cybersecurity Stocks: Internet Rumors Swirl Over AI, RSA Encryption",
+          "Vercel’s CEO Says “My Main Customer Is an Agent.” That’s the Bet Behind CrowdStrike’s $43.9 Billion Zscaler Deal",
+          "How Hard Has It Been To Hold CrowdStrike Stock?"
+        ],
+        "reason_ro": "CRWD înregistrează o creștere puternică de +7.69% susținută de depășirea pragului de 1 miliard $ ARR pe Cloud Security și sentimentul pozitiv al Wall Street privind extinderea în zona de AI și securitate cloud. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-11-30T17:17:29.876828+00:00"
       }
     ],
     "top_movers": [
       {
+        "symbol": "PANW",
+        "price": 408.77,
+        "prev_close": 366.81,
+        "gap_pct": 11.44,
+        "source": "watchlist_snapshot"
+      },
+      {
         "symbol": "LUNR",
         "price": 11.14,
         "prev_close": 10.0,
-        "gap_pct": 11.45,
+        "gap_pct": 11.4,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ASTS",
-        "price": 29.8,
+        "price": 29.84,
         "prev_close": 26.87,
-        "gap_pct": 10.9,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "PANW",
-        "price": 406.72,
-        "prev_close": 366.81,
-        "gap_pct": 10.88,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "CRWD",
-        "price": 234.09,
-        "prev_close": 217.0,
-        "gap_pct": 7.87,
+        "gap_pct": 11.05,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "MU",
-        "price": 692.79,
+        "price": 697.82,
         "prev_close": 644.56,
-        "gap_pct": 7.48,
+        "gap_pct": 8.26,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "RKLB",
-        "price": 54.55,
+        "price": 54.87,
         "prev_close": 50.9,
-        "gap_pct": 7.16,
+        "gap_pct": 7.8,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "CRWD",
+        "price": 233.69,
+        "prev_close": 217.0,
+        "gap_pct": 7.69,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "SLGL",
-        "price": 156.25,
+        "price": 155.26,
         "prev_close": 54.78,
-        "gap_pct": 185.23,
+        "gap_pct": 183.43,
         "source": "alpaca_movers"
       },
       {
         "symbol": "RETO",
-        "price": 11.0,
+        "price": 13.39,
         "prev_close": 5.48,
-        "gap_pct": 100.73,
+        "gap_pct": 144.34,
         "source": "alpaca_movers"
       },
       {
         "symbol": "SMMT",
-        "price": 20.42,
+        "price": 20.4,
         "prev_close": 10.63,
-        "gap_pct": 92.11,
+        "gap_pct": 91.91,
         "source": "alpaca_movers"
       },
       {
         "symbol": "CADL",
-        "price": 2.28,
+        "price": 2.25,
         "prev_close": 6.0,
-        "gap_pct": -62.02,
+        "gap_pct": -62.5,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-11-30T17:06:15.343463+00:00",
+    "last_scan_at": "2026-11-30T17:17:00.222481+00:00",
     "telegram_sent_date": "2026-11-30"
   },
   "spy_start_price": 767.64,
