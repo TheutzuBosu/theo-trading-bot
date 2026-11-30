@@ -12,220 +12,204 @@
   "updated_at": "2026-11-27T12:31:08.765820-05:00",
   "positions": [],
   "premarket": {
-    "updated_at": "2026-11-27T14:29:32.058277+00:00",
-    "risk_regime": "ATENȚIE (Mișcare Pre-Market / Raportări financiare)",
+    "updated_at": "2026-11-30T13:43:59.341194+00:00",
+    "risk_regime": "NORMAL",
     "quotes": {
       "SPY": {
-        "price": 726.25,
-        "prev_close": 716.74,
-        "gap_pct": 1.33
+        "price": 730.96,
+        "prev_close": 728.86,
+        "gap_pct": 0.29
       },
       "QQQ": {
-        "price": 646.65,
-        "prev_close": 633.92,
-        "gap_pct": 2.01
+        "price": 654.88,
+        "prev_close": 650.8,
+        "gap_pct": 0.63
       }
     },
-    "explanation_ro": "Piața deschide astăzi cu gap-uri mari de creștere (SPY +1.33%, QQQ +2.01%), impulsionată de optimismul privind consumul pentru Black Friday și lipsa unor rapoarte financiare majore negative. Tensiunile geopolitice din Orientul Mijlociu și știrile despre OPEC sunt momentan ignorate de investitori, care se concentrează pe căutarea de valoare de către cumpărători. Având în vedere impulsul puternic din pre-market, direcția favorizată la deschidere este Long.",
+    "explanation_ro": "Piața deschide ușor pe verde (SPY +0.29%, QQQ +0.63%), susținută de datele optimiste privind PIB-ul Indiei care temperază temerile legate de consumul global, în lipsa unor raportări financiare majore. Tensiunile din Orientul Mijlociu și evoluția prețului petrolului mențin o prudență moderată, însă lipsa unor știri negative majore favorizează o direcție de tip Long la deschidere pentru ambele ETF-uri.",
     "headlines": [
-      "It’s not just you: Durable goods are getting less reliable, from sputtering cars to glitching smart TVs",
-      "Inflation has shoppers hunting for value. That bodes well for Black Friday",
-      "EXCLUSIVE: US pushed Venezuela, Iraq to consider leaving OPEC, sources say - Reuters",
-      "Erdogan completes Turkey's ratification of Mecca defence pact - Reuters",
-      "Iran warns on Gulf military presence as South Korea readies expanded naval role - Reuters",
-      "Australia sanctions alleged Iranian agents suspected of directing antisemitic attacks - Reuters"
+      "India's GDP growth beats forecasts as consumers keep spending - Reuters",
+      "Toyflation? US holiday shoppers face rare price rises for playthings - Reuters",
+      "Is Israel's Eisenkot close to forming a government? - Reuters",
+      "Iran calls seized Starlink gear 'lawful spoils', does not address reported military use - Reuters",
+      "Oil gains but heads for first monthly loss since June on Middle East exports - Reuters",
+      "COMMENTARY: OPEC+ fails to agree on how to handle an oil market that doesn't exist - Reuters"
     ],
     "earnings_today": [],
     "opportunities": [
       {
         "action": "enter",
-        "symbol": "LUNR",
+        "symbol": "MU",
         "direction": "long",
-        "price": 9.97,
-        "prev_close": 9.13,
-        "gap_pct": 9.26,
-        "change_pct": 9.26,
-        "stake_dollars": 15.0,
+        "price": 673.1,
+        "prev_close": 600.4,
+        "gap_pct": 12.11,
+        "change_pct": 12.11,
+        "stake_dollars": 25.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 9.82,
-        "target_price": 10.49,
-        "expected_profit_dollars": 0.79,
-        "max_loss_dollars": 0.22,
-        "headlines": [],
-        "reason_ro": "LUNR înregistrează o mișcare tehnică puternică cu un avans de +9.26% pe volum ridicat în timpul sesiunii active NYSE, depășind faza inițială de volatilitate. Trendul intraday este robust și justifică o intrare long cu risc controlat. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "stop_price": 663.0,
+        "target_price": 708.44,
+        "expected_profit_dollars": 1.31,
+        "max_loss_dollars": 0.38,
+        "headlines": [
+          "AI stocks may be ready for a comeback as investors rebuild positions, Lynx says",
+          "Premarket movers: Microchip, Circle and Globus Medical gain",
+          "Nvidia Is Reserving Memory Years Ahead. Here's What That Means for Micron."
+        ],
+        "reason_ro": "Micron beneficiază de un catalizator puternic prin vestea că Nvidia rezervă capacități de memorie ani înainte, susținut și de un impuls intraday de +12.11% pe fondul revenirii acțiunilor AI. Intrare LONG cu miză 25 $, Risc:Reward 1:3.5 (risc -0.38 $ / țintă profit +1.31 $).",
         "fractionable": true,
-        "evaluated_at": "2026-11-27T17:29:35.510495+00:00"
+        "evaluated_at": "2026-11-30T13:43:31.178841+00:00"
+      },
+      {
+        "action": "enter",
+        "symbol": "MRVL",
+        "direction": "long",
+        "price": 144.83,
+        "prev_close": 130.86,
+        "gap_pct": 10.68,
+        "change_pct": 10.68,
+        "stake_dollars": 25.0,
+        "rr_ratio": 4.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0675,
+        "stop_price": 142.66,
+        "target_price": 154.61,
+        "expected_profit_dollars": 1.69,
+        "max_loss_dollars": 0.38,
+        "headlines": [
+          "Broadcom: The AI Chip Opportunity Wall Street May Be Underestimating",
+          "Five things to watch in markets in the week ahead",
+          "Nasdaq Futures Rise As Tech Stocks Extend Gains — NVDA, SKHY, MRVL, SNDK In Focus"
+        ],
+        "reason_ro": "MRVL înregistrează o creștere de peste 10% susținută de sentimentul pozitiv puternic pe sectorul de cipuri AI, menționat în rapoartele recente alături de giganți precum Nvidia. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-11-30T13:43:36.736417+00:00"
       },
       {
         "action": "enter",
         "symbol": "RDW",
         "direction": "long",
-        "price": 6.37,
+        "price": 6.44,
         "prev_close": 5.89,
-        "gap_pct": 8.15,
-        "change_pct": 8.15,
-        "stake_dollars": 15.0,
-        "rr_ratio": 3.5,
+        "gap_pct": 9.34,
+        "change_pct": 9.34,
+        "stake_dollars": 25.0,
+        "rr_ratio": 4.5,
         "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 6.27,
-        "target_price": 6.7,
-        "expected_profit_dollars": 0.79,
-        "max_loss_dollars": 0.22,
-        "headlines": [],
-        "reason_ro": "RDW înregistrează o mișcare tehnică puternică cu un impuls de +8,15% pe volum ridicat în sesiunea activă, fără știri negative de tip diluție. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "target_pct": 0.0675,
+        "stop_price": 6.34,
+        "target_price": 6.87,
+        "expected_profit_dollars": 1.69,
+        "max_loss_dollars": 0.38,
+        "headlines": [
+          "Redwire’s Ontario Facility Qualifies for Canada’s Defence Drone Initiative Marketplace, Bringing Combat Proven UAS Experience from Ukraine"
+        ],
+        "reason_ro": "Redwire s-a calificat pe piața inițiativei pentru drone de apărare a Canadei, aducând experiență UAS dovedită în luptă din Ucraina, ceea ce reprezintă un catalizator puternic de creștere pentru contracte guvernamentale. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $).",
         "fractionable": true,
-        "evaluated_at": "2026-11-27T17:29:41.052531+00:00"
+        "evaluated_at": "2026-11-30T13:43:48.137513+00:00"
       },
       {
         "action": "enter",
-        "symbol": "IONQ",
+        "symbol": "TSLA",
         "direction": "long",
-        "price": 25.07,
-        "prev_close": 23.53,
-        "gap_pct": 6.57,
-        "change_pct": 6.57,
-        "stake_dollars": 15.0,
-        "rr_ratio": 3.5,
+        "price": 411.9,
+        "prev_close": 380.2,
+        "gap_pct": 8.34,
+        "change_pct": 8.34,
+        "stake_dollars": 25.0,
+        "rr_ratio": 4.5,
         "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 24.69,
-        "target_price": 26.39,
-        "expected_profit_dollars": 0.79,
-        "max_loss_dollars": 0.22,
+        "target_pct": 0.0675,
+        "stop_price": 405.72,
+        "target_price": 439.7,
+        "expected_profit_dollars": 1.69,
+        "max_loss_dollars": 0.38,
         "headlines": [
-          "IonQ's QKD Systems Pass IDEMIA Validation for Critical Communications",
-          "39 Hedge Funds Back This Quantum Computing Stock: Should You Buy?"
+          "Tesla (NASDAQ:TSLA): Strong Growth With a Technical Setup to Watch",
+          "Everyone is looking at Elon wrong",
+          "YieldMax® ETFs Announces Distributions on MSST, NVIT, and TEST"
         ],
-        "reason_ro": "IonQ înregistrează o creștere solidă de 6.57% susținută de validarea IDEMIA pentru sistemele QKD și interesul instituțional ridicat, evoluând pozitiv în timpul sesiunii principale deschise. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "TSLA înregistrează o creștere puternică de peste 8% susținută de știri majore privind o posibilă fuziune cu SpaceX și un setup tehnic favorabil. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $).",
         "fractionable": true,
-        "evaluated_at": "2026-11-27T17:29:46.617502+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "RKLB",
-        "direction": "long",
-        "price": 50.1,
-        "prev_close": 47.02,
-        "gap_pct": 6.55,
-        "change_pct": 6.55,
-        "stake_dollars": 15.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 49.35,
-        "target_price": 52.73,
-        "expected_profit_dollars": 0.79,
-        "max_loss_dollars": 0.22,
-        "headlines": [
-          "Rocket Lab (RKLB) Completed Its 101st Electron Launch",
-          "AST SpaceMobile Gains 2% Despite Berenberg’s Price Target Cut to $30, Rocket Lab Climbs 5% After Electron Launch; Cathie Wood-Backed SpaceX Rises 3%",
-          "SpaceX Cratered 13.5% This Month: Near 300% Returns to Materialize at Today’s Price According to this Pro Analyst"
-        ],
-        "reason_ro": "Rocket Lab (RKLB) înregistrează creșteri de peste 6.5% susținută de lansarea reușită cu numărul 101 a vehiculului Electron și comenzi solide de 515 milioane de dolari pentru racheta Neutron. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-11-27T17:29:53.502917+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "NIO",
-        "direction": "long",
-        "price": 2.87,
-        "prev_close": 2.69,
-        "gap_pct": 6.51,
-        "change_pct": 6.51,
-        "stake_dollars": 15.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 2.83,
-        "target_price": 3.02,
-        "expected_profit_dollars": 0.79,
-        "max_loss_dollars": 0.22,
-        "headlines": [
-          "Beijing Calls in the 'National Team,' Silver Answers: 10 Metal Stocks To Watch Friday"
-        ],
-        "reason_ro": "NIO înregistrează o creștere solidă de 6.51% pe fondul măsurilor de stimulare și sprijin venite din partea Beijingului pentru sectorul metalelor și al tehnologiei. Având în vedere că am trecut de deschiderea volatilă a pieței și există un impuls intraday pozitiv clar, căutăm un profit rapid și controlat. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-11-27T17:30:01.146814+00:00"
+        "evaluated_at": "2026-11-30T13:43:59.341143+00:00"
       }
     ],
     "top_movers": [
       {
+        "symbol": "MU",
+        "price": 673.1,
+        "prev_close": 600.4,
+        "gap_pct": 12.11,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "MRVL",
+        "price": 144.83,
+        "prev_close": 130.86,
+        "gap_pct": 10.68,
+        "source": "watchlist_snapshot"
+      },
+      {
         "symbol": "LUNR",
-        "price": 9.97,
+        "price": 10.0,
         "prev_close": 9.13,
-        "gap_pct": 9.26,
+        "gap_pct": 9.53,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "RDW",
-        "price": 6.37,
+        "price": 6.44,
         "prev_close": 5.89,
-        "gap_pct": 8.15,
+        "gap_pct": 9.34,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "IONQ",
-        "price": 25.07,
-        "prev_close": 23.53,
-        "gap_pct": 6.57,
+        "symbol": "ARM",
+        "price": 175.49,
+        "prev_close": 161.66,
+        "gap_pct": 8.55,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "RKLB",
-        "price": 50.1,
-        "prev_close": 47.02,
-        "gap_pct": 6.55,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "NIO",
-        "price": 2.87,
-        "prev_close": 2.69,
-        "gap_pct": 6.51,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "MU",
-        "price": 639.13,
-        "prev_close": 600.4,
-        "gap_pct": 6.45,
+        "symbol": "TSLA",
+        "price": 411.9,
+        "prev_close": 380.2,
+        "gap_pct": 8.34,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "POM",
-        "price": 2.87,
+        "price": 3.12,
         "prev_close": 1.61,
-        "gap_pct": 78.27,
+        "gap_pct": 93.79,
         "source": "alpaca_movers"
       },
       {
         "symbol": "AEHL",
-        "price": 12.24,
+        "price": 12.9,
         "prev_close": 7.14,
-        "gap_pct": 71.46,
+        "gap_pct": 80.67,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "RETO",
-        "price": 5.72,
-        "prev_close": 3.82,
-        "gap_pct": 49.74,
+        "symbol": "ZYN",
+        "price": 2.43,
+        "prev_close": 10.1,
+        "gap_pct": -75.94,
         "source": "alpaca_movers"
       },
       {
         "symbol": "AIOK",
-        "price": 4.54,
+        "price": 4.52,
         "prev_close": 8.82,
-        "gap_pct": -48.53,
+        "gap_pct": -48.75,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-11-27T17:29:33.733642+00:00",
-    "telegram_sent_date": "2026-11-27"
+    "last_scan_at": "2026-11-30T13:43:28.678802+00:00",
+    "telegram_sent_date": "2026-11-30"
   },
   "spy_start_price": 767.64,
   "weekend_briefing": {
