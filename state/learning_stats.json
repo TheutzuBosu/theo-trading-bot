@@ -1,10 +1,10 @@
 {
   "meta_samples": 17,
   "meta_active": false,
-  "updated_at": "2026-11-27T12:31:08.765820-05:00",
-  "total_trades_analyzed": 113,
+  "updated_at": "2026-11-30T15:30:00.940643-05:00",
+  "total_trades_analyzed": 123,
   "hourly_multipliers": {
-    "09:00": 0.501,
+    "09:00": 0.658,
     "10:00": 1.0,
     "11:00": 1.0,
     "12:00": 1.0,
@@ -14,10 +14,10 @@
   },
   "retrained_today": false,
   "last_lessons": [
-    "Botul a cumpărat QCOM pe un impuls pozitiv, dar a închis poziția pe timp (fără mișcare în nicio direcție), pierzând 0,15$ din comisioane sau ezitare; **reținem** că nu trebuie să menținem tranzacții care stagnează.",
-    "Am ieșit din tranzacție din cauza expirării timpului înainte ca prețul să se miște, obținând un profit minor de 0,31 $ (1,44R), și reținem că trebuie să fim mai atenți la lipsa de impuls imediat după intrare.",
-    "Botul a ieșit din tranzacție din cauza expirării timpului cu un profit minim de 8 cenți, învățând că o veste bună nu garantează mișcări imediate de preț.",
-    "Botul a ieșit prematur din tranzacție pe bază de timp din cauza mizei înjumătățite de scanner, obținând un profit microscopic deși știrea era bună, iar lecția este că trebuie să corelăm miza automată cu miza planificată pentru a nu rata ținta.",
-    "Botul a închis prematur tranzacția pe acțiuni Unity din lipsă de timp, obținând un profit microscopic de 0,03 $, și reținem că trebuie ajustată limita de timp pentru a lăsa strategia să își atingă potențialul."
+    "Am ieșit din tranzacție din cauza expirării timpului (MFE/MAE zero), obținând un profit microscopic de 0,13 $; reținem că trebuie să evităm pozițiile fără volatilitate activă.",
+    "Botul a închis tranzacția pe LUNR la limită de timp cu un profit mic de 0,31 $, învățând că trebuie să evite ieșirile bazate strict pe ceas când lipsesc mișcările majore.",
+    "Botul a închis tranzacția pe MU cu un mic profit de 0,15 $ din cauza limitei de timp, reținând că trebuie să evităm ieșirile premature în momente de creștere puternică.",
+    "Botul a închis tranzacția la limită de timp cu un profit mic de 0,52 $, reținând că ieșirile programate pot tăia câștigurile chiar și în momente de impuls favorabil.",
+    "Botul a ieșit din tranzacție la limită de timp cu un profit infim, învățând că un impuls puternic de dimineață se poate stinge rapid fără să atingă ținta."
   ]
 }
