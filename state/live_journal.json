@@ -7,7 +7,8 @@
     "MOVER|MU|2026-12-01|long",
     "MOVER|PANW|2026-12-01|long",
     "MOVER|PLTR|2026-12-01|long",
-    "MOVER|RIOT|2026-12-01|long"
+    "MOVER|RIOT|2026-12-01|long",
+    "MOVER|SMCI|2026-12-01|long"
   ],
   "open_trades": {
     "MU": {
@@ -35,7 +36,7 @@
       "initial_risk_dollars": 0.2462,
       "equity_at_entry": 515.75,
       "partial_done": false,
-      "last_price": 703.6,
+      "last_price": 704.6,
       "entry_reason": "Micron înregistrează o creștere de peste 9% susținută de sentimentul pozitiv din sectorul de semiconductori și ignorarea concurenței din China. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $). · D33 Scanner: MU LONG -> BUY MU (miză ~16.42$, R:R 1:4.5)",
       "features": {
         "minute_of_day": 1.0,
@@ -75,7 +76,7 @@
       "initial_risk_dollars": 0.2476,
       "equity_at_entry": 515.75,
       "partial_done": false,
-      "last_price": 235.44,
+      "last_price": 235.79,
       "entry_reason": "CrowdStrike a anunțat un parteneriat strategic multi-miliardar cu AWS și a depășit 5 miliarde de dolari în vânzări pe AWS Marketplace, generând un impuls bullish puternic de +8.39% în pre-market. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $). · D33 Scanner: CRWD LONG -> BUY CRWD (miză ~16.45$, R:R 1:4.5)",
       "features": {
         "minute_of_day": 1.0,
@@ -115,7 +116,7 @@
       "initial_risk_dollars": 0.1477,
       "equity_at_entry": 515.26,
       "partial_done": false,
-      "last_price": 112.535,
+      "last_price": 112.1,
       "entry_reason": "COIN înregistrează o creștere solidă de peste 6% pe fondul relansării Bitcoin peste 61.000$ și a declarațiilor optimiste ale CEO-ului privind formarea unui minim de piață. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: COIN LONG -> BUY COIN (miză ~9.86$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 9.0,
@@ -155,7 +156,7 @@
       "initial_risk_dollars": 0.1969,
       "equity_at_entry": 515.26,
       "partial_done": false,
-      "last_price": 74.375,
+      "last_price": 74.07,
       "entry_reason": "HOOD crește cu +5.01% susținută de planurile de extindere a accesului la tranzacționare și sesiuni în weekend, demonstrând un impuls intraday puternic. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: HOOD LONG -> BUY HOOD (miză ~13.16$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 9.0,
@@ -195,7 +196,7 @@
       "initial_risk_dollars": 0.1434,
       "equity_at_entry": 515.26,
       "partial_done": false,
-      "last_price": 19.98,
+      "last_price": 19.995,
       "entry_reason": "RIOT înregistrează o mișcare tehnică puternică cu volum ridicat în sesiunea activă, depășind rezistența inițială. Intrare LONG cu miză 15 $, Risc:Reward 1:3.0 (risc -0.22 $ / țintă profit +0.67 $). · D33 Scanner: RIOT LONG -> BUY RIOT (miză ~9.87$, R:R 1:3.0)",
       "features": {
         "minute_of_day": 9.0,
@@ -235,7 +236,7 @@
       "initial_risk_dollars": 0.1646,
       "equity_at_entry": 515.26,
       "partial_done": false,
-      "last_price": 6.3,
+      "last_price": 6.27,
       "entry_reason": "MARA înregistrează o mișcare tehnică puternică cu volum ridicat în sesiunea activă, depășind pragul de deschidere fără știri directe negative. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MARA LONG -> BUY MARA (miză ~9.87$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 9.0,
@@ -275,7 +276,7 @@
       "initial_risk_dollars": 0.197,
       "equity_at_entry": 515.26,
       "partial_done": false,
-      "last_price": 176.14,
+      "last_price": 175.84,
       "entry_reason": "Palantir beneficiază de un upgrade puternic din partea Bernstein cu recomandare de 'Buy' și perspective de creștere enterprise pe platforma de AI, susținut de un impuls intraday pozitiv de +3.47%. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $). · D33 Scanner: PLTR LONG -> BUY PLTR (miză ~13.16$, R:R 1:4.5)",
       "features": {
         "minute_of_day": 9.0,
@@ -288,6 +289,46 @@
         "vol_ratio_14d": 1.5,
         "day_of_week": 1.0,
         "cost_to_risk": 0.0115
+      }
+    },
+    "SMCI": {
+      "trade_id": "theo-SMCI-L-202612010950",
+      "signal_symbol": "SMCI",
+      "signal_direction": "long",
+      "exec_symbol": "SMCI",
+      "exec_direction": "long",
+      "leverage": 1,
+      "signal_time": "2026-12-01T09:50:12.304452-05:00",
+      "entry_time": "2026-12-01T09:50:12.304452-05:00",
+      "entry_price": 25.114,
+      "qty": 0.5243,
+      "qty0": 0.5243,
+      "signal_entry_price": 25.11,
+      "signal_stop": 24.73,
+      "signal_initial_stop": 24.73,
+      "signal_target": 26.44,
+      "signal_stop_after_target": 25.3,
+      "exec_stop": 24.73,
+      "exec_initial_stop": 24.73,
+      "exec_target": 26.43,
+      "stop_order_id": "ef004418-f1d8-42ed-bd9c-7c775b3b7f4b",
+      "stop_seq": 0,
+      "initial_risk_dollars": 0.2013,
+      "equity_at_entry": 516.79,
+      "partial_done": false,
+      "last_price": 25.114,
+      "entry_reason": "Supermicro a lansat noi soluții de stocare de înaltă performanță pentru AI și a început producția de masă, generând un impuls intraday pozitiv de +5.81% după deschiderea sesiunii. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: SMCI LONG -> BUY SMCI (miză ~13.16$, R:R 1:3.5)",
+      "features": {
+        "minute_of_day": 20.0,
+        "dist_from_band_bps": 290.5,
+        "dist_from_vwap_bps": 174.3,
+        "rv_30m": 0.0076,
+        "sigma_14d": 0.0151,
+        "overnight_gap_bps": 581.0,
+        "ret_since_open_bps": 581.0,
+        "vol_ratio_14d": 1.5,
+        "day_of_week": 1.0,
+        "cost_to_risk": 0.0789
       }
     }
   },
