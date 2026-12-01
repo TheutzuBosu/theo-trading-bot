@@ -12,227 +12,222 @@
   "updated_at": "2026-11-30T15:30:00.940643-05:00",
   "positions": [],
   "premarket": {
-    "updated_at": "2026-11-30T14:29:36.047483+00:00",
+    "updated_at": "2026-12-01T13:44:01.270226+00:00",
     "risk_regime": "NORMAL",
     "quotes": {
       "SPY": {
-        "price": 730.07,
-        "prev_close": 728.86,
-        "gap_pct": 0.17
+        "price": 735.8,
+        "prev_close": 732.13,
+        "gap_pct": 0.5
       },
       "QQQ": {
-        "price": 654.61,
-        "prev_close": 650.8,
-        "gap_pct": 0.58
+        "price": 661.62,
+        "prev_close": 658.03,
+        "gap_pct": 0.55
       }
     },
-    "explanation_ro": "Piața deschide în ușoară creștere (SPY +0.17%, QQQ +0.58%), susținută de optimismul generat de datele solide privind PIB-ul Indiei și interesul continuu pentru acțiunile din sectorul semiconductorilor, în lipsa unor raportări financiare majore astăzi. Contextul macro stabil și evoluția moderată a prețului petrolului favorizează o ușoară direcție de cumpărare (Long) la deschidere pentru ambele instrumente.",
+    "explanation_ro": "Piața deschide în creștere moderată, cu SPY și QQQ înregistrând gap-uri pozitive de aproximativ 0,50%, susținute de un sentiment general optimist în pre-market. Investitorii ignoră temporar tensiunile geopolitice din Orientul Mijlociu și Europa, concentrându-se pe dinamica pozitivă din tehnologie, în special pe interesul ridicat pentru acțiuni precum Anthropic. Astfel, pentru deschiderea de astăzi, direcția favorizată este cea de Long, urmărind totodată volatilitatea generată de rezultatele financiare importante programate pentru companii precum CRWD, MDB și MRVL.",
     "headlines": [
-      "We're making a second buy in our other chip stock",
-      "India's GDP growth beats forecasts as consumers keep spending - Reuters",
-      "Toyflation? US holiday shoppers face rare price rises for playthings - Reuters",
-      "Is Israel's Eisenkot close to forming a government? - Reuters",
-      "Iran calls seized Starlink gear 'lawful spoils', does not address reported military use - Reuters",
-      "Oil gains but heads for first monthly loss since June on Middle East exports - Reuters"
+      "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
+      "Bidding for commercial real estate weakens, despite ample credit. Here's why",
+      "Anthropic shares are returning to their IPO highs. Traders are betting on even bigger gains",
+      "Iran will soon carry out plans to counter US blockade, Guards' navy official says - Reuters",
+      "COMMENTARY: Asia seaborne crude oil imports hit record high, but fuel remains tight - Reuters",
+      "Estonia seals Russia border with concrete blocks, razor wire amid sabotage fears - Reuters"
     ],
-    "earnings_today": [],
+    "earnings_today": [
+      {
+        "symbol": "CPRT",
+        "hour": "bmo",
+        "eps_estimate": 0.4057,
+        "eps_actual": 0.37,
+        "revenue_estimate": 1215628860,
+        "revenue_actual": 1210940000
+      },
+      {
+        "symbol": "CRDO",
+        "hour": "amc",
+        "eps_estimate": 1.3129,
+        "eps_actual": null,
+        "revenue_estimate": 542504676,
+        "revenue_actual": null
+      },
+      {
+        "symbol": "CRWD",
+        "hour": "",
+        "eps_estimate": 0.3176,
+        "eps_actual": null,
+        "revenue_estimate": 1559060616,
+        "revenue_actual": null
+      },
+      {
+        "symbol": "MDB",
+        "hour": "amc",
+        "eps_estimate": 1.6274,
+        "eps_actual": null,
+        "revenue_estimate": 770202305,
+        "revenue_actual": null
+      },
+      {
+        "symbol": "MRVL",
+        "hour": "amc",
+        "eps_estimate": 1.1133,
+        "eps_actual": null,
+        "revenue_estimate": 3220033175,
+        "revenue_actual": null
+      }
+    ],
     "opportunities": [
       {
         "action": "enter",
         "symbol": "PANW",
         "direction": "long",
-        "price": 408.4,
+        "price": 403.76,
         "prev_close": 366.81,
-        "gap_pct": 11.34,
-        "change_pct": 11.34,
-        "stake_dollars": 20.0,
-        "rr_ratio": 3.5,
+        "gap_pct": 10.07,
+        "change_pct": 10.07,
+        "stake_dollars": 25.0,
+        "rr_ratio": 4.5,
         "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 402.27,
-        "target_price": 429.84,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
+        "target_pct": 0.0675,
+        "stop_price": 397.7,
+        "target_price": 431.01,
+        "expected_profit_dollars": 1.69,
+        "max_loss_dollars": 0.38,
         "headlines": [
-          "Stock Market Today: Dow Up, Nvidia Dips Ahead Of Jensen Huang Testimony; Chip Stocks Pop (Live Coverage)",
-          "Palo Alto Networks holds No. 1 spot on the Roundtable 100",
-          "Palo Alto Soars 10% as AI Encryption Rumors Swirl Through Cybersecurity Stocks"
+          "Why Did Palo Alto Stock Jump 10% On Monday?",
+          "Stock Market Today: Tech Rebound Rolls On and the Musk Merger Talk Heats Up, but November Still Ends in the Red",
+          "3 Software Stocks Riding AI Demand Beyond Nvidia Stock"
         ],
-        "reason_ro": "PANW înregistrează o creștere puternică de peste 11%, susținută de zvonurile din piață privind inovații în inteligență artificială și criptare. Sesiunea NYSE este avansată, confirmând un impuls intraday solid și validat de volum. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "Palo Alto Networks crește cu 10.07% susținută de cererea puternică pentru AI și de o țintă de preț de 510$ din partea Wells Fargo, care consideră că scăderea anterioară a fost exagerată. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $).",
         "fractionable": true,
-        "evaluated_at": "2026-11-30T20:28:28.639726+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "LUNR",
-        "direction": "long",
-        "price": 10.89,
-        "prev_close": 10.0,
-        "gap_pct": 8.95,
-        "change_pct": 8.95,
-        "stake_dollars": 20.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 10.73,
-        "target_price": 11.46,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
-        "headlines": [],
-        "reason_ro": "LUNR înregistrează o mișcare tehnică puternică pe volum ridicat în timpul sesiunii active, depășind nivelul cheie de 10.00 $ cu o creștere de aproape 9%. Având în vedere că am trecut de primele 15 minute ale deschiderii, impulsul este confirmat de piață, justificând o intrare long cu risc strict gestionat. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-11-30T20:28:34.082990+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "CRWD",
-        "direction": "long",
-        "price": 234.64,
-        "prev_close": 217.0,
-        "gap_pct": 8.13,
-        "change_pct": 8.13,
-        "stake_dollars": 20.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 231.12,
-        "target_price": 246.96,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
-        "headlines": [
-          "Update: Wall Street Rises Intraday as Tech Stocks Advance",
-          "CrowdStrike Shares Jump After Unveiling Major AI Security Upgrades",
-          "CrowdStrike (CRWD) Stock Looks Fully Valued After Its Deal News"
-        ],
-        "reason_ro": "CRWD înregistrează o creștere puternică de peste 8% susținută de upgrade-ul la 'Strong Buy' și lansarea unor actualizări majore de securitate bazate pe AI. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-11-30T20:28:39.519346+00:00"
+        "evaluated_at": "2026-12-01T13:43:30.851607+00:00"
       },
       {
         "action": "enter",
         "symbol": "MU",
         "direction": "long",
-        "price": 696.57,
+        "price": 701.37,
         "prev_close": 644.56,
-        "gap_pct": 8.07,
-        "change_pct": 8.07,
-        "stake_dollars": 15.0,
-        "rr_ratio": 3.5,
+        "gap_pct": 8.81,
+        "change_pct": 8.81,
+        "stake_dollars": 20.0,
+        "rr_ratio": 4.5,
         "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 686.12,
-        "target_price": 733.14,
-        "expected_profit_dollars": 0.79,
-        "max_loss_dollars": 0.22,
+        "target_pct": 0.0675,
+        "stop_price": 690.85,
+        "target_price": 748.71,
+        "expected_profit_dollars": 1.35,
+        "max_loss_dollars": 0.3,
         "headlines": [
-          "Wall Street is bouncing back from its worst November since 2008, but AI bubble and Fed fears aren't going anywhere",
-          "SK Hynix Jumps 9%, Micron Surges 8% as Memory Rally Extends Ahead of Jensen Huang’s Congress Hearings; SanDisk Climbs 5%",
-          "Micron (MU) Turned $1,000 Into About $33,300 in 10 Years. Then Came a 48% Drop."
+          "Social Buzz: Wallstreetbets Stocks Mostly Advancing Premarket Tuesday; Bloom Energy, Nvidia to Open Higher",
+          "Traders Made “Gargantuan Purchases” of Micron Puts. I’d Rather Own the Stock",
+          "Memory Selloff Gives Investors a Shot at Market’s High Flyers"
         ],
-        "reason_ro": "Micron crește cu peste 8% susținută de un raliu puternic al sectorului de memorie și de expunerea solidă la inteligența artificială, în contextul audierilor lui Jensen Huang și al aprecierii globale a producătorilor de cipuri. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "Micron (MU) înregistrează o creștere puternică premarket de +8.81% pe fondul interesului ridicat în sectorul de cipuri și al sentimentului pozitiv din piață, impulsionat de Nvidia și cererea pentru memorie. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $).",
         "fractionable": true,
-        "evaluated_at": "2026-11-30T20:28:44.856664+00:00"
+        "evaluated_at": "2026-12-01T13:43:43.870985+00:00"
       },
       {
         "action": "enter",
-        "symbol": "GOOGL",
+        "symbol": "CRWD",
         "direction": "long",
-        "price": 292.21,
-        "prev_close": 274.71,
-        "gap_pct": 6.37,
-        "change_pct": 6.37,
-        "stake_dollars": 20.0,
-        "rr_ratio": 3.5,
+        "price": 235.2,
+        "prev_close": 217.0,
+        "gap_pct": 8.39,
+        "change_pct": 8.39,
+        "stake_dollars": 25.0,
+        "rr_ratio": 4.5,
         "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 287.83,
-        "target_price": 307.55,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
+        "target_pct": 0.0675,
+        "stop_price": 231.67,
+        "target_price": 251.08,
+        "expected_profit_dollars": 1.69,
+        "max_loss_dollars": 0.38,
         "headlines": [
-          "Crux AI seeks to expand $22B AI chips loan to $29B - report",
-          "Why Alphabet Stock Popped Today (And Why It Could Win Out in an AI-Related Shakeout)",
-          "Alphabet (GOOGL) Says Recursive Self Improvement Is Shaping Its Newest AI Models"
+          "CrowdStrike Expands Nvidia Partnership To Bring High-Performance AI Inference To Falcon Guardian",
+          "Why Did Palo Alto Stock Jump 10% On Monday?",
+          "CrowdStrike and NVIDIA Bring High-Performance AI Inference to Falcon Guardian"
         ],
-        "reason_ro": "GOOGL crește cu peste 6% susținută de includerea pe lista de cumpărare a Morgan Stanley, anunțul privind progresele în AI și extinderea finanțării pentru cipuri, depășind cu succes perioada inițială de volatilitate de la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "Extinderea parteneriatului strategic cu NVIDIA pentru integrarea inferenței AI de înaltă performanță în platforma Falcon Guardian generează un impuls puternic de creștere de peste 8%. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $).",
         "fractionable": true,
-        "evaluated_at": "2026-11-30T20:28:55.842634+00:00"
+        "evaluated_at": "2026-12-01T13:43:55.558238+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "PANW",
-        "price": 408.4,
+        "price": 403.76,
         "prev_close": 366.81,
-        "gap_pct": 11.34,
+        "gap_pct": 10.07,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "LUNR",
-        "price": 10.89,
+        "price": 10.95,
         "prev_close": 10.0,
-        "gap_pct": 8.95,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "CRWD",
-        "price": 234.64,
-        "prev_close": 217.0,
-        "gap_pct": 8.13,
+        "gap_pct": 9.5,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "MU",
-        "price": 696.57,
+        "price": 701.37,
         "prev_close": 644.56,
-        "gap_pct": 8.07,
+        "gap_pct": 8.81,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "ASTS",
-        "price": 28.82,
-        "prev_close": 26.87,
-        "gap_pct": 7.26,
+        "symbol": "RKLB",
+        "price": 55.27,
+        "prev_close": 50.9,
+        "gap_pct": 8.59,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "GOOGL",
-        "price": 292.21,
-        "prev_close": 274.71,
-        "gap_pct": 6.37,
+        "symbol": "CRWD",
+        "price": 235.2,
+        "prev_close": 217.0,
+        "gap_pct": 8.39,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "MARA",
+        "price": 6.05,
+        "prev_close": 5.59,
+        "gap_pct": 8.23,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "SLGL",
-        "price": 191.45,
+        "price": 193.84,
         "prev_close": 54.78,
-        "gap_pct": 249.49,
+        "gap_pct": 253.85,
         "source": "alpaca_movers"
       },
       {
         "symbol": "RETO",
-        "price": 13.14,
+        "price": 11.85,
         "prev_close": 5.48,
-        "gap_pct": 139.78,
+        "gap_pct": 116.24,
         "source": "alpaca_movers"
       },
       {
         "symbol": "SMMT",
-        "price": 19.94,
+        "price": 20.41,
         "prev_close": 10.63,
-        "gap_pct": 87.58,
+        "gap_pct": 92.0,
         "source": "alpaca_movers"
       },
       {
         "symbol": "APUS",
-        "price": 4.0,
+        "price": 4.22,
         "prev_close": 2.34,
-        "gap_pct": 71.15,
+        "gap_pct": 80.34,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-11-30T20:28:27.531718+00:00",
-    "telegram_sent_date": "2026-11-30"
+    "last_scan_at": "2026-12-01T13:43:27.251294+00:00",
+    "telegram_sent_date": "2026-12-01"
   },
   "spy_start_price": 767.64,
   "weekend_briefing": {
