@@ -5,11 +5,11 @@
     "entry_time": "2026-12-01T09:31:01.997809-05:00",
     "qty": 0.0699,
     "entry_price": 235.652,
-    "current_price": 234.59,
+    "current_price": 233.625,
     "stop": 232.11,
     "initial_stop": 232.11,
-    "unrealized_pnl": -0.07,
-    "unrealized_r": -0.3,
+    "unrealized_pnl": -0.14,
+    "unrealized_r": -0.57,
     "entry_reason": "CrowdStrike a anunțat un parteneriat strategic multi-miliardar cu AWS și a depășit 5 miliarde de dolari în vânzări pe AWS Marketplace, generând un impuls bullish puternic de +8.39% în pre-market. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $). · D33 Scanner: CRWD LONG -> BUY CRWD (miză ~16.45$, R:R 1:4.5)"
   },
   {
@@ -18,11 +18,11 @@
     "entry_time": "2026-12-01T09:31:01.997809-05:00",
     "qty": 0.0234,
     "entry_price": 700.882,
-    "current_price": 694.36,
+    "current_price": 694.735,
     "stop": 690.36,
     "initial_stop": 690.36,
-    "unrealized_pnl": -0.15,
-    "unrealized_r": -0.62,
+    "unrealized_pnl": -0.14,
+    "unrealized_r": -0.58,
     "entry_reason": "Micron înregistrează o creștere de peste 9% susținută de sentimentul pozitiv din sectorul de semiconductori și ignorarea concurenței din China. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $). · D33 Scanner: MU LONG -> BUY MU (miză ~16.42$, R:R 1:4.5)"
   }
 ]
