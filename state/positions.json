@@ -5,11 +5,11 @@
     "entry_time": "2026-12-01T09:39:06.188562-05:00",
     "qty": 0.0892,
     "entry_price": 110.696,
-    "current_price": 111.7696,
+    "current_price": 111.55,
     "stop": 109.04,
     "initial_stop": 109.04,
-    "unrealized_pnl": 0.1,
-    "unrealized_r": 0.65,
+    "unrealized_pnl": 0.08,
+    "unrealized_r": 0.52,
     "entry_reason": "COIN înregistrează o creștere solidă de peste 6% pe fondul relansării Bitcoin peste 61.000$ și a declarațiilor optimiste ale CEO-ului privind formarea unui minim de piață. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: COIN LONG -> BUY COIN (miză ~9.86$, R:R 1:3.5)"
   },
   {
@@ -18,11 +18,11 @@
     "entry_time": "2026-12-01T09:31:01.997809-05:00",
     "qty": 0.0699,
     "entry_price": 235.652,
-    "current_price": 235.15,
+    "current_price": 235.375,
     "stop": 232.11,
     "initial_stop": 232.11,
-    "unrealized_pnl": -0.04,
-    "unrealized_r": -0.14,
+    "unrealized_pnl": -0.02,
+    "unrealized_r": -0.08,
     "entry_reason": "CrowdStrike a anunțat un parteneriat strategic multi-miliardar cu AWS și a depășit 5 miliarde de dolari în vânzări pe AWS Marketplace, generând un impuls bullish puternic de +8.39% în pre-market. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $). · D33 Scanner: CRWD LONG -> BUY CRWD (miză ~16.45$, R:R 1:4.5)"
   },
   {
@@ -31,11 +31,11 @@
     "entry_time": "2026-12-01T09:39:06.188562-05:00",
     "qty": 0.1806,
     "entry_price": 72.84,
-    "current_price": 74.88,
+    "current_price": 74.74,
     "stop": 71.75,
     "initial_stop": 71.75,
-    "unrealized_pnl": 0.37,
-    "unrealized_r": 1.87,
+    "unrealized_pnl": 0.34,
+    "unrealized_r": 1.74,
     "entry_reason": "HOOD crește cu +5.01% susținută de planurile de extindere a accesului la tranzacționare și sesiuni în weekend, demonstrând un impuls intraday puternic. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: HOOD LONG -> BUY HOOD (miză ~13.16$, R:R 1:3.5)"
   },
   {
@@ -44,11 +44,11 @@
     "entry_time": "2026-12-01T09:39:06.188562-05:00",
     "qty": 0.8232,
     "entry_price": 6.0,
-    "current_price": 6.405,
+    "current_price": 6.402,
     "stop": 6.05,
     "initial_stop": 5.9,
     "unrealized_pnl": 0.33,
-    "unrealized_r": 2.03,
+    "unrealized_r": 2.01,
     "entry_reason": "MARA înregistrează o mișcare tehnică puternică cu volum ridicat în sesiunea activă, depășind pragul de deschidere fără știri directe negative. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MARA LONG -> BUY MARA (miză ~9.87$, R:R 1:3.5)"
   },
   {
@@ -57,11 +57,11 @@
     "entry_time": "2026-12-01T09:39:06.188562-05:00",
     "qty": 0.0757,
     "entry_price": 173.982,
-    "current_price": 179.215,
+    "current_price": 179.015,
     "stop": 171.38,
     "initial_stop": 171.38,
-    "unrealized_pnl": 0.4,
-    "unrealized_r": 2.01,
+    "unrealized_pnl": 0.38,
+    "unrealized_r": 1.93,
     "entry_reason": "Palantir beneficiază de un upgrade puternic din partea Bernstein cu recomandare de 'Buy' și perspective de creștere enterprise pe platforma de AI, susținut de un impuls intraday pozitiv de +3.47%. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $). · D33 Scanner: PLTR LONG -> BUY PLTR (miză ~13.16$, R:R 1:4.5)"
   },
   {
@@ -70,11 +70,11 @@
     "entry_time": "2026-12-01T09:39:06.188562-05:00",
     "qty": 0.505,
     "entry_price": 19.554,
-    "current_price": 19.97,
+    "current_price": 19.925,
     "stop": 19.27,
     "initial_stop": 19.27,
-    "unrealized_pnl": 0.21,
-    "unrealized_r": 1.46,
+    "unrealized_pnl": 0.19,
+    "unrealized_r": 1.31,
     "entry_reason": "RIOT înregistrează o mișcare tehnică puternică cu volum ridicat în sesiunea activă, depășind rezistența inițială. Intrare LONG cu miză 15 $, Risc:Reward 1:3.0 (risc -0.22 $ / țintă profit +0.67 $). · D33 Scanner: RIOT LONG -> BUY RIOT (miză ~9.87$, R:R 1:3.0)"
   }
 ]
