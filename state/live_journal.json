@@ -30,7 +30,7 @@
       "initial_risk_dollars": 0.2469,
       "equity_at_entry": 515.75,
       "partial_done": false,
-      "last_price": 394.45,
+      "last_price": 391.21,
       "entry_reason": "PANW crește cu peste 10% susținută de un target bullish de 510$ de la Wells Fargo și cerere puternică pentru securitate cibernetică bazată pe AI. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $). · D33 Scanner: PANW LONG -> BUY PANW (miză ~16.44$, R:R 1:4.5)",
       "features": {
         "minute_of_day": 1.0,
@@ -70,7 +70,7 @@
       "initial_risk_dollars": 0.2462,
       "equity_at_entry": 515.75,
       "partial_done": false,
-      "last_price": 700.882,
+      "last_price": 701.28,
       "entry_reason": "Micron înregistrează o creștere de peste 9% susținută de sentimentul pozitiv din sectorul de semiconductori și ignorarea concurenței din China. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $). · D33 Scanner: MU LONG -> BUY MU (miză ~16.42$, R:R 1:4.5)",
       "features": {
         "minute_of_day": 1.0,
@@ -110,7 +110,7 @@
       "initial_risk_dollars": 0.2476,
       "equity_at_entry": 515.75,
       "partial_done": false,
-      "last_price": 235.652,
+      "last_price": 234.73,
       "entry_reason": "CrowdStrike a anunțat un parteneriat strategic multi-miliardar cu AWS și a depășit 5 miliarde de dolari în vânzări pe AWS Marketplace, generând un impuls bullish puternic de +8.39% în pre-market. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $). · D33 Scanner: CRWD LONG -> BUY CRWD (miză ~16.45$, R:R 1:4.5)",
       "features": {
         "minute_of_day": 1.0,
