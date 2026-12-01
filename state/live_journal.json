@@ -120,7 +120,7 @@
       "initial_risk_dollars": 0.1969,
       "equity_at_entry": 515.26,
       "partial_done": false,
-      "last_price": 75.74,
+      "last_price": 75.87,
       "entry_reason": "HOOD crește cu +5.01% susținută de planurile de extindere a accesului la tranzacționare și sesiuni în weekend, demonstrând un impuls intraday puternic. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: HOOD LONG -> BUY HOOD (miză ~13.16$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 9.0,
@@ -160,7 +160,7 @@
       "initial_risk_dollars": 0.1434,
       "equity_at_entry": 515.26,
       "partial_done": false,
-      "last_price": 20.005,
+      "last_price": 20.05,
       "entry_reason": "RIOT înregistrează o mișcare tehnică puternică cu volum ridicat în sesiunea activă, depășind rezistența inițială. Intrare LONG cu miză 15 $, Risc:Reward 1:3.0 (risc -0.22 $ / țintă profit +0.67 $). · D33 Scanner: RIOT LONG -> BUY RIOT (miză ~9.87$, R:R 1:3.0)",
       "features": {
         "minute_of_day": 9.0,
@@ -200,7 +200,7 @@
       "initial_risk_dollars": 0.1646,
       "equity_at_entry": 515.26,
       "partial_done": true,
-      "last_price": 6.49,
+      "last_price": 6.5,
       "entry_reason": "MARA înregistrează o mișcare tehnică puternică cu volum ridicat în sesiunea activă, depășind pragul de deschidere fără știri directe negative. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MARA LONG -> BUY MARA (miză ~9.87$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 9.0,
@@ -240,7 +240,7 @@
       "initial_risk_dollars": 0.197,
       "equity_at_entry": 515.26,
       "partial_done": false,
-      "last_price": 179.58,
+      "last_price": 179.99,
       "entry_reason": "Palantir beneficiază de un upgrade puternic din partea Bernstein cu recomandare de 'Buy' și perspective de creștere enterprise pe platforma de AI, susținut de un impuls intraday pozitiv de +3.47%. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $). · D33 Scanner: PLTR LONG -> BUY PLTR (miză ~13.16$, R:R 1:4.5)",
       "features": {
         "minute_of_day": 9.0,
@@ -268,7 +268,7 @@
       "qty": 4.0431,
       "qty0": 4.0431,
       "signal_entry_price": 737.885,
-      "signal_stop": 736.9146113535514,
+      "signal_stop": 736.9195343300406,
       "signal_initial_stop": 736.8318206594747,
       "signal_target": 746.24943,
       "signal_stop_after_target": 737.096618,
@@ -280,7 +280,7 @@
       "initial_risk_dollars": 0.7682,
       "equity_at_entry": 515.09,
       "partial_done": false,
-      "last_price": 63.9,
+      "last_price": 63.95,
       "entry_reason": "D1b long: Close=738.13, band=738.11, VWAP=736.83, tp0=746.25 · D31: SPY LONG -> BUY SSO (2x) · AI p=0.60 · mult_oră=1.00",
       "features": {
         "minute_of_day": 133.0,
