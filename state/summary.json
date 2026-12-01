@@ -12,13 +12,13 @@
   "updated_at": "2026-11-30T15:30:00.940643-05:00",
   "positions": [],
   "premarket": {
-    "updated_at": "2026-12-01T13:44:01.270226+00:00",
+    "updated_at": "2026-12-01T14:29:33.047295+00:00",
     "risk_regime": "NORMAL",
     "quotes": {
       "SPY": {
-        "price": 735.8,
+        "price": 734.84,
         "prev_close": 732.13,
-        "gap_pct": 0.5
+        "gap_pct": 0.37
       },
       "QQQ": {
         "price": 661.62,
@@ -26,14 +26,14 @@
         "gap_pct": 0.55
       }
     },
-    "explanation_ro": "Piața deschide în creștere moderată, cu SPY și QQQ înregistrând gap-uri pozitive de aproximativ 0,50%, susținute de un sentiment general optimist în pre-market. Investitorii ignoră temporar tensiunile geopolitice din Orientul Mijlociu și Europa, concentrându-se pe dinamica pozitivă din tehnologie, în special pe interesul ridicat pentru acțiuni precum Anthropic. Astfel, pentru deschiderea de astăzi, direcția favorizată este cea de Long, urmărind totodată volatilitatea generată de rezultatele financiare importante programate pentru companii precum CRWD, MDB și MRVL.",
+    "explanation_ro": "Piața deschide pe verde, cu SPY în creștere la 734.84$ (+0.37%) și QQQ la 661.62$ (+0.55%), impulsionată de optimismul global din startul lunii decembrie și de entuziasmul din sectorul tehnologic legat de acțiunile Anthropic. Deși investitorii urmăresc rezultatele financiare importante de azi (precum CRWD, MDB și MRVL) și știrile macroeconomice, impulsul pozitiv din pre-market favorizează o direcție de tip Long la deschidere pentru ambele instrumente.",
     "headlines": [
+      "North Korea’s Kim Jong Un holds talks with China’s Xi in historic state visit",
+      "Jim Cramer's top 10 things to watch in the stock market Tuesday",
       "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
       "Bidding for commercial real estate weakens, despite ample credit. Here's why",
       "Anthropic shares are returning to their IPO highs. Traders are betting on even bigger gains",
-      "Iran will soon carry out plans to counter US blockade, Guards' navy official says - Reuters",
-      "COMMENTARY: Asia seaborne crude oil imports hit record high, but fuel remains tight - Reuters",
-      "Estonia seals Russia border with concrete blocks, razor wire amid sabotage fears - Reuters"
+      "World stocks kick off December with gains, dollar eases - Reuters"
     ],
     "earnings_today": [
       {
@@ -95,38 +95,38 @@
         "expected_profit_dollars": 1.69,
         "max_loss_dollars": 0.38,
         "headlines": [
+          "S&P 500 Premarket Movers: Gainers and Losers",
           "Why Did Palo Alto Stock Jump 10% On Monday?",
-          "Stock Market Today: Tech Rebound Rolls On and the Musk Merger Talk Heats Up, but November Still Ends in the Red",
-          "3 Software Stocks Riding AI Demand Beyond Nvidia Stock"
+          "Stock Market Today: Tech Rebound Rolls On and the Musk Merger Talk Heats Up, but November Still Ends in the Red"
         ],
-        "reason_ro": "Palo Alto Networks crește cu 10.07% susținută de cererea puternică pentru AI și de o țintă de preț de 510$ din partea Wells Fargo, care consideră că scăderea anterioară a fost exagerată. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $).",
+        "reason_ro": "PANW crește cu peste 10% susținută de un target bullish de 510$ de la Wells Fargo și cerere puternică pentru securitate cibernetică bazată pe AI. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-01T13:43:30.851607+00:00"
+        "evaluated_at": "2026-12-01T14:29:04.616702+00:00"
       },
       {
         "action": "enter",
         "symbol": "MU",
         "direction": "long",
-        "price": 701.37,
+        "price": 705.11,
         "prev_close": 644.56,
-        "gap_pct": 8.81,
-        "change_pct": 8.81,
-        "stake_dollars": 20.0,
+        "gap_pct": 9.39,
+        "change_pct": 9.39,
+        "stake_dollars": 25.0,
         "rr_ratio": 4.5,
         "stop_pct": 0.015,
         "target_pct": 0.0675,
-        "stop_price": 690.85,
-        "target_price": 748.71,
-        "expected_profit_dollars": 1.35,
-        "max_loss_dollars": 0.3,
+        "stop_price": 694.53,
+        "target_price": 752.7,
+        "expected_profit_dollars": 1.69,
+        "max_loss_dollars": 0.38,
         "headlines": [
-          "Social Buzz: Wallstreetbets Stocks Mostly Advancing Premarket Tuesday; Bloom Energy, Nvidia to Open Higher",
-          "Traders Made “Gargantuan Purchases” of Micron Puts. I’d Rather Own the Stock",
-          "Memory Selloff Gives Investors a Shot at Market’s High Flyers"
+          "HSBC’s framework flashes a Strong Buy signal: What it means for stocks",
+          "How Can Rapid HAMR Adoption Strengthen Seagate's Competitive Edge?",
+          "Nvidia Shares Jump. Its New AI Deals Stretch From U.S. Factories to Space"
         ],
-        "reason_ro": "Micron (MU) înregistrează o creștere puternică premarket de +8.81% pe fondul interesului ridicat în sectorul de cipuri și al sentimentului pozitiv din piață, impulsionat de Nvidia și cererea pentru memorie. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $).",
+        "reason_ro": "Micron înregistrează o creștere de peste 9% susținută de sentimentul pozitiv din sectorul de semiconductori și ignorarea concurenței din China. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-01T13:43:43.870985+00:00"
+        "evaluated_at": "2026-12-01T14:29:15.995162+00:00"
       },
       {
         "action": "enter",
@@ -145,13 +145,13 @@
         "expected_profit_dollars": 1.69,
         "max_loss_dollars": 0.38,
         "headlines": [
-          "CrowdStrike Expands Nvidia Partnership To Bring High-Performance AI Inference To Falcon Guardian",
-          "Why Did Palo Alto Stock Jump 10% On Monday?",
-          "CrowdStrike and NVIDIA Bring High-Performance AI Inference to Falcon Guardian"
+          "S&P 500 Premarket Movers: Gainers and Losers",
+          "CrowdStrike Expands Strategic Collaboration with AWS Through Multi-Billion-Dollar Commitment to Secure AI at Global Scale",
+          "CrowdStrike Surpasses $5 Billion in AWS Marketplace Sales"
         ],
-        "reason_ro": "Extinderea parteneriatului strategic cu NVIDIA pentru integrarea inferenței AI de înaltă performanță în platforma Falcon Guardian generează un impuls puternic de creștere de peste 8%. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $).",
+        "reason_ro": "CrowdStrike a anunțat un parteneriat strategic multi-miliardar cu AWS și a depășit 5 miliarde de dolari în vânzări pe AWS Marketplace, generând un impuls bullish puternic de +8.39% în pre-market. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-01T13:43:55.558238+00:00"
+        "evaluated_at": "2026-12-01T14:29:33.047252+00:00"
       }
     ],
     "top_movers": [
@@ -171,9 +171,16 @@
       },
       {
         "symbol": "MU",
-        "price": 701.37,
+        "price": 705.11,
         "prev_close": 644.56,
-        "gap_pct": 8.81,
+        "gap_pct": 9.39,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "MARA",
+        "price": 6.08,
+        "prev_close": 5.59,
+        "gap_pct": 8.77,
         "source": "watchlist_snapshot"
       },
       {
@@ -188,13 +195,6 @@
         "price": 235.2,
         "prev_close": 217.0,
         "gap_pct": 8.39,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "MARA",
-        "price": 6.05,
-        "prev_close": 5.59,
-        "gap_pct": 8.23,
         "source": "watchlist_snapshot"
       },
       {
@@ -226,7 +226,7 @@
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-01T13:43:27.251294+00:00",
+    "last_scan_at": "2026-12-01T14:29:01.837141+00:00",
     "telegram_sent_date": "2026-12-01"
   },
   "spy_start_price": 767.64,
