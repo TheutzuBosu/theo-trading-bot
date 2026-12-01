@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 515.45,
-  "total_pnl": 15.45,
-  "total_pnl_pct": 3.09,
-  "today_pnl": -0.3,
-  "today_pnl_pct": -0.06,
-  "current_drawdown_pct": -0.06,
+  "equity": 515.21,
+  "total_pnl": 15.21,
+  "total_pnl_pct": 3.04,
+  "today_pnl": -0.54,
+  "today_pnl_pct": -0.1,
+  "current_drawdown_pct": -0.11,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-01T13:19:24.658910-05:00",
+  "updated_at": "2026-12-01T13:20:32.081024-05:00",
   "positions": [
     {
       "symbol": "AMD",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-01T12:27:56.193380-05:00",
       "qty": 0.0325,
       "entry_price": 461.614,
-      "current_price": 459.641,
+      "current_price": 459.17,
       "stop": 454.69,
       "initial_stop": 454.69,
-      "unrealized_pnl": -0.06,
-      "unrealized_r": -0.28,
+      "unrealized_pnl": -0.08,
+      "unrealized_r": -0.35,
       "entry_reason": "AMD înregistrează o creștere puternică de +7.83% susținută de rapoarte favorabile privind piața globală a GPU-urilor pentru AI și perspective solide de creștere în sectorul tehnologic. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: AMD LONG -> BUY AMD (miză ~15.00$, R:R 1:3.5)"
     },
     {
@@ -30,11 +30,11 @@
       "entry_time": "2026-12-01T09:39:06.188562-05:00",
       "qty": 0.0892,
       "entry_price": 110.696,
-      "current_price": 110.95,
+      "current_price": 110.825,
       "stop": 109.04,
       "initial_stop": 109.04,
-      "unrealized_pnl": 0.02,
-      "unrealized_r": 0.15,
+      "unrealized_pnl": 0.01,
+      "unrealized_r": 0.08,
       "entry_reason": "COIN înregistrează o creștere solidă de peste 6% pe fondul relansării Bitcoin peste 61.000$ și a declarațiilor optimiste ale CEO-ului privind formarea unui minim de piață. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: COIN LONG -> BUY COIN (miză ~9.86$, R:R 1:3.5)"
     },
     {
@@ -43,11 +43,11 @@
       "entry_time": "2026-12-01T09:39:06.188562-05:00",
       "qty": 0.1806,
       "entry_price": 72.84,
-      "current_price": 75.06,
+      "current_price": 74.99,
       "stop": 71.75,
       "initial_stop": 71.75,
-      "unrealized_pnl": 0.4,
-      "unrealized_r": 2.04,
+      "unrealized_pnl": 0.39,
+      "unrealized_r": 1.97,
       "entry_reason": "HOOD crește cu +5.01% susținută de planurile de extindere a accesului la tranzacționare și sesiuni în weekend, demonstrând un impuls intraday puternic. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: HOOD LONG -> BUY HOOD (miză ~13.16$, R:R 1:3.5)"
     },
     {
@@ -56,11 +56,11 @@
       "entry_time": "2026-12-01T12:59:45.440213-05:00",
       "qty": 0.71,
       "entry_price": 28.138,
-      "current_price": 28.11,
+      "current_price": 28.035,
       "stop": 27.72,
       "initial_stop": 27.72,
-      "unrealized_pnl": -0.02,
-      "unrealized_r": -0.07,
+      "unrealized_pnl": -0.07,
+      "unrealized_r": -0.25,
       "entry_reason": "IONQ înregistrează o mișcare tehnică puternică cu creștere de peste 7% pe volum ridicat în timpul sesiunii active de la New York. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: IONQ LONG -> BUY IONQ (miză ~20.00$, R:R 1:3.5)"
     },
     {
@@ -69,11 +69,11 @@
       "entry_time": "2026-12-01T09:39:06.188562-05:00",
       "qty": 0.8232,
       "entry_price": 6.0,
-      "current_price": 6.46,
+      "current_price": 6.44,
       "stop": 6.05,
       "initial_stop": 5.9,
-      "unrealized_pnl": 0.38,
-      "unrealized_r": 2.3,
+      "unrealized_pnl": 0.36,
+      "unrealized_r": 2.2,
       "entry_reason": "MARA înregistrează o mișcare tehnică puternică cu volum ridicat în sesiunea activă, depășind pragul de deschidere fără știri directe negative. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MARA LONG -> BUY MARA (miză ~9.87$, R:R 1:3.5)"
     },
     {
@@ -82,11 +82,11 @@
       "entry_time": "2026-12-01T09:39:06.188562-05:00",
       "qty": 0.0757,
       "entry_price": 173.982,
-      "current_price": 179.2,
+      "current_price": 179.45,
       "stop": 171.38,
       "initial_stop": 171.38,
-      "unrealized_pnl": 0.4,
-      "unrealized_r": 2.01,
+      "unrealized_pnl": 0.41,
+      "unrealized_r": 2.1,
       "entry_reason": "Palantir beneficiază de un upgrade puternic din partea Bernstein cu recomandare de 'Buy' și perspective de creștere enterprise pe platforma de AI, susținut de un impuls intraday pozitiv de +3.47%. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $). · D33 Scanner: PLTR LONG -> BUY PLTR (miză ~13.16$, R:R 1:4.5)"
     },
     {
@@ -95,11 +95,11 @@
       "entry_time": "2026-12-01T11:45:01.484184-05:00",
       "qty": 2.3312,
       "entry_price": 75.2571,
-      "current_price": 75.5,
+      "current_price": 75.43,
       "stop": 74.99,
       "initial_stop": 74.99,
-      "unrealized_pnl": 0.57,
-      "unrealized_r": 0.91,
+      "unrealized_pnl": 0.4,
+      "unrealized_r": 0.65,
       "entry_reason": "D1b long: Close=666.87, band=666.69, VWAP=663.75, tp0=674.21 · D31: QQQ LONG -> BUY QLD (2x) · AI p=0.60 · mult_oră=1.00"
     },
     {
@@ -108,11 +108,11 @@
       "entry_time": "2026-12-01T09:39:06.188562-05:00",
       "qty": 0.505,
       "entry_price": 19.554,
-      "current_price": 19.815,
+      "current_price": 19.825,
       "stop": 19.27,
       "initial_stop": 19.27,
-      "unrealized_pnl": 0.13,
-      "unrealized_r": 0.92,
+      "unrealized_pnl": 0.14,
+      "unrealized_r": 0.95,
       "entry_reason": "RIOT înregistrează o mișcare tehnică puternică cu volum ridicat în sesiunea activă, depășind rezistența inițială. Intrare LONG cu miză 15 $, Risc:Reward 1:3.0 (risc -0.22 $ / țintă profit +0.67 $). · D33 Scanner: RIOT LONG -> BUY RIOT (miză ~9.87$, R:R 1:3.0)"
     }
   ],
@@ -187,22 +187,22 @@
         "action": "enter",
         "symbol": "MARA",
         "direction": "long",
-        "price": 6.45,
+        "price": 6.44,
         "prev_close": 5.76,
-        "gap_pct": 11.89,
-        "change_pct": 11.89,
-        "stake_dollars": 15.0,
-        "rr_ratio": 3.0,
-        "stop_pct": 0.02,
-        "target_pct": 0.06,
-        "stop_price": 6.32,
-        "target_price": 6.84,
-        "expected_profit_dollars": 0.9,
+        "gap_pct": 11.81,
+        "change_pct": 11.81,
+        "stake_dollars": 20.0,
+        "rr_ratio": 3.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0525,
+        "stop_price": 6.34,
+        "target_price": 6.78,
+        "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [],
-        "reason_ro": "MARA înregistrează o mișcare tehnică puternică cu un salt de +11.89% pe volum ridicat în timpul sesiunii active, oferind un momentum intraday favorabil pentru o poziție lungă. Intrare LONG cu miză 15 $, Risc:Reward 1:3.0 (risc -0.30 $ / țintă profit +0.90 $).",
+        "reason_ro": "MARA înregistrează o mișcare tehnică puternică pe volum ridicat în timpul sesiunii active, cu o creștere de peste 11%, oferind un momentum intraday favorabil pentru o poziție de tip long. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-01T18:09:52.504239+00:00"
+        "evaluated_at": "2026-12-01T18:20:34.280364+00:00"
       },
       {
         "action": "enter",
@@ -225,88 +225,92 @@
           "NIO Inc. Provides November 2026 Delivery Update",
           "NIO Sees Q4 Sales $4.386B-$4.563B"
         ],
-        "reason_ro": "NIO este în scădere accentuată (-9.84%) pe fondul livrărilor slabe din noiembrie și al slăbiciunii mărcii principale, oferind o oportunitate clară de sell on strength/continuare pe partea de short. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "NIO înregistrează o scădere puternică de -9.84% după raportarea rezultatelor financiare mixte și a scăderii livrărilor în noiembrie cu 5.4%, indicând o presiune de vânzare accentuată în timpul sesiunii curente. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-01T18:09:58.840401+00:00"
+        "evaluated_at": "2026-12-01T18:20:39.757522+00:00"
       },
       {
         "action": "enter",
         "symbol": "HOOD",
         "direction": "long",
-        "price": 74.95,
+        "price": 74.97,
         "prev_close": 69.31,
-        "gap_pct": 8.14,
-        "change_pct": 8.14,
+        "gap_pct": 8.17,
+        "change_pct": 8.17,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 73.83,
-        "target_price": 78.88,
+        "stop_price": 73.85,
+        "target_price": 78.91,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
-          "A Robinhood Director Just Put $15 Million Into HOOD Stock Near Its 52-Week Low",
-          "Bitcoin's bear market is now the longest ever — and by far the shallowest",
-          "Crypto-linked stocks bounce as Bitcoin tops $60,000, but ETF outflows signal fragility"
+          "Robinhood Markets vs. S&P Global: Which Financial Stock Is a Better Buy for 2027?",
+          "Jensen Huang faces Congress. Should you still bet on Nvidia?",
+          "A Robinhood Director Just Put $15 Million Into HOOD Stock Near Its 52-Week Low"
         ],
-        "reason_ro": "HOOD crește cu peste 8% susținută de achiziții masive ale unui director de 15 milioane dolari și de raliul crypto provocat de depășirea pragului de 60.000$ de către Bitcoin. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "HOOD înregistrează o creștere puternică de peste 8%, susținută de achiziții masive din partea unui director (15 milioane $) și de extinderea serviciilor de tranzacționare în weekend. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-01T18:10:04.808398+00:00"
+        "evaluated_at": "2026-12-01T18:20:45.398371+00:00"
       },
       {
         "action": "enter",
-        "symbol": "IONQ",
+        "symbol": "AMD",
         "direction": "long",
-        "price": 28.25,
-        "prev_close": 26.27,
-        "gap_pct": 7.52,
-        "change_pct": 7.52,
-        "stake_dollars": 20.0,
-        "rr_ratio": 3.5,
+        "price": 458.88,
+        "prev_close": 427.66,
+        "gap_pct": 7.3,
+        "change_pct": 7.3,
+        "stake_dollars": 25.0,
+        "rr_ratio": 4.5,
         "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 27.83,
-        "target_price": 29.73,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
-        "headlines": [],
-        "reason_ro": "IONQ înregistrează o mișcare tehnică puternică cu o creștere de +7.52% pe volum ridicat în timpul sesiunii active NYSE, confirmând un impuls intraday favorabil pentru o continuare bullish. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "target_pct": 0.0675,
+        "stop_price": 452.0,
+        "target_price": 489.85,
+        "expected_profit_dollars": 1.69,
+        "max_loss_dollars": 0.38,
+        "headlines": [
+          "Mark Zuckerberg Wants 6 Gigawatts of AMD Chips Which is Why I Can’t Stop Buying the Stock",
+          "Nvidia, Cerebras, Bloom Energy, Anthropic, Marvell, and More Stocks That Explain Today’s Market",
+          "AMD shares surge 8% as Waymo taps chipmaker for autonomous driving platform"
+        ],
+        "reason_ro": "AMD înregistrează o creștere puternică de peste 7%, impulsionată de parteneriatul strategic cu Waymo pentru platforma lor de conducere autonomă și cererea masivă pentru cipuri din partea giganților din tehnologie. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-01T18:10:10.947881+00:00"
+        "evaluated_at": "2026-12-01T18:20:51.022714+00:00"
       },
       {
         "action": "enter",
         "symbol": "SMCI",
         "direction": "long",
-        "price": 25.54,
+        "price": 25.49,
         "prev_close": 23.77,
-        "gap_pct": 7.45,
-        "change_pct": 7.45,
-        "stake_dollars": 20.0,
+        "gap_pct": 7.24,
+        "change_pct": 7.24,
+        "stake_dollars": 25.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 25.16,
-        "target_price": 26.88,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
+        "stop_price": 25.11,
+        "target_price": 26.83,
+        "expected_profit_dollars": 1.31,
+        "max_loss_dollars": 0.38,
         "headlines": [
-          "Super Micro Stock Rises 1.4% as AI Server Expansion Continues",
-          "What Is Super Micro Computer (SMCI) Changing With Its New AI Data Center Stack?",
-          "Supermicro Launches 1U All-Flash DBox Built to Run the VAST AI OS, Delivering Nearly 3PB of High-Performance Storage for Large-Scale AI and Enterprise Workloads"
+          "Should You Sell Cheap Super Micro Stock Now?",
+          "Super Micro Stock Jumps on Major AI Expansion as Revenue Nears $20 Billion",
+          "Super Micro Stock Rises 1.4% as AI Server Expansion Continues"
         ],
-        "reason_ro": "SMCI beneficiază de un impuls pozitiv susținut de lansarea noului sistem de stocare pentru AI și extinderea centrelor de date, menținând un trend intraday bullish activ după deschiderea sesiunii principale. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "SMCI înregistrează o creștere solidă de 7.24% susținută de știri fundamentale puternice privind expansiunea infrastructurii AI și lansarea de noi produse de stocare de înaltă performanță. Intrare LONG cu miză 25 $, Risc:Reward 1:3.5 (risc -0.38 $ / țintă profit +1.31 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-01T18:10:16.979502+00:00"
+        "evaluated_at": "2026-12-01T18:20:56.631491+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "MARA",
-        "price": 6.45,
+        "price": 6.44,
         "prev_close": 5.76,
-        "gap_pct": 11.89,
+        "gap_pct": 11.81,
         "source": "watchlist_snapshot"
       },
       {
@@ -318,30 +322,30 @@
       },
       {
         "symbol": "HOOD",
-        "price": 74.95,
+        "price": 74.97,
         "prev_close": 69.31,
-        "gap_pct": 8.14,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "IONQ",
-        "price": 28.25,
-        "prev_close": 26.27,
-        "gap_pct": 7.52,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "SMCI",
-        "price": 25.54,
-        "prev_close": 23.77,
-        "gap_pct": 7.45,
+        "gap_pct": 8.17,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "AMD",
-        "price": 457.73,
+        "price": 458.88,
         "prev_close": 427.66,
-        "gap_pct": 7.03,
+        "gap_pct": 7.3,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "SMCI",
+        "price": 25.49,
+        "prev_close": 23.77,
+        "gap_pct": 7.24,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "IONQ",
+        "price": 28.06,
+        "prev_close": 26.27,
+        "gap_pct": 6.81,
         "source": "watchlist_snapshot"
       },
       {
@@ -353,27 +357,27 @@
       },
       {
         "symbol": "JEM",
-        "price": 11.03,
+        "price": 13.98,
         "prev_close": 1.85,
-        "gap_pct": 496.22,
+        "gap_pct": 655.68,
         "source": "alpaca_movers"
       },
       {
         "symbol": "GLAS",
-        "price": 2.18,
+        "price": 2.24,
         "prev_close": 1.18,
-        "gap_pct": 84.33,
+        "gap_pct": 89.68,
         "source": "alpaca_movers"
       },
       {
         "symbol": "BIAF",
-        "price": 2.62,
+        "price": 2.6,
         "prev_close": 1.48,
-        "gap_pct": 76.69,
+        "gap_pct": 75.68,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-01T18:09:50.659398+00:00",
+    "last_scan_at": "2026-12-01T18:20:32.081028+00:00",
     "telegram_sent_date": "2026-12-01"
   },
   "spy_start_price": 767.64,
