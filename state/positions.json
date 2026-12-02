@@ -5,11 +5,11 @@
     "entry_time": "2026-12-02T11:45:25.507678-05:00",
     "qty": 0.2218,
     "entry_price": 67.662,
-    "current_price": 66.93,
+    "current_price": 66.96,
     "stop": 66.66,
     "initial_stop": 66.66,
     "unrealized_pnl": -0.16,
-    "unrealized_r": -0.73,
+    "unrealized_r": -0.7,
     "entry_reason": "AFRM înregistrează o mișcare tehnică puternică pe volum în sesiunea activă, cu o creștere de +3.30%, confirmând un momentum intraday favorabil după trecerea primei ore de tranzacționare. Intrare LONG cu miză 15 $, Risc:Reward 1:3.0 (risc -0.22 $ / țintă profit +0.67 $). · D33 Scanner: AFRM LONG -> BUY AFRM (miză ~15.00$, R:R 1:3.0)"
   },
   {
@@ -18,11 +18,11 @@
     "entry_time": "2026-12-02T09:39:14.825993-05:00",
     "qty": 0.0697,
     "entry_price": 224.846,
-    "current_price": 232.635,
+    "current_price": 232.5,
     "stop": 221.47,
     "initial_stop": 221.47,
-    "unrealized_pnl": 0.54,
-    "unrealized_r": 2.31,
+    "unrealized_pnl": 0.53,
+    "unrealized_r": 2.27,
     "entry_reason": "CEO-ul CrowdStrike a anunțat că clienții Fortune 50 au oprit implementările Frontier-Lab până când acestea au fost securizate de CrowdStrike, oferind un catalizator fundamental puternic pentru o revenire din scăderea intraday de -3.48%. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: CRWD LONG -> BUY CRWD (miză ~15.67$, R:R 1:3.5)"
   },
   {
@@ -31,7 +31,7 @@
     "entry_time": "2026-12-02T09:31:13.424395-05:00",
     "qty": 0.215,
     "entry_price": 72.876,
-    "current_price": 75.525,
+    "current_price": 75.53,
     "stop": 71.79,
     "initial_stop": 71.79,
     "unrealized_pnl": 0.57,
@@ -44,11 +44,11 @@
     "entry_time": "2026-12-02T10:53:54.936016-05:00",
     "qty": 0.0141,
     "entry_price": 1419.552,
-    "current_price": 1409.31,
+    "current_price": 1408.535,
     "stop": 1398.26,
     "initial_stop": 1398.26,
-    "unrealized_pnl": -0.14,
-    "unrealized_r": -0.48,
+    "unrealized_pnl": -0.16,
+    "unrealized_r": -0.52,
     "entry_reason": "Eli Lilly înregistrează o creștere puternică de +3.05% susținută de extinderea cererii pentru medicamente și rezultate pozitive pentru portofoliul de hematologie la ASH Annual Meeting 2026, completate de presiunea pusă pe rivalul Novo Nordisk. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: LLY LONG -> BUY LLY (miză ~20.01$, R:R 1:3.5)"
   },
   {
@@ -70,7 +70,7 @@
     "entry_time": "2026-12-02T09:39:14.825993-05:00",
     "qty": 2.0999,
     "entry_price": 4.54,
-    "current_price": 4.4701,
+    "current_price": 4.47,
     "stop": 4.4,
     "initial_stop": 4.4,
     "unrealized_pnl": -0.15,
@@ -83,11 +83,11 @@
     "entry_time": "2026-12-02T09:31:13.424395-05:00",
     "qty": 0.7893,
     "entry_price": 19.906,
-    "current_price": 20.52,
+    "current_price": 20.485,
     "stop": 19.61,
     "initial_stop": 19.61,
-    "unrealized_pnl": 0.48,
-    "unrealized_r": 2.07,
+    "unrealized_pnl": 0.46,
+    "unrealized_r": 1.96,
     "entry_reason": "RIOT înregistrează o mișcare tehnică puternică cu volum ridicat la deschidere (+5.69%), susținută de sentimentul pozitiv din sectorul crypto, oferind un momentum intraday favorabil pentru o poziție lungă. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: RIOT LONG -> BUY RIOT (miză ~15.66$, R:R 1:3.5)"
   }
 ]
