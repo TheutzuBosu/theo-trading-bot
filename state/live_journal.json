@@ -2,6 +2,7 @@
   "processed_signals": [
     "MOVER|CRWD|2026-12-02|long",
     "MOVER|HOOD|2026-12-02|long",
+    "MOVER|MRNA|2026-12-02|long",
     "MOVER|NVDA|2026-12-02|short",
     "MOVER|RIOT|2026-12-02|long",
     "QQQ|2026-12-01T10:57:00-05:00|long",
@@ -35,7 +36,7 @@
       "initial_risk_dollars": 0.2335,
       "equity_at_entry": 516.41,
       "partial_done": false,
-      "last_price": 74.56,
+      "last_price": 74.65,
       "entry_reason": "Cathie Wood a cumpărat acțiuni Robinhood în valoare de 6,1 milioane de dolari, stârnind un interes puternic pe partea de cumpărare, completat de planurile companiei privind tranzacționarea în weekend. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: HOOD LONG -> BUY HOOD (miză ~15.66$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 1.0,
@@ -75,7 +76,7 @@
       "initial_risk_dollars": 0.2336,
       "equity_at_entry": 516.41,
       "partial_done": false,
-      "last_price": 19.99,
+      "last_price": 20.13,
       "entry_reason": "RIOT înregistrează o mișcare tehnică puternică cu volum ridicat la deschidere (+5.69%), susținută de sentimentul pozitiv din sectorul crypto, oferind un momentum intraday favorabil pentru o poziție lungă. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: RIOT LONG -> BUY RIOT (miză ~15.66$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 1.0,
@@ -115,7 +116,7 @@
       "initial_risk_dollars": 0.294,
       "equity_at_entry": 516.5,
       "partial_done": false,
-      "last_price": 4.56,
+      "last_price": 4.57,
       "entry_reason": "NVDA scade cu 3.5% în urma audierilor din Congres în care CEO-ul Huang a recunoscut deturnarea de cipuri AI spre China, menținând un risc regulatoriu ridicat și presiune de vânzare. Intrare SHORT cu miză 25 $, Risc:Reward 1:3.5 (risc -0.38 $ / țintă profit +1.31 $). · D33 Scanner: NVDA SHORT -> BUY NVD (miză ~9.53$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 9.0,
@@ -155,7 +156,7 @@
       "initial_risk_dollars": 0.2353,
       "equity_at_entry": 516.5,
       "partial_done": false,
-      "last_price": 225.67,
+      "last_price": 225.69,
       "entry_reason": "CEO-ul CrowdStrike a anunțat că clienții Fortune 50 au oprit implementările Frontier-Lab până când acestea au fost securizate de CrowdStrike, oferind un catalizator fundamental puternic pentru o revenire din scăderea intraday de -3.48%. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: CRWD LONG -> BUY CRWD (miză ~15.67$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 9.0,
@@ -168,6 +169,46 @@
         "vol_ratio_14d": 1.5,
         "day_of_week": 2.0,
         "cost_to_risk": 0.0089
+      }
+    },
+    "MRNA": {
+      "trade_id": "theo-MRNA-L-202612021001",
+      "signal_symbol": "MRNA",
+      "signal_direction": "long",
+      "exec_symbol": "MRNA",
+      "exec_direction": "long",
+      "leverage": 1,
+      "signal_time": "2026-12-02T10:01:17.451853-05:00",
+      "entry_time": "2026-12-02T10:01:17.451853-05:00",
+      "entry_price": 258.66,
+      "qty": 0.0773,
+      "qty0": 0.0773,
+      "signal_entry_price": 258.66,
+      "signal_stop": 254.78,
+      "signal_initial_stop": 254.78,
+      "signal_target": 272.23,
+      "signal_stop_after_target": 260.6,
+      "exec_stop": 254.78,
+      "exec_initial_stop": 254.78,
+      "exec_target": 272.18,
+      "stop_order_id": "407f3666-b9fa-45c5-91d9-f5ee97748ac7",
+      "stop_seq": 0,
+      "initial_risk_dollars": 0.2999,
+      "equity_at_entry": 517.14,
+      "partial_done": false,
+      "last_price": 258.66,
+      "entry_reason": "MRNA înregistrează o creștere puternică de +7.92% în prima parte a sesiunii principale NYSE, susținută de un momentum intraday solid și interes ridicat din partea investitorilor. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: MRNA LONG -> BUY MRNA (miză ~19.99$, R:R 1:3.5)",
+      "features": {
+        "minute_of_day": 31.0,
+        "dist_from_band_bps": 396.0,
+        "dist_from_vwap_bps": 237.6,
+        "rv_30m": 0.0075,
+        "sigma_14d": 0.015,
+        "overnight_gap_bps": 792.0,
+        "ret_since_open_bps": 792.0,
+        "vol_ratio_14d": 1.5,
+        "day_of_week": 2.0,
+        "cost_to_risk": 0.0077
       }
     }
   },
