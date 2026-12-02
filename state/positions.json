@@ -5,11 +5,11 @@
     "entry_time": "2026-12-02T11:45:25.507678-05:00",
     "qty": 0.2218,
     "entry_price": 67.662,
-    "current_price": 67.08,
+    "current_price": 66.97,
     "stop": 66.66,
     "initial_stop": 66.66,
-    "unrealized_pnl": -0.13,
-    "unrealized_r": -0.58,
+    "unrealized_pnl": -0.15,
+    "unrealized_r": -0.69,
     "entry_reason": "AFRM înregistrează o mișcare tehnică puternică pe volum în sesiunea activă, cu o creștere de +3.30%, confirmând un momentum intraday favorabil după trecerea primei ore de tranzacționare. Intrare LONG cu miză 15 $, Risc:Reward 1:3.0 (risc -0.22 $ / țintă profit +0.67 $). · D33 Scanner: AFRM LONG -> BUY AFRM (miză ~15.00$, R:R 1:3.0)"
   },
   {
@@ -18,11 +18,11 @@
     "entry_time": "2026-12-02T09:39:14.825993-05:00",
     "qty": 0.0697,
     "entry_price": 224.846,
-    "current_price": 232.36,
+    "current_price": 232.1749,
     "stop": 221.47,
     "initial_stop": 221.47,
-    "unrealized_pnl": 0.52,
-    "unrealized_r": 2.23,
+    "unrealized_pnl": 0.51,
+    "unrealized_r": 2.17,
     "entry_reason": "CEO-ul CrowdStrike a anunțat că clienții Fortune 50 au oprit implementările Frontier-Lab până când acestea au fost securizate de CrowdStrike, oferind un catalizator fundamental puternic pentru o revenire din scăderea intraday de -3.48%. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: CRWD LONG -> BUY CRWD (miză ~15.67$, R:R 1:3.5)"
   },
   {
@@ -31,11 +31,11 @@
     "entry_time": "2026-12-02T09:31:13.424395-05:00",
     "qty": 0.215,
     "entry_price": 72.876,
-    "current_price": 75.43,
+    "current_price": 75.455,
     "stop": 71.79,
     "initial_stop": 71.79,
     "unrealized_pnl": 0.55,
-    "unrealized_r": 2.35,
+    "unrealized_r": 2.37,
     "entry_reason": "Cathie Wood a cumpărat acțiuni Robinhood în valoare de 6,1 milioane de dolari, stârnind un interes puternic pe partea de cumpărare, completat de planurile companiei privind tranzacționarea în weekend. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: HOOD LONG -> BUY HOOD (miză ~15.66$, R:R 1:3.5)"
   },
   {
@@ -44,10 +44,10 @@
     "entry_time": "2026-12-02T10:53:54.936016-05:00",
     "qty": 0.0141,
     "entry_price": 1419.552,
-    "current_price": 1412.09,
+    "current_price": 1412.195,
     "stop": 1398.26,
     "initial_stop": 1398.26,
-    "unrealized_pnl": -0.11,
+    "unrealized_pnl": -0.1,
     "unrealized_r": -0.35,
     "entry_reason": "Eli Lilly înregistrează o creștere puternică de +3.05% susținută de extinderea cererii pentru medicamente și rezultate pozitive pentru portofoliul de hematologie la ASH Annual Meeting 2026, completate de presiunea pusă pe rivalul Novo Nordisk. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: LLY LONG -> BUY LLY (miză ~20.01$, R:R 1:3.5)"
   },
@@ -57,11 +57,11 @@
     "entry_time": "2026-12-02T10:12:01.738697-05:00",
     "qty": 2.3697,
     "entry_price": 6.33,
-    "current_price": 6.315,
+    "current_price": 6.355,
     "stop": 6.23,
     "initial_stop": 6.23,
-    "unrealized_pnl": -0.04,
-    "unrealized_r": -0.15,
+    "unrealized_pnl": 0.06,
+    "unrealized_r": 0.25,
     "entry_reason": "MARA Holdings a finalizat o tranzacție majoră de 1,5 miliarde de dolari și și-a schimbat direcția strategică, generând un impuls pozitiv puternic pe un volum susținut în timpul sesiunii curente. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MARA LONG -> BUY MARA (miză ~15.00$, R:R 1:3.5)"
   },
   {
@@ -70,11 +70,11 @@
     "entry_time": "2026-12-02T09:39:14.825993-05:00",
     "qty": 2.0999,
     "entry_price": 4.54,
-    "current_price": 4.5129,
+    "current_price": 4.5074,
     "stop": 4.4,
     "initial_stop": 4.4,
-    "unrealized_pnl": -0.06,
-    "unrealized_r": -0.19,
+    "unrealized_pnl": -0.07,
+    "unrealized_r": -0.23,
     "entry_reason": "NVDA scade cu 3.5% în urma audierilor din Congres în care CEO-ul Huang a recunoscut deturnarea de cipuri AI spre China, menținând un risc regulatoriu ridicat și presiune de vânzare. Intrare SHORT cu miză 25 $, Risc:Reward 1:3.5 (risc -0.38 $ / țintă profit +1.31 $). · D33 Scanner: NVDA SHORT -> BUY NVD (miză ~9.53$, R:R 1:3.5)"
   },
   {
@@ -83,11 +83,11 @@
     "entry_time": "2026-12-02T09:31:13.424395-05:00",
     "qty": 0.7893,
     "entry_price": 19.906,
-    "current_price": 20.335,
+    "current_price": 20.45,
     "stop": 19.61,
     "initial_stop": 19.61,
-    "unrealized_pnl": 0.34,
-    "unrealized_r": 1.45,
+    "unrealized_pnl": 0.43,
+    "unrealized_r": 1.84,
     "entry_reason": "RIOT înregistrează o mișcare tehnică puternică cu volum ridicat la deschidere (+5.69%), susținută de sentimentul pozitiv din sectorul crypto, oferind un momentum intraday favorabil pentru o poziție lungă. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: RIOT LONG -> BUY RIOT (miză ~15.66$, R:R 1:3.5)"
   }
 ]
