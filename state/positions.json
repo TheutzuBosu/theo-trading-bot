@@ -5,11 +5,11 @@
     "entry_time": "2026-12-02T09:31:13.424395-05:00",
     "qty": 0.215,
     "entry_price": 72.876,
-    "current_price": 73.43,
+    "current_price": 73.42,
     "stop": 71.79,
     "initial_stop": 71.79,
     "unrealized_pnl": 0.12,
-    "unrealized_r": 0.51,
+    "unrealized_r": 0.5,
     "entry_reason": "Cathie Wood a cumpărat acțiuni Robinhood în valoare de 6,1 milioane de dolari, stârnind un interes puternic pe partea de cumpărare, completat de planurile companiei privind tranzacționarea în weekend. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: HOOD LONG -> BUY HOOD (miză ~15.66$, R:R 1:3.5)"
   },
   {
@@ -18,11 +18,11 @@
     "entry_time": "2026-12-02T09:31:13.424395-05:00",
     "qty": 0.7893,
     "entry_price": 19.906,
-    "current_price": 19.98,
+    "current_price": 19.995,
     "stop": 19.61,
     "initial_stop": 19.61,
-    "unrealized_pnl": 0.06,
-    "unrealized_r": 0.25,
+    "unrealized_pnl": 0.07,
+    "unrealized_r": 0.3,
     "entry_reason": "RIOT înregistrează o mișcare tehnică puternică cu volum ridicat la deschidere (+5.69%), susținută de sentimentul pozitiv din sectorul crypto, oferind un momentum intraday favorabil pentru o poziție lungă. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: RIOT LONG -> BUY RIOT (miză ~15.66$, R:R 1:3.5)"
   }
 ]
