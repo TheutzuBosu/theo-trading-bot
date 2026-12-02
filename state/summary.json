@@ -9,7 +9,7 @@
   "today_pnl_pct": 0.14,
   "current_drawdown_pct": 0.0,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-02T11:02:49.719192-05:00",
+  "updated_at": "2026-12-02T11:03:55.889092-05:00",
   "positions": [
     {
       "symbol": "CRWD",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-02T09:39:14.825993-05:00",
       "qty": 0.0697,
       "entry_price": 224.846,
-      "current_price": 228.4,
+      "current_price": 228.5,
       "stop": 221.47,
       "initial_stop": 221.47,
       "unrealized_pnl": 0.25,
-      "unrealized_r": 1.05,
+      "unrealized_r": 1.08,
       "entry_reason": "CEO-ul CrowdStrike a anunțat că clienții Fortune 50 au oprit implementările Frontier-Lab până când acestea au fost securizate de CrowdStrike, oferind un catalizator fundamental puternic pentru o revenire din scăderea intraday de -3.48%. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: CRWD LONG -> BUY CRWD (miză ~15.67$, R:R 1:3.5)"
     },
     {
@@ -30,11 +30,11 @@
       "entry_time": "2026-12-02T09:31:13.424395-05:00",
       "qty": 0.215,
       "entry_price": 72.876,
-      "current_price": 75.33,
+      "current_price": 75.2001,
       "stop": 71.79,
       "initial_stop": 71.79,
-      "unrealized_pnl": 0.53,
-      "unrealized_r": 2.26,
+      "unrealized_pnl": 0.5,
+      "unrealized_r": 2.14,
       "entry_reason": "Cathie Wood a cumpărat acțiuni Robinhood în valoare de 6,1 milioane de dolari, stârnind un interes puternic pe partea de cumpărare, completat de planurile companiei privind tranzacționarea în weekend. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: HOOD LONG -> BUY HOOD (miză ~15.66$, R:R 1:3.5)"
     },
     {
@@ -43,11 +43,11 @@
       "entry_time": "2026-12-02T10:53:54.936016-05:00",
       "qty": 0.0141,
       "entry_price": 1419.552,
-      "current_price": 1420.4881,
+      "current_price": 1420.98,
       "stop": 1398.26,
       "initial_stop": 1398.26,
-      "unrealized_pnl": 0.01,
-      "unrealized_r": 0.04,
+      "unrealized_pnl": 0.02,
+      "unrealized_r": 0.07,
       "entry_reason": "Eli Lilly înregistrează o creștere puternică de +3.05% susținută de extinderea cererii pentru medicamente și rezultate pozitive pentru portofoliul de hematologie la ASH Annual Meeting 2026, completate de presiunea pusă pe rivalul Novo Nordisk. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: LLY LONG -> BUY LLY (miză ~20.01$, R:R 1:3.5)"
     },
     {
@@ -69,11 +69,11 @@
       "entry_time": "2026-12-02T09:39:14.825993-05:00",
       "qty": 2.0999,
       "entry_price": 4.54,
-      "current_price": 4.54,
+      "current_price": 4.55,
       "stop": 4.4,
       "initial_stop": 4.4,
-      "unrealized_pnl": 0.0,
-      "unrealized_r": 0.0,
+      "unrealized_pnl": 0.02,
+      "unrealized_r": 0.07,
       "entry_reason": "NVDA scade cu 3.5% în urma audierilor din Congres în care CEO-ul Huang a recunoscut deturnarea de cipuri AI spre China, menținând un risc regulatoriu ridicat și presiune de vânzare. Intrare SHORT cu miză 25 $, Risc:Reward 1:3.5 (risc -0.38 $ / țintă profit +1.31 $). · D33 Scanner: NVDA SHORT -> BUY NVD (miză ~9.53$, R:R 1:3.5)"
     },
     {
@@ -82,11 +82,11 @@
       "entry_time": "2026-12-02T09:31:13.424395-05:00",
       "qty": 0.7893,
       "entry_price": 19.906,
-      "current_price": 20.2154,
+      "current_price": 20.21,
       "stop": 19.61,
       "initial_stop": 19.61,
       "unrealized_pnl": 0.24,
-      "unrealized_r": 1.05,
+      "unrealized_r": 1.03,
       "entry_reason": "RIOT înregistrează o mișcare tehnică puternică cu volum ridicat la deschidere (+5.69%), susținută de sentimentul pozitiv din sectorul crypto, oferind un momentum intraday favorabil pentru o poziție lungă. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: RIOT LONG -> BUY RIOT (miză ~15.66$, R:R 1:3.5)"
     }
   ],
@@ -161,16 +161,16 @@
         "action": "enter",
         "symbol": "NIO",
         "direction": "short",
-        "price": 2.53,
+        "price": 2.54,
         "prev_close": 2.67,
-        "gap_pct": -5.24,
-        "change_pct": -5.24,
+        "gap_pct": -5.06,
+        "change_pct": -5.06,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 2.57,
-        "target_price": 2.4,
+        "stop_price": 2.58,
+        "target_price": 2.41,
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
         "headlines": [
@@ -178,49 +178,49 @@
           "NIO (NYSE:NIO) Stock Falls After Q3 Results Expose Lingering Losses",
           "Stock Market Today, Dec. 1: Nio Sinks on Weaker Fourth-Quarter Revenue Outlook"
         ],
-        "reason_ro": "NIO scade cu 5.24% pe fondul pierderilor raportate în Q3 și al unui ghid de venituri slab pentru Q4, oferind un momentum negativ puternic în timpul sesiunii principale. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "NIO scade puternic cu peste 5% în urma rezultatelor financiare slabe pentru Q3 și a unui outlook de venituri dezamăgitor pentru Q4. Trendul intraday este clar descendent, susținut de știri fundamentale negative. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-02T15:54:03.302896+00:00"
+        "evaluated_at": "2026-12-02T16:04:06.444050+00:00"
       },
       {
         "action": "enter",
         "symbol": "INTC",
         "direction": "short",
-        "price": 59.38,
+        "price": 59.7,
         "prev_close": 62.52,
-        "gap_pct": -5.02,
-        "change_pct": -5.02,
-        "stake_dollars": 15.0,
+        "gap_pct": -4.49,
+        "change_pct": -4.49,
+        "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 60.27,
-        "target_price": 56.26,
-        "expected_profit_dollars": 0.79,
-        "max_loss_dollars": 0.22,
+        "stop_price": 60.6,
+        "target_price": 56.57,
+        "expected_profit_dollars": 1.05,
+        "max_loss_dollars": 0.3,
         "headlines": [
           "Taiwan Semiconductor is Down 10% in 6 Months: This Wall Street Desk Says 165% Gains to Come",
           "How Google went from an AI slump to number two",
           "Trump’s Portfolio Traded Nvidia 44 Times This Year. A Government Stake Is “Probably Not Too Late,” He Says"
         ],
-        "reason_ro": "INTC înregistrează o scădere puternică de peste 5% pe fondul unor știri politice controversate legate de o potențială cedare de acțiuni către stat și presiuni la nivelul conducerii, creând un momentum negativ clar pentru continuarea tendinței de scădere intraday. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "INTC scade cu 4.49% pe fondul știrilor negative legate de presiunile politice și guvernamentale privind cedarea de acțiuni, creând un momentum descendent clar după deschiderea ședinței. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-02T15:54:10.298971+00:00"
+        "evaluated_at": "2026-12-02T16:04:14.236941+00:00"
       },
       {
         "action": "enter",
         "symbol": "NVDA",
         "direction": "short",
-        "price": 151.08,
+        "price": 151.09,
         "prev_close": 156.75,
-        "gap_pct": -3.62,
-        "change_pct": -3.62,
+        "gap_pct": -3.61,
+        "change_pct": -3.61,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 153.35,
-        "target_price": 143.15,
+        "stop_price": 153.36,
+        "target_price": 143.16,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -228,49 +228,24 @@
           "Stock Market Today: Dow Jones Rises, Nasdaq Falls As Lawmakers Criticize Nvidia CEO Huang (Live Coverage)",
           "Use Nvidia’s Bounce to Exit Above $170—Why $157 Still Carries Too Much Regulatory Risk"
         ],
-        "reason_ro": "NVDA scade puternic cu 3.62% pe fondul audierilor din Congres în care CEO-ul Huang a recunoscut deturnarea de cipuri AI către China, creând un catalizator negativ clar pentru un trend intraday de sell-off. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "NVDA scade puternic cu 3.61% pe fondul audierilor din Congres în care CEO-ul Huang a recunoscut deturnarea de cipuri AI către China, creând un catalizator negativ clar pentru o poziție de sell/short în timpul sesiunii principale. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-02T15:54:16.473761+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "ARM",
-        "direction": "short",
-        "price": 174.01,
-        "prev_close": 179.56,
-        "gap_pct": -3.09,
-        "change_pct": -3.09,
-        "stake_dollars": 20.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 176.62,
-        "target_price": 164.87,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
-        "headlines": [
-          "Arm Holdings (ARM) Extends Strong Growth, Is The Upside Already Priced In?",
-          "Arm Holdings (ARM) Takes A Stake In AI CPU Startup",
-          "Intel’s Custom Chip Run Rate Tops $5B Under CEO Lip-Bu Tan — Now It’s Coming For Arm’s Server Chip Designs"
-        ],
-        "reason_ro": "ARM înregistrează o scădere de peste 3% pe fondul știrilor că Intel își intensifică competiția pe segmentul de cipuri pentru servere prin divizia sa custom, exercitând o presiune descendentă clară asupra acțiunii în timpul sesiunii principale. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-02T15:54:22.354761+00:00"
+        "evaluated_at": "2026-12-02T16:04:21.665351+00:00"
       },
       {
         "action": "enter",
         "symbol": "LLY",
         "direction": "long",
-        "price": 1419.59,
+        "price": 1421.49,
         "prev_close": 1377.62,
-        "gap_pct": 3.05,
-        "change_pct": 3.05,
+        "gap_pct": 3.18,
+        "change_pct": 3.18,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 1398.3,
-        "target_price": 1494.12,
+        "stop_price": 1400.17,
+        "target_price": 1496.12,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -278,84 +253,84 @@
           "Lilly showcases growing hematology portfolio with new results for Jaypirca (pirtobrutinib) across CLL settings and updated data for first-in-class type II JAK2 inhibitor at 2026 ASH Annual Meeting",
           "Novo Nordisk Cuts More Jobs in Denmark Amid Eli Lilly Rivalry"
         ],
-        "reason_ro": "Eli Lilly înregistrează o creștere puternică de +3.05% susținută de extinderea cererii pentru medicamente și rezultate pozitive pentru portofoliul de hematologie la ASH Annual Meeting 2026, completate de presiunea pusă pe rivalul Novo Nordisk. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "Eli Lilly înregistrează o creștere solidă de peste 3% susținută de date clinice pozitive pentru Jaypirca la ASH 2026 și de extinderea capacităților de producție pe fondul cererii ridicate de medicamente. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-02T15:54:29.429599+00:00"
+        "evaluated_at": "2026-12-02T16:04:33.922948+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "MRNA",
-        "price": 256.51,
+        "price": 256.67,
         "prev_close": 238.57,
-        "gap_pct": 7.52,
+        "gap_pct": 7.58,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "NIO",
-        "price": 2.53,
+        "price": 2.54,
         "prev_close": 2.67,
-        "gap_pct": -5.24,
+        "gap_pct": -5.06,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "INTC",
-        "price": 59.38,
+        "price": 59.7,
         "prev_close": 62.52,
-        "gap_pct": -5.02,
+        "gap_pct": -4.49,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "NVDA",
-        "price": 151.08,
+        "price": 151.09,
         "prev_close": 156.75,
-        "gap_pct": -3.62,
+        "gap_pct": -3.61,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "ARM",
-        "price": 174.01,
-        "prev_close": 179.56,
-        "gap_pct": -3.09,
+        "symbol": "LCID",
+        "price": 2.72,
+        "prev_close": 2.81,
+        "gap_pct": -3.2,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "LLY",
-        "price": 1419.59,
+        "price": 1421.49,
         "prev_close": 1377.62,
-        "gap_pct": 3.05,
+        "gap_pct": 3.18,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "VGAS",
-        "price": 2.94,
-        "prev_close": 1.0,
-        "gap_pct": 194.34,
-        "source": "alpaca_movers"
-      },
-      {
         "symbol": "EZGO",
-        "price": 3.59,
+        "price": 3.75,
         "prev_close": 1.24,
-        "gap_pct": 189.52,
+        "gap_pct": 202.22,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "TWG",
-        "price": 3.24,
-        "prev_close": 1.58,
-        "gap_pct": 105.06,
+        "symbol": "VGAS",
+        "price": 3.0,
+        "prev_close": 1.0,
+        "gap_pct": 200.86,
         "source": "alpaca_movers"
       },
       {
         "symbol": "JEM",
-        "price": 23.28,
+        "price": 25.32,
         "prev_close": 14.03,
-        "gap_pct": 65.93,
+        "gap_pct": 80.51,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "TWG",
+        "price": 2.83,
+        "prev_close": 1.58,
+        "gap_pct": 79.43,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-02T15:53:54.936020+00:00",
+    "last_scan_at": "2026-12-02T16:03:55.889100+00:00",
     "telegram_sent_date": "2026-12-02"
   },
   "spy_start_price": 767.64,
