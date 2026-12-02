@@ -36,7 +36,7 @@
       "initial_risk_dollars": 0.2335,
       "equity_at_entry": 516.41,
       "partial_done": false,
-      "last_price": 74.65,
+      "last_price": 74.59,
       "entry_reason": "Cathie Wood a cumpărat acțiuni Robinhood în valoare de 6,1 milioane de dolari, stârnind un interes puternic pe partea de cumpărare, completat de planurile companiei privind tranzacționarea în weekend. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: HOOD LONG -> BUY HOOD (miză ~15.66$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 1.0,
@@ -116,7 +116,7 @@
       "initial_risk_dollars": 0.294,
       "equity_at_entry": 516.5,
       "partial_done": false,
-      "last_price": 4.57,
+      "last_price": 4.58,
       "entry_reason": "NVDA scade cu 3.5% în urma audierilor din Congres în care CEO-ul Huang a recunoscut deturnarea de cipuri AI spre China, menținând un risc regulatoriu ridicat și presiune de vânzare. Intrare SHORT cu miză 25 $, Risc:Reward 1:3.5 (risc -0.38 $ / țintă profit +1.31 $). · D33 Scanner: NVDA SHORT -> BUY NVD (miză ~9.53$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 9.0,
@@ -156,7 +156,7 @@
       "initial_risk_dollars": 0.2353,
       "equity_at_entry": 516.5,
       "partial_done": false,
-      "last_price": 225.69,
+      "last_price": 227.69,
       "entry_reason": "CEO-ul CrowdStrike a anunțat că clienții Fortune 50 au oprit implementările Frontier-Lab până când acestea au fost securizate de CrowdStrike, oferind un catalizator fundamental puternic pentru o revenire din scăderea intraday de -3.48%. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: CRWD LONG -> BUY CRWD (miză ~15.67$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 9.0,
@@ -196,7 +196,7 @@
       "initial_risk_dollars": 0.2999,
       "equity_at_entry": 517.14,
       "partial_done": false,
-      "last_price": 258.66,
+      "last_price": 258.62,
       "entry_reason": "MRNA înregistrează o creștere puternică de +7.92% în prima parte a sesiunii principale NYSE, susținută de un momentum intraday solid și interes ridicat din partea investitorilor. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: MRNA LONG -> BUY MRNA (miză ~19.99$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 31.0,
