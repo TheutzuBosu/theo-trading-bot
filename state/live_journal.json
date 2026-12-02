@@ -35,7 +35,7 @@
       "initial_risk_dollars": 0.2335,
       "equity_at_entry": 516.41,
       "partial_done": false,
-      "last_price": 75.13,
+      "last_price": 75.085,
       "entry_reason": "Cathie Wood a cumpărat acțiuni Robinhood în valoare de 6,1 milioane de dolari, stârnind un interes puternic pe partea de cumpărare, completat de planurile companiei privind tranzacționarea în weekend. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: HOOD LONG -> BUY HOOD (miză ~15.66$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 1.0,
@@ -75,7 +75,7 @@
       "initial_risk_dollars": 0.2336,
       "equity_at_entry": 516.41,
       "partial_done": false,
-      "last_price": 20.12,
+      "last_price": 20.35,
       "entry_reason": "RIOT înregistrează o mișcare tehnică puternică cu volum ridicat la deschidere (+5.69%), susținută de sentimentul pozitiv din sectorul crypto, oferind un momentum intraday favorabil pentru o poziție lungă. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: RIOT LONG -> BUY RIOT (miză ~15.66$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 1.0,
@@ -155,7 +155,7 @@
       "initial_risk_dollars": 0.2353,
       "equity_at_entry": 516.5,
       "partial_done": false,
-      "last_price": 225.81,
+      "last_price": 225.78,
       "entry_reason": "CEO-ul CrowdStrike a anunțat că clienții Fortune 50 au oprit implementările Frontier-Lab până când acestea au fost securizate de CrowdStrike, oferind un catalizator fundamental puternic pentru o revenire din scăderea intraday de -3.48%. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: CRWD LONG -> BUY CRWD (miză ~15.67$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 9.0,
