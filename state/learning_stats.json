@@ -1,10 +1,10 @@
 {
   "meta_samples": 21,
   "meta_active": false,
-  "updated_at": "2026-12-01T15:30:42.450723-05:00",
-  "total_trades_analyzed": 139,
+  "updated_at": "2026-12-02T15:30:47.973464-05:00",
+  "total_trades_analyzed": 147,
   "hourly_multipliers": {
-    "09:00": 0.783,
+    "09:00": 0.95,
     "10:00": 1.0,
     "11:00": 1.0,
     "12:00": 1.0,
@@ -14,10 +14,10 @@
   },
   "retrained_today": false,
   "last_lessons": [
-    "Am închis tranzacția pe MARA la limită de timp cu un profit mic de 0,41 $ și reținem că trebuie să evităm ieșirile bazate strict pe timp când prețul nu se mișcă deloc (MFE/MAE zero).",
-    "Botul a ieșit din tranzacție din cauza expirării timpului (MFE/MAE zero), dar a închis pe profit minim de 0,6 $ datorită mișcării inițiale bune a acțiunii; reținem că trebuie să optimizăm filtrele de timp pentru a lăsa tranzacțiile câștigătoare să se dezvolte.",
-    "Am ieșit din tranzacție pe bază de timp după ce a atins un vârf bun de 3.66R, obținând un profit modest de 1.69$ (2.7R); reținem că trebuie să închidem mai repede sau să mutăm nivelul de profit când momentumul scade.",
-    "Tranzacția a fost închisă prematur din cauza timpului, generând un profit minor de 0,18$, iar lecția este că trebuie să lăsăm pozițiile să evolueze conform strategiei, fără a le tăia prea devreme.",
-    "Tranzacția pe RKLB a fost închisă de timp fără nicio mișcare de preț, generând o pierdere minimă de 3 cenți, iar lecția este că trebuie să evităm intrările bazate doar pe entuziasmul de moment când lipsesc volumele de continuare."
+    "Am ieșit din poziție la limită de timp cu un profit mic de 0,49 $ (2,11R), reținând că lipsa mișcării a invalidat potențialul maxim al știrii.",
+    "Botul a cumpărat acțiuni LLY pe bază de știri bune, dar a închis poziția pe 0 în minus după expirarea timpului, reținând că avântul fundamental nu a generat mișcarea de preț așteptată în intervalul alocat.",
+    "Tranzacția a eșuat din cauza expirării timpului fără nicio mișcare a prețului, așa că reținem să evităm intrările bazate pe știri când lipsesc volumele active.",
+    "Botul a cumpărat din greșeală pe termen scurt un activ pe care intenționa să-l vândă în lipsă (short), pierzând 0,17 $ din cauza timpului scurs, așa că pe viitor trebuie să corectăm neapărat direcția ordinului în scanner.",
+    "Am ieșit prematur din cauza expirării timpului pe un impuls bun, obținând un profit mic de 0,72 $ (3,06R), și reținem să ajustăm regulile de timp pentru a lăsa profitul să crească complet."
   ]
 }
