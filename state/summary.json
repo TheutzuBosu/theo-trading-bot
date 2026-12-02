@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 517.58,
-  "total_pnl": 17.58,
+  "equity": 517.61,
+  "total_pnl": 17.61,
   "total_pnl_pct": 3.52,
-  "today_pnl": 1.17,
+  "today_pnl": 1.2,
   "today_pnl_pct": 0.23,
   "current_drawdown_pct": 0.0,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-02T14:13:53.060033-05:00",
+  "updated_at": "2026-12-02T14:14:58.222230-05:00",
   "positions": [
     {
       "symbol": "CRWD",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-02T09:39:14.825993-05:00",
       "qty": 0.0348,
       "entry_price": 224.846,
-      "current_price": 236.255,
+      "current_price": 235.755,
       "stop": 226.53,
       "initial_stop": 221.47,
-      "unrealized_pnl": 0.4,
-      "unrealized_r": 1.69,
+      "unrealized_pnl": 0.38,
+      "unrealized_r": 1.62,
       "entry_reason": "CEO-ul CrowdStrike a anunțat că clienții Fortune 50 au oprit implementările Frontier-Lab până când acestea au fost securizate de CrowdStrike, oferind un catalizator fundamental puternic pentru o revenire din scăderea intraday de -3.48%. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: CRWD LONG -> BUY CRWD (miză ~15.67$, R:R 1:3.5)"
     },
     {
@@ -30,11 +30,11 @@
       "entry_time": "2026-12-02T09:31:13.424395-05:00",
       "qty": 0.215,
       "entry_price": 72.876,
-      "current_price": 75.38,
+      "current_price": 75.345,
       "stop": 71.79,
       "initial_stop": 71.79,
-      "unrealized_pnl": 0.54,
-      "unrealized_r": 2.31,
+      "unrealized_pnl": 0.53,
+      "unrealized_r": 2.27,
       "entry_reason": "Cathie Wood a cumpărat acțiuni Robinhood în valoare de 6,1 milioane de dolari, stârnind un interes puternic pe partea de cumpărare, completat de planurile companiei privind tranzacționarea în weekend. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: HOOD LONG -> BUY HOOD (miză ~15.66$, R:R 1:3.5)"
     },
     {
@@ -43,7 +43,7 @@
       "entry_time": "2026-12-02T10:53:54.936016-05:00",
       "qty": 0.0141,
       "entry_price": 1419.552,
-      "current_price": 1408.32,
+      "current_price": 1408.315,
       "stop": 1398.26,
       "initial_stop": 1398.26,
       "unrealized_pnl": -0.16,
@@ -56,11 +56,11 @@
       "entry_time": "2026-12-02T10:12:01.738697-05:00",
       "qty": 2.3697,
       "entry_price": 6.33,
-      "current_price": 6.3701,
+      "current_price": 6.3799,
       "stop": 6.23,
       "initial_stop": 6.23,
-      "unrealized_pnl": 0.1,
-      "unrealized_r": 0.4,
+      "unrealized_pnl": 0.12,
+      "unrealized_r": 0.5,
       "entry_reason": "MARA Holdings a finalizat o tranzacție majoră de 1,5 miliarde de dolari și și-a schimbat direcția strategică, generând un impuls pozitiv puternic pe un volum susținut în timpul sesiunii curente. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MARA LONG -> BUY MARA (miză ~15.00$, R:R 1:3.5)"
     },
     {
@@ -69,11 +69,11 @@
       "entry_time": "2026-12-02T09:39:14.825993-05:00",
       "qty": 2.0999,
       "entry_price": 4.54,
-      "current_price": 4.4255,
+      "current_price": 4.4237,
       "stop": 4.4,
       "initial_stop": 4.4,
       "unrealized_pnl": -0.24,
-      "unrealized_r": -0.82,
+      "unrealized_r": -0.83,
       "entry_reason": "NVDA scade cu 3.5% în urma audierilor din Congres în care CEO-ul Huang a recunoscut deturnarea de cipuri AI spre China, menținând un risc regulatoriu ridicat și presiune de vânzare. Intrare SHORT cu miză 25 $, Risc:Reward 1:3.5 (risc -0.38 $ / țintă profit +1.31 $). · D33 Scanner: NVDA SHORT -> BUY NVD (miză ~9.53$, R:R 1:3.5)"
     },
     {
@@ -82,11 +82,11 @@
       "entry_time": "2026-12-02T09:31:13.424395-05:00",
       "qty": 0.7893,
       "entry_price": 19.906,
-      "current_price": 20.72,
+      "current_price": 20.76,
       "stop": 19.61,
       "initial_stop": 19.61,
-      "unrealized_pnl": 0.64,
-      "unrealized_r": 2.75,
+      "unrealized_pnl": 0.67,
+      "unrealized_r": 2.89,
       "entry_reason": "RIOT înregistrează o mișcare tehnică puternică cu volum ridicat la deschidere (+5.69%), susținută de sentimentul pozitiv din sectorul crypto, oferind un momentum intraday favorabil pentru o poziție lungă. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: RIOT LONG -> BUY RIOT (miză ~15.66$, R:R 1:3.5)"
     }
   ],
@@ -159,27 +159,27 @@
     "opportunities": [
       {
         "action": "enter",
-        "symbol": "NIO",
-        "direction": "short",
-        "price": 2.52,
-        "prev_close": 2.67,
-        "gap_pct": -5.81,
-        "change_pct": -5.81,
-        "stake_dollars": 15.0,
+        "symbol": "MARA",
+        "direction": "long",
+        "price": 6.38,
+        "prev_close": 6.16,
+        "gap_pct": 3.49,
+        "change_pct": 3.49,
+        "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 2.56,
-        "target_price": 2.39,
-        "expected_profit_dollars": 0.79,
-        "max_loss_dollars": 0.22,
+        "stop_price": 6.28,
+        "target_price": 6.71,
+        "expected_profit_dollars": 1.05,
+        "max_loss_dollars": 0.3,
         "headlines": [
-          "Why Nio Stock Tumbled on Tuesday",
-          "NIO (NYSE:NIO) Stock Falls After Q3 Results Expose Lingering Losses"
+          "MARA Holdings (MARA) Finalized A $1.5 Billion Deal And Changed Its Direction",
+          "Clearlake Capital Group Sells $414M of Blackbaud Stock as Shares Pull Back"
         ],
-        "reason_ro": "NIO a înregistrat o scădere accentuată de aproape 6% pe fondul rezultatelor financiare slabe din Q3, care scot în evidență pierderi persistente. Contextul fundamental negativ oferă o oportunitate clară de continuation short în timpul sesiunii principale. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "MARA Holdings a finalizat o tranzacție majoră de 1,5 miliarde dolari și și-a schimbat direcția strategică, impulsionând cotația cu peste 3,49% pe o piață deschisă și activă. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-02T18:11:01.594561+00:00"
+        "evaluated_at": "2026-12-02T19:15:17.154110+00:00"
       }
     ],
     "top_movers": [
@@ -191,70 +191,70 @@
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "LCID",
-        "price": 2.69,
-        "prev_close": 2.81,
-        "gap_pct": -4.27,
-        "source": "watchlist_snapshot"
-      },
-      {
         "symbol": "MRNA",
-        "price": 247.66,
+        "price": 249.69,
         "prev_close": 238.57,
-        "gap_pct": 3.81,
+        "gap_pct": 4.66,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "RIOT",
-        "price": 20.57,
+        "price": 20.74,
         "prev_close": 19.88,
-        "gap_pct": 3.47,
+        "gap_pct": 4.33,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "MARA",
+        "price": 6.38,
+        "prev_close": 6.16,
+        "gap_pct": 3.49,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "EZGO",
-        "price": 5.05,
+        "price": 4.67,
         "prev_close": 1.24,
-        "gap_pct": 307.26,
+        "gap_pct": 276.79,
         "source": "alpaca_movers"
       },
       {
         "symbol": "VGAS",
-        "price": 3.03,
+        "price": 3.0,
         "prev_close": 1.0,
-        "gap_pct": 203.35,
+        "gap_pct": 199.86,
         "source": "alpaca_movers"
       },
       {
         "symbol": "TWG",
-        "price": 3.78,
+        "price": 3.72,
         "prev_close": 1.58,
-        "gap_pct": 139.24,
+        "gap_pct": 135.44,
         "source": "alpaca_movers"
       },
       {
         "symbol": "BYAH",
-        "price": 2.08,
+        "price": 2.19,
         "prev_close": 1.2,
-        "gap_pct": 73.33,
+        "gap_pct": 82.49,
         "source": "alpaca_movers"
       },
       {
         "symbol": "JEM",
-        "price": 23.5,
+        "price": 23.37,
         "prev_close": 14.03,
-        "gap_pct": 67.5,
+        "gap_pct": 66.57,
         "source": "alpaca_movers"
       },
       {
         "symbol": "AIXI",
-        "price": 2.26,
+        "price": 2.25,
         "prev_close": 1.4,
-        "gap_pct": 61.43,
+        "gap_pct": 60.71,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-02T19:03:56.848015+00:00",
+    "last_scan_at": "2026-12-02T19:14:58.222234+00:00",
     "telegram_sent_date": "2026-12-02"
   },
   "spy_start_price": 767.64,
