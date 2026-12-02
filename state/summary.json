@@ -12,68 +12,68 @@
   "updated_at": "2026-12-01T15:30:42.450723-05:00",
   "positions": [],
   "premarket": {
-    "updated_at": "2026-12-01T14:29:33.047295+00:00",
-    "risk_regime": "NORMAL",
+    "updated_at": "2026-12-02T13:43:59.280248+00:00",
+    "risk_regime": "ATENȚIE (Mișcare Pre-Market / Raportări financiare)",
     "quotes": {
       "SPY": {
-        "price": 734.84,
-        "prev_close": 732.13,
-        "gap_pct": 0.37
+        "price": 740.76,
+        "prev_close": 739.16,
+        "gap_pct": 0.22
       },
       "QQQ": {
-        "price": 661.62,
-        "prev_close": 658.03,
-        "gap_pct": 0.55
+        "price": 669.08,
+        "prev_close": 670.16,
+        "gap_pct": -0.16
       }
     },
-    "explanation_ro": "Piața deschide pe verde, cu SPY în creștere la 734.84$ (+0.37%) și QQQ la 661.62$ (+0.55%), impulsionată de optimismul global din startul lunii decembrie și de entuziasmul din sectorul tehnologic legat de acțiunile Anthropic. Deși investitorii urmăresc rezultatele financiare importante de azi (precum CRWD, MDB și MRVL) și știrile macroeconomice, impulsul pozitiv din pre-market favorizează o direcție de tip Long la deschidere pentru ambele instrumente.",
+    "explanation_ro": "Piața deschide mixt, cu SPY în ușor teritoriu pozitiv și QQQ pe minus, influențată de datele moderate privind locurile de muncă din sectorul privat (76.000) și scăderea cererii de refinanțare ipotecară. Investitorii se concentrează pe rezultatele financiare programate pentru după închidere, în special cele de la CRM, menținând o prudență generală fără un catalizator major de direcție. Astfel, este favorizată o atitudine neutră cu bias ușor Short pe tehnologie (QQQ) și menținerea vigilenței la deschidere.",
     "headlines": [
-      "North Korea’s Kim Jong Un holds talks with China’s Xi in historic state visit",
-      "Jim Cramer's top 10 things to watch in the stock market Tuesday",
-      "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
-      "Bidding for commercial real estate weakens, despite ample credit. Here's why",
-      "Anthropic shares are returning to their IPO highs. Traders are betting on even bigger gains",
-      "World stocks kick off December with gains, dollar eases - Reuters"
+      "Private companies added 76,000 jobs in November, close to expectations",
+      "Israeli troops demolish six settler outposts, military says, in rare West Bank crackdown - Reuters",
+      "Pope Leo decries 'racist' attacks on Palestinian churches - Reuters",
+      "Mortgage refinance demand plunges 13%, even as rates briefly fall back",
+      "Macy's posts sixth straight quarter of comparable sales growth",
+      "Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers - Reuters"
     ],
     "earnings_today": [
       {
-        "symbol": "CPRT",
+        "symbol": "CRM",
+        "hour": "amc",
+        "eps_estimate": 3.4723,
+        "eps_actual": null,
+        "revenue_estimate": 11579922195,
+        "revenue_actual": null
+      },
+      {
+        "symbol": "AEO",
+        "hour": "amc",
+        "eps_estimate": 0.5143,
+        "eps_actual": null,
+        "revenue_estimate": 1466842462,
+        "revenue_actual": null
+      },
+      {
+        "symbol": "BLBD",
+        "hour": "amc",
+        "eps_estimate": 1.4612,
+        "eps_actual": null,
+        "revenue_estimate": 560325096,
+        "revenue_actual": null
+      },
+      {
+        "symbol": "CBRL",
         "hour": "bmo",
-        "eps_estimate": 0.4057,
-        "eps_actual": 0.37,
-        "revenue_estimate": 1215628860,
-        "revenue_actual": 1210940000
-      },
-      {
-        "symbol": "CRDO",
-        "hour": "amc",
-        "eps_estimate": 1.3129,
+        "eps_estimate": 0.0267,
         "eps_actual": null,
-        "revenue_estimate": 542504676,
+        "revenue_estimate": 832808070,
         "revenue_actual": null
       },
       {
-        "symbol": "CRWD",
-        "hour": "",
-        "eps_estimate": 0.3176,
-        "eps_actual": null,
-        "revenue_estimate": 1559060616,
-        "revenue_actual": null
-      },
-      {
-        "symbol": "MDB",
+        "symbol": "COO",
         "hour": "amc",
-        "eps_estimate": 1.6274,
+        "eps_estimate": 1.0797,
         "eps_actual": null,
-        "revenue_estimate": 770202305,
-        "revenue_actual": null
-      },
-      {
-        "symbol": "MRVL",
-        "hour": "amc",
-        "eps_estimate": 1.1133,
-        "eps_actual": null,
-        "revenue_estimate": 3220033175,
+        "revenue_estimate": 1078919996,
         "revenue_actual": null
       }
     ],
@@ -82,202 +82,152 @@
         "action": "enter",
         "symbol": "AMD",
         "direction": "long",
-        "price": 465.52,
+        "price": 463.73,
         "prev_close": 427.66,
-        "gap_pct": 8.85,
-        "change_pct": 8.85,
+        "gap_pct": 8.43,
+        "change_pct": 8.43,
         "stake_dollars": 20.0,
-        "rr_ratio": 3.5,
+        "rr_ratio": 4.5,
         "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 458.54,
-        "target_price": 489.96,
-        "expected_profit_dollars": 1.05,
+        "target_pct": 0.0675,
+        "stop_price": 456.77,
+        "target_price": 495.03,
+        "expected_profit_dollars": 1.35,
         "max_loss_dollars": 0.3,
         "headlines": [
-          "NVIDIA Is Testing the $150 Floor. Could NVDA Stock Break Below the 52-Week Low of $124.50?",
-          "What Is Driving Micron Stock?",
-          "Update: US Equity Indexes Rise Amid Soaring Treasury Yields as Communication Services, Technology Gains Boost AI Trade"
+          "AMD makes a major move in its battle with Nvidia",
+          "Stock Futures Turn Mixed As AI Stocks Retreat — MU, MRVL, NVDA, AMD In Focus",
+          "Stock Market Today: Chips Rally on Jensen Huang's Defense, but Lawmakers Call It \"Willful Blindness\""
         ],
-        "reason_ro": "AMD înregistrează o creștere puternică de +8.85% susținută de fluxul pozitiv din sectorul de tehnologie și AI, evoluție confirmată și de sentimentul general de creștere al indicilor SUA în această sesiune. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "AMD înregistrează o creștere puternică de +8.43% susținută de parteneriatul strategic cu HPE pentru accelerarea infrastructurii AI și extinderea poziției pe piață în fața concurenței. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-01T20:29:09.105644+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "NIO",
-        "direction": "short",
-        "price": 2.66,
-        "prev_close": 2.9,
-        "gap_pct": -8.12,
-        "change_pct": -8.12,
-        "stake_dollars": 15.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 2.7,
-        "target_price": 2.52,
-        "expected_profit_dollars": 0.79,
-        "max_loss_dollars": 0.22,
-        "headlines": [
-          "NIO Inc. Reports Unaudited Third Quarter 2026 Financial Results",
-          "NIO Inc. Provides November 2026 Delivery Update",
-          "NIO Sees Q4 Sales $4.386B-$4.563B"
-        ],
-        "reason_ro": "NIO înregistrează o scădere puternică de -8.12% pe fondul livrarilor slabe din noiembrie (scădere de 5.4%), confirmând slăbiciunea cererii pentru brandurile principale și ONVO, în ciuda rezultatelor financiare mixte din Q3. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-01T20:29:14.325853+00:00"
+        "evaluated_at": "2026-12-02T13:43:36.913864+00:00"
       },
       {
         "action": "enter",
         "symbol": "PLTR",
         "direction": "long",
-        "price": 181.99,
+        "price": 180.64,
         "prev_close": 168.4,
-        "gap_pct": 8.07,
-        "change_pct": 8.07,
+        "gap_pct": 7.27,
+        "change_pct": 7.27,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 179.26,
-        "target_price": 191.54,
+        "stop_price": 177.93,
+        "target_price": 190.12,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
-          "Palantir Technologies vs. Synopsys: Which Technology Stock Is a Better Buy for 2027?",
-          "Palantir Stock Jumps 6% on Five-Year AI Deal With Italian Drugmaker",
-          "Are You Overpaying For Palantir Stock Versus Its Rivals?"
+          "Palantir Just Got $15 Million Vote of Confidence From Billionaire Stanley Druckenmiller",
+          "Palantir Unveils Major £1.34M Apprenticeship Pledge to Expand the Health and Social Care Workforce Across England",
+          "Cathie Wood Just Sold $8 Million of Palantir Across 2 ARK Funds"
         ],
-        "reason_ro": "Palantir înregistrează o creștere puternică de peste 8%, susținută de un contract AI pe cinci ani cu o companie farmaceutică italiană și de un rating optimist din partea Bernstein (potențial de urcare de 63%). Deoarece am trecut de primele 15 minute ale deschiderii, impulsul este validat pentru o poziție de tip long. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "Palantir înregistrează o creștere puternică de +7.3% susținută de investiția de 15 milioane de dolari din partea miliardarului Stanley Druckenmiller și contractul strategic pentru sănătate în Anglia. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-01T20:29:19.824980+00:00"
+        "evaluated_at": "2026-12-02T13:43:48.038459+00:00"
       },
       {
         "action": "enter",
-        "symbol": "RKLB",
+        "symbol": "HOOD",
         "direction": "long",
-        "price": 58.38,
-        "prev_close": 54.22,
-        "gap_pct": 7.67,
-        "change_pct": 7.67,
-        "stake_dollars": 20.0,
+        "price": 73.27,
+        "prev_close": 69.31,
+        "gap_pct": 5.71,
+        "change_pct": 5.71,
+        "stake_dollars": 25.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 57.5,
-        "target_price": 61.44,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
+        "stop_price": 72.17,
+        "target_price": 77.12,
+        "expected_profit_dollars": 1.31,
+        "max_loss_dollars": 0.38,
         "headlines": [
-          "What Just Happened To Rocket Lab Stock?",
-          "Rocket Lab’s $3.57 Billion Opportunity Could Make 2027 a Defining Year for Investors",
-          "What Happens To Rocket Lab Stock If Neutron Slips Again?"
+          "Cathie Wood Just Bought $6.1 Million of This Tumbling Crypto Stock",
+          "Company News for Dec 2, 2026",
+          "Update: Market Chatter: Robinhood Markets Plans Weekend Trading in January"
         ],
-        "reason_ro": "RKLB înregistrează o creștere solidă de +7.67% susținută de perspective optimiste legate de oportunitățile de miliarde și lansarea rachetei Neutron pentru 2027. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "Achiziții masive de acțiuni în valoare de peste 6 milioane de dolari efectuate de Cathie Wood și planurile de extindere a tranzacțiilor în weekend generează un momentum puternic și interes ridicat pe piață. Intrare LONG cu miză 25 $, Risc:Reward 1:3.5 (risc -0.38 $ / țintă profit +1.31 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-01T20:29:30.635887+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "SMCI",
-        "direction": "long",
-        "price": 25.52,
-        "prev_close": 23.77,
-        "gap_pct": 7.38,
-        "change_pct": 7.38,
-        "stake_dollars": 20.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 25.14,
-        "target_price": 26.86,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
-        "headlines": [
-          "Should You Sell Cheap Super Micro Stock Now?",
-          "Super Micro Stock Jumps on Major AI Expansion as Revenue Nears $20 Billion",
-          "Super Micro Stock Rises 1.4% as AI Server Expansion Continues"
-        ],
-        "reason_ro": "SMCI înregistrează o creștere puternică susținută de extinderea majoră în domeniul AI, venituri aproape de 20 miliarde $ și lansarea unei noi stocări avansate de date. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-01T20:29:36.418320+00:00"
+        "evaluated_at": "2026-12-02T13:43:59.280199+00:00"
       }
     ],
     "top_movers": [
       {
-        "symbol": "AMD",
-        "price": 465.52,
-        "prev_close": 427.66,
-        "gap_pct": 8.85,
-        "source": "watchlist_snapshot"
-      },
-      {
         "symbol": "NIO",
-        "price": 2.66,
+        "price": 2.63,
         "prev_close": 2.9,
-        "gap_pct": -8.12,
+        "gap_pct": -9.15,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "PLTR",
-        "price": 181.99,
-        "prev_close": 168.4,
-        "gap_pct": 8.07,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "MARA",
-        "price": 6.21,
-        "prev_close": 5.76,
-        "gap_pct": 7.81,
+        "symbol": "AMD",
+        "price": 463.73,
+        "prev_close": 427.66,
+        "gap_pct": 8.43,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "RKLB",
-        "price": 58.38,
+        "price": 58.17,
         "prev_close": 54.22,
-        "gap_pct": 7.67,
+        "gap_pct": 7.29,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "PLTR",
+        "price": 180.64,
+        "prev_close": 168.4,
+        "gap_pct": 7.27,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "SMCI",
-        "price": 25.52,
+        "price": 25.45,
         "prev_close": 23.77,
-        "gap_pct": 7.38,
+        "gap_pct": 7.07,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "HOOD",
+        "price": 73.27,
+        "prev_close": 69.31,
+        "gap_pct": 5.71,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "CRIS",
-        "price": 3.75,
+        "price": 3.81,
         "prev_close": 0.33,
-        "gap_pct": 1020.74,
+        "gap_pct": 1038.67,
         "source": "alpaca_movers"
       },
       {
         "symbol": "JEM",
-        "price": 15.24,
+        "price": 14.03,
         "prev_close": 1.85,
-        "gap_pct": 724.0,
+        "gap_pct": 658.38,
         "source": "alpaca_movers"
       },
       {
         "symbol": "GLAS",
-        "price": 2.4,
+        "price": 2.36,
         "prev_close": 1.18,
-        "gap_pct": 103.26,
+        "gap_pct": 100.0,
         "source": "alpaca_movers"
       },
       {
         "symbol": "BIAF",
-        "price": 2.55,
+        "price": 2.65,
         "prev_close": 1.48,
-        "gap_pct": 72.3,
+        "gap_pct": 79.05,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-01T20:29:07.920147+00:00",
-    "telegram_sent_date": "2026-12-01"
+    "last_scan_at": "2026-12-02T13:43:27.856120+00:00",
+    "telegram_sent_date": "2026-12-02"
   },
   "spy_start_price": 767.64,
   "weekend_briefing": {
