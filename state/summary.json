@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 516.98,
-  "total_pnl": 16.98,
-  "total_pnl_pct": 3.4,
-  "today_pnl": 0.57,
-  "today_pnl_pct": 0.11,
-  "current_drawdown_pct": -0.02,
+  "equity": 517.14,
+  "total_pnl": 17.14,
+  "total_pnl_pct": 3.43,
+  "today_pnl": 0.73,
+  "today_pnl_pct": 0.14,
+  "current_drawdown_pct": 0.0,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-02T10:00:07.795922-05:00",
+  "updated_at": "2026-12-02T10:01:17.451853-05:00",
   "positions": [
     {
       "symbol": "CRWD",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-02T09:39:14.825993-05:00",
       "qty": 0.0697,
       "entry_price": 224.846,
-      "current_price": 225.7,
+      "current_price": 225.75,
       "stop": 221.47,
       "initial_stop": 221.47,
       "unrealized_pnl": 0.06,
-      "unrealized_r": 0.25,
+      "unrealized_r": 0.27,
       "entry_reason": "CEO-ul CrowdStrike a anunțat că clienții Fortune 50 au oprit implementările Frontier-Lab până când acestea au fost securizate de CrowdStrike, oferind un catalizator fundamental puternic pentru o revenire din scăderea intraday de -3.48%. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: CRWD LONG -> BUY CRWD (miză ~15.67$, R:R 1:3.5)"
     },
     {
@@ -30,12 +30,25 @@
       "entry_time": "2026-12-02T09:31:13.424395-05:00",
       "qty": 0.215,
       "entry_price": 72.876,
-      "current_price": 74.67,
+      "current_price": 74.6,
       "stop": 71.79,
       "initial_stop": 71.79,
-      "unrealized_pnl": 0.39,
-      "unrealized_r": 1.65,
+      "unrealized_pnl": 0.37,
+      "unrealized_r": 1.59,
       "entry_reason": "Cathie Wood a cumpărat acțiuni Robinhood în valoare de 6,1 milioane de dolari, stârnind un interes puternic pe partea de cumpărare, completat de planurile companiei privind tranzacționarea în weekend. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: HOOD LONG -> BUY HOOD (miză ~15.66$, R:R 1:3.5)"
+    },
+    {
+      "symbol": "MRNA",
+      "direction": "long",
+      "entry_time": "2026-12-02T10:01:17.451853-05:00",
+      "qty": 0.0773,
+      "entry_price": 258.66,
+      "current_price": 258.5983,
+      "stop": 254.78,
+      "initial_stop": 254.78,
+      "unrealized_pnl": -0.0,
+      "unrealized_r": -0.02,
+      "entry_reason": "MRNA înregistrează o creștere puternică de +7.92% în prima parte a sesiunii principale NYSE, susținută de un momentum intraday solid și interes ridicat din partea investitorilor. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: MRNA LONG -> BUY MRNA (miză ~19.99$, R:R 1:3.5)"
     },
     {
       "symbol": "NVD",
@@ -43,11 +56,11 @@
       "entry_time": "2026-12-02T09:39:14.825993-05:00",
       "qty": 2.0999,
       "entry_price": 4.54,
-      "current_price": 4.5654,
+      "current_price": 4.5987,
       "stop": 4.4,
       "initial_stop": 4.4,
-      "unrealized_pnl": 0.05,
-      "unrealized_r": 0.18,
+      "unrealized_pnl": 0.12,
+      "unrealized_r": 0.42,
       "entry_reason": "NVDA scade cu 3.5% în urma audierilor din Congres în care CEO-ul Huang a recunoscut deturnarea de cipuri AI spre China, menținând un risc regulatoriu ridicat și presiune de vânzare. Intrare SHORT cu miză 25 $, Risc:Reward 1:3.5 (risc -0.38 $ / țintă profit +1.31 $). · D33 Scanner: NVDA SHORT -> BUY NVD (miză ~9.53$, R:R 1:3.5)"
     },
     {
@@ -56,11 +69,11 @@
       "entry_time": "2026-12-02T09:31:13.424395-05:00",
       "qty": 0.7893,
       "entry_price": 19.906,
-      "current_price": 19.99,
+      "current_price": 20.12,
       "stop": 19.61,
       "initial_stop": 19.61,
-      "unrealized_pnl": 0.07,
-      "unrealized_r": 0.28,
+      "unrealized_pnl": 0.17,
+      "unrealized_r": 0.72,
       "entry_reason": "RIOT înregistrează o mișcare tehnică puternică cu volum ridicat la deschidere (+5.69%), susținută de sentimentul pozitiv din sectorul crypto, oferind un momentum intraday favorabil pentru o poziție lungă. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: RIOT LONG -> BUY RIOT (miză ~15.66$, R:R 1:3.5)"
     }
   ],
@@ -133,18 +146,41 @@
     "opportunities": [
       {
         "action": "enter",
-        "symbol": "NIO",
-        "direction": "short",
-        "price": 2.56,
-        "prev_close": 2.67,
-        "gap_pct": -4.12,
-        "change_pct": -4.12,
+        "symbol": "MRNA",
+        "direction": "long",
+        "price": 257.46,
+        "prev_close": 238.57,
+        "gap_pct": 7.92,
+        "change_pct": 7.92,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 2.6,
-        "target_price": 2.43,
+        "stop_price": 253.6,
+        "target_price": 270.98,
+        "expected_profit_dollars": 1.05,
+        "max_loss_dollars": 0.3,
+        "headlines": [
+          "One S&P 500 Stock Dominated 2026 — And It's Not Sandisk Or Micron"
+        ],
+        "reason_ro": "MRNA înregistrează o creștere puternică de +7.92% în prima parte a sesiunii principale NYSE, susținută de un momentum intraday solid și interes ridicat din partea investitorilor. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-02T15:01:20.890046+00:00"
+      },
+      {
+        "action": "enter",
+        "symbol": "NIO",
+        "direction": "short",
+        "price": 2.54,
+        "prev_close": 2.67,
+        "gap_pct": -4.87,
+        "change_pct": -4.87,
+        "stake_dollars": 20.0,
+        "rr_ratio": 3.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0525,
+        "stop_price": 2.58,
+        "target_price": 2.41,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -152,49 +188,24 @@
           "NIO (NYSE:NIO) Stock Falls After Q3 Results Expose Lingering Losses",
           "Stock Market Today, Dec. 1: Nio Sinks on Weaker Fourth-Quarter Revenue Outlook"
         ],
-        "reason_ro": "NIO scade puternic pe fondul rezultatelor financiare slabe din Q3, pierderilor persistente și a unui outlook slab pentru Q4, combinat cu un raliu al prețurilor foarte agresiv pe piață. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "NIO scade puternic cu 4.87% pe fondul pierderilor persistente din Q3 și a unui outlook slab pentru Q4, combinat cu o competiție acerbă a prețurilor pe piața EV. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-02T14:50:16.151219+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "CRWD",
-        "direction": "short",
-        "price": 225.13,
-        "prev_close": 232.88,
-        "gap_pct": -3.33,
-        "change_pct": -3.33,
-        "stake_dollars": 20.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 228.51,
-        "target_price": 213.31,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
-        "headlines": [
-          "Palo Alto Soars 14%, Cloudflare 10% in a Week on RSA Rumor: Musk Says “I’ve Heard This From a Few People”",
-          "Michael Burry Says ‘I Will Short PANW Today’ After Waiting For Better Entry — Insiders Line Up Over $19M In Share Sales",
-          "CrowdStrike CEO: Fortune 50 Customers Paused Frontier-Lab Rollouts Until They Were “Secured by CrowdStrike”"
-        ],
-        "reason_ro": "CRWD scade cu 3.33% pe fondul aprecierii puternice a concurenților Palo Alto și Cloudflare, în timp ce sentimentul din sectorul de securitate cibernetică este afectat și de vânzările masive ale insiderilor la PANW. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-02T14:50:21.538819+00:00"
+        "evaluated_at": "2026-12-02T15:01:26.964225+00:00"
       },
       {
         "action": "enter",
         "symbol": "NVDA",
         "direction": "short",
-        "price": 151.53,
+        "price": 150.25,
         "prev_close": 156.75,
-        "gap_pct": -3.33,
-        "change_pct": -3.33,
+        "gap_pct": -4.15,
+        "change_pct": -4.15,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 153.8,
-        "target_price": 143.57,
+        "stop_price": 152.5,
+        "target_price": 142.36,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -202,24 +213,24 @@
           "Stock Market Today: Dow Jones Rises, Nasdaq Falls As Lawmakers Criticize Nvidia CEO Huang (Live Coverage)",
           "Use Nvidia’s Bounce to Exit Above $170—Why $157 Still Carries Too Much Regulatory Risk"
         ],
-        "reason_ro": "NVDA scade cu 3.33% în urma audierilor din Congres în care CEO-ul Huang a recunoscut deturnarea de cipuri AI spre China, generând presiune de vânzare și riscuri regulatorii mari. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "NVDA scade puternic cu -4.15% pe fondul audierilor din Congres referitoare la redirecționarea chipurilor AI către China și a riscurilor de reglementare ridicate. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-02T14:50:28.135018+00:00"
+        "evaluated_at": "2026-12-02T15:01:33.281312+00:00"
       },
       {
         "action": "enter",
         "symbol": "INTC",
         "direction": "short",
-        "price": 60.63,
+        "price": 60.03,
         "prev_close": 62.52,
-        "gap_pct": -3.01,
-        "change_pct": -3.01,
+        "gap_pct": -3.98,
+        "change_pct": -3.98,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 61.54,
-        "target_price": 57.45,
+        "stop_price": 60.93,
+        "target_price": 56.88,
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
         "headlines": [
@@ -227,77 +238,84 @@
           "How Google went from an AI slump to number two",
           "Trump’s Portfolio Traded Nvidia 44 Times This Year. A Government Stake Is “Probably Not Too Late,” He Says"
         ],
-        "reason_ro": "INTC scade cu 3.01% pe fondul știrilor negative privind presiunile politice și cedarea de acțiuni către guvern, creând un impuls descendent clar în sesiunea principală. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "INTC scade cu aproape 4% pe fondul știrilor negative legate de presiunile politice și guvernamentale privind cedarea de acțiuni, creând un impuls descendent clar în sesiune. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-02T14:50:34.056688+00:00"
+        "evaluated_at": "2026-12-02T15:01:39.832109+00:00"
       },
       {
         "action": "enter",
-        "symbol": "VGAS",
-        "direction": "long",
-        "price": 3.25,
-        "prev_close": 1.0,
-        "gap_pct": 225.89,
-        "change_pct": 225.89,
+        "symbol": "CRWD",
+        "direction": "short",
+        "price": 225.54,
+        "prev_close": 232.88,
+        "gap_pct": -3.15,
+        "change_pct": -3.15,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 3.2,
-        "target_price": 3.42,
+        "stop_price": 228.92,
+        "target_price": 213.7,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
-          "Why GitLab Shares Are Trading Higher By Over 30%; Here Are 20 Stocks Moving Premarket",
-          "After-Hours Stock Movers: Dec. 1, 2026 U.S. Session",
-          "Verde Clean Fuels, Inc. Announces Special Cash Dividend"
+          "Palo Alto Soars 14%, Cloudflare 10% in a Week on RSA Rumor: Musk Says “I’ve Heard This From a Few People”",
+          "Michael Burry Says ‘I Will Short PANW Today’ After Waiting For Better Entry — Insiders Line Up Over $19M In Share Sales",
+          "CrowdStrike CEO: Fortune 50 Customers Paused Frontier-Lab Rollouts Until They Were “Secured by CrowdStrike”"
         ],
-        "reason_ro": "Verde Clean Fuels (VGAS) înregistrează o creștere masivă de peste 225% susținută de anunțul unui dividend special în numerar, menținând un momentum intraday puternic după deschiderea NYSE. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
-        "fractionable": false,
-        "evaluated_at": "2026-12-02T14:50:39.620134+00:00"
+        "reason_ro": "CRWD scade cu 3.15% pe fondul creșterii puternice a concurenților (Palo Alto și Cloudflare), indicând presiune sectorială și o posibiliate de continuare a trendului negativ intraday. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-02T15:01:46.048012+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "MRNA",
-        "price": 256.23,
+        "price": 257.46,
         "prev_close": 238.57,
-        "gap_pct": 7.4,
+        "gap_pct": 7.92,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "NIO",
-        "price": 2.56,
+        "price": 2.54,
         "prev_close": 2.67,
-        "gap_pct": -4.12,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "CRWD",
-        "price": 225.13,
-        "prev_close": 232.88,
-        "gap_pct": -3.33,
+        "gap_pct": -4.87,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "NVDA",
-        "price": 151.53,
+        "price": 150.25,
         "prev_close": 156.75,
-        "gap_pct": -3.33,
+        "gap_pct": -4.15,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "INTC",
-        "price": 60.63,
+        "price": 60.03,
         "prev_close": 62.52,
-        "gap_pct": -3.01,
+        "gap_pct": -3.98,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "CRWD",
+        "price": 225.54,
+        "prev_close": 232.88,
+        "gap_pct": -3.15,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "MRVL",
+        "price": 149.13,
+        "prev_close": 153.75,
+        "gap_pct": -3.0,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "VGAS",
-        "price": 3.25,
+        "price": 3.2,
         "prev_close": 1.0,
-        "gap_pct": 225.89,
+        "gap_pct": 220.39,
         "source": "alpaca_movers"
       },
       {
@@ -309,27 +327,20 @@
       },
       {
         "symbol": "TWG",
-        "price": 3.34,
+        "price": 3.58,
         "prev_close": 1.58,
-        "gap_pct": 111.39,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "AIXI",
-        "price": 2.21,
-        "prev_close": 1.4,
-        "gap_pct": 57.84,
+        "gap_pct": 126.54,
         "source": "alpaca_movers"
       },
       {
         "symbol": "JEM",
-        "price": 20.72,
+        "price": 23.98,
         "prev_close": 14.03,
-        "gap_pct": 47.68,
+        "gap_pct": 70.92,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-02T14:50:08.721855+00:00",
+    "last_scan_at": "2026-12-02T15:01:17.451859+00:00",
     "telegram_sent_date": "2026-12-02"
   },
   "spy_start_price": 767.64,
