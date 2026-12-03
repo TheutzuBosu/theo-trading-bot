@@ -5,11 +5,11 @@
     "entry_time": "2026-12-03T12:32:59.713896-05:00",
     "qty": 0.0324,
     "entry_price": 770.728,
-    "current_price": 762.8945,
+    "current_price": 763.705,
     "stop": 759.17,
     "initial_stop": 759.17,
-    "unrealized_pnl": -0.25,
-    "unrealized_r": -0.68,
+    "unrealized_pnl": -0.23,
+    "unrealized_r": -0.61,
     "entry_reason": "Micron înregistrează o creștere puternică de peste 7% susținută de sentimentul pozitiv din sectorul AI, evaluarea atractivă menționată de Jim Cramer și interesul instituțional ridicat. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $). · D33 Scanner: MU LONG -> BUY MU (miză ~24.97$, R:R 1:4.5)"
   },
   {
@@ -18,11 +18,11 @@
     "entry_time": "2026-12-03T13:21:57.409107-05:00",
     "qty": 3.3892,
     "entry_price": 76.4041,
-    "current_price": 76.48,
+    "current_price": 76.536,
     "stop": 76.15,
     "initial_stop": 76.15,
-    "unrealized_pnl": 0.26,
-    "unrealized_r": 0.3,
+    "unrealized_pnl": 0.45,
+    "unrealized_r": 0.52,
     "entry_reason": "D1b long: Close=672.76, band=671.81, VWAP=670.58, tp0=680.16 · D31: QQQ LONG -> BUY QLD (2x) · AI p=0.60 · mult_oră=0.50"
   }
 ]
