@@ -4,8 +4,50 @@
     "MOVER|CRWD|2026-12-03|long",
     "MOVER|IONQ|2026-12-03|long",
     "MOVER|PANW|2026-12-03|long",
-    "MOVER|SNOW|2026-12-03|long"
+    "MOVER|SNOW|2026-12-03|long",
+    "QQQ|2026-12-03T10:57:00-05:00|long"
   ],
-  "open_trades": {},
+  "open_trades": {
+    "QLD": {
+      "trade_id": "theo-QLD-L-202612031057",
+      "signal_symbol": "QQQ",
+      "signal_direction": "long",
+      "exec_symbol": "QLD",
+      "exec_direction": "long",
+      "leverage": 2,
+      "signal_time": "2026-12-03T10:57:00-05:00",
+      "entry_time": "2026-12-03T10:59:23.518043-05:00",
+      "entry_price": 76.24,
+      "qty": 3.3927,
+      "qty0": 3.3927,
+      "signal_entry_price": 671.3,
+      "signal_stop": 669.9138555,
+      "signal_initial_stop": 669.9138555,
+      "signal_target": 678.67419,
+      "signal_stop_after_target": 670.350194,
+      "exec_stop": 75.96,
+      "exec_initial_stop": 75.96,
+      "exec_target": 77.96,
+      "stop_order_id": "1e1e3329-cfaa-4bb9-86f0-a23de8f072b1",
+      "stop_seq": 0,
+      "initial_risk_dollars": 0.95,
+      "equity_at_entry": 517.59,
+      "partial_done": false,
+      "last_price": 76.24,
+      "entry_reason": "D1b long: Close=671.29, band=669.10, VWAP=667.50, tp0=678.67 · D31: QQQ LONG -> BUY QLD (2x) · AI p=0.60 · mult_oră=1.00",
+      "features": {
+        "minute_of_day": 87.0,
+        "dist_from_band_bps": 16.42802457314407,
+        "dist_from_vwap_bps": 56.819746494529696,
+        "rv_30m": 0.0007241935363864302,
+        "sigma_14d": 0.02858443017950772,
+        "overnight_gap_bps": -25.367376653008257,
+        "ret_since_open_bps": 101.87804731234485,
+        "vol_ratio_14d": 0.46507506136808235,
+        "day_of_week": 3.0,
+        "cost_to_risk": 0.002318585596567561
+      }
+    }
+  },
   "last_eod_date": "2026-12-02"
 }
