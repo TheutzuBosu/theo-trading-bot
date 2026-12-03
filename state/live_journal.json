@@ -36,7 +36,7 @@
       "initial_risk_dollars": 0.3745,
       "equity_at_entry": 519.66,
       "partial_done": false,
-      "last_price": 762.66,
+      "last_price": 762.795,
       "entry_reason": "Micron înregistrează o creștere puternică de peste 7% susținută de sentimentul pozitiv din sectorul AI, evaluarea atractivă menționată de Jim Cramer și interesul instituțional ridicat. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $). · D33 Scanner: MU LONG -> BUY MU (miză ~24.97$, R:R 1:4.5)",
       "features": {
         "minute_of_day": 182.0,
@@ -76,7 +76,7 @@
       "initial_risk_dollars": 0.8612,
       "equity_at_entry": 517.05,
       "partial_done": false,
-      "last_price": 76.45,
+      "last_price": 76.44,
       "entry_reason": "D1b long: Close=672.76, band=671.81, VWAP=670.58, tp0=680.16 · D31: QQQ LONG -> BUY QLD (2x) · AI p=0.60 · mult_oră=0.50",
       "features": {
         "minute_of_day": 225.0,
