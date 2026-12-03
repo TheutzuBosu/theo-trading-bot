@@ -23,7 +23,7 @@
       "qty": 3.3927,
       "qty0": 3.3927,
       "signal_entry_price": 671.3,
-      "signal_stop": 670.1039688910638,
+      "signal_stop": 670.1263810312515,
       "signal_initial_stop": 669.9138555,
       "signal_target": 678.67419,
       "signal_stop_after_target": 670.350194,
@@ -35,7 +35,7 @@
       "initial_risk_dollars": 0.95,
       "equity_at_entry": 517.59,
       "partial_done": false,
-      "last_price": 76.86,
+      "last_price": 76.87,
       "entry_reason": "D1b long: Close=671.29, band=669.10, VWAP=667.50, tp0=678.67 · D31: QQQ LONG -> BUY QLD (2x) · AI p=0.60 · mult_oră=1.00",
       "features": {
         "minute_of_day": 87.0,
@@ -75,7 +75,7 @@
       "initial_risk_dollars": 0.225,
       "equity_at_entry": 519.11,
       "partial_done": false,
-      "last_price": 489.825,
+      "last_price": 489.71,
       "entry_reason": "AMD înregistrează o creștere puternică de +7.20% pe fondul schimbărilor de rating din sectorul semiconductorilor și al știrilor legate de concurența cu Nvidia, menținând un impuls intraday solid după deschiderea sesiunii principale. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: AMD LONG -> BUY AMD (miză ~14.98$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 129.0,
@@ -115,7 +115,7 @@
       "initial_risk_dollars": 0.3745,
       "equity_at_entry": 519.66,
       "partial_done": false,
-      "last_price": 770.94,
+      "last_price": 771.01,
       "entry_reason": "Micron înregistrează o creștere puternică de peste 7% susținută de sentimentul pozitiv din sectorul AI, evaluarea atractivă menționată de Jim Cramer și interesul instituțional ridicat. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $). · D33 Scanner: MU LONG -> BUY MU (miză ~24.97$, R:R 1:4.5)",
       "features": {
         "minute_of_day": 182.0,
