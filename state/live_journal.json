@@ -1,5 +1,9 @@
 {
-  "processed_signals": [],
+  "processed_signals": [
+    "MOVER|CRWD|2026-12-03|long",
+    "MOVER|IONQ|2026-12-03|long",
+    "MOVER|SNOW|2026-12-03|long"
+  ],
   "open_trades": {},
   "last_eod_date": "2026-12-02"
 }
