@@ -1,5 +1,6 @@
 {
   "processed_signals": [
+    "MOVER|COIN|2026-12-03|short",
     "MOVER|CRWD|2026-12-03|long",
     "MOVER|IONQ|2026-12-03|long",
     "MOVER|SNOW|2026-12-03|long"
