@@ -5,11 +5,11 @@
     "entry_time": "2026-12-03T10:59:23.518043-05:00",
     "qty": 3.3927,
     "entry_price": 76.24,
-    "current_price": 76.67,
+    "current_price": 76.68,
     "stop": 75.96,
     "initial_stop": 75.96,
-    "unrealized_pnl": 1.46,
-    "unrealized_r": 1.54,
+    "unrealized_pnl": 1.49,
+    "unrealized_r": 1.57,
     "entry_reason": "D1b long: Close=671.29, band=669.10, VWAP=667.50, tp0=678.67 · D31: QQQ LONG -> BUY QLD (2x) · AI p=0.60 · mult_oră=1.00"
   }
 ]
