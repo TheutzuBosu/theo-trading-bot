@@ -7,9 +7,9 @@
   "total_pnl_pct": 3.93,
   "today_pnl": 2.07,
   "today_pnl_pct": 0.4,
-  "current_drawdown_pct": -0.01,
+  "current_drawdown_pct": 0.0,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-03T11:10:29.013172-05:00",
+  "updated_at": "2026-12-03T11:11:14.764012-05:00",
   "positions": [
     {
       "symbol": "QLD",
