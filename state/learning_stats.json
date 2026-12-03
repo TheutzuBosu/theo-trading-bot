@@ -1,8 +1,8 @@
 {
-  "meta_samples": 21,
+  "meta_samples": 23,
   "meta_active": false,
-  "updated_at": "2026-12-02T15:30:47.973464-05:00",
-  "total_trades_analyzed": 147,
+  "updated_at": "2026-12-03T15:31:02.997660-05:00",
+  "total_trades_analyzed": 152,
   "hourly_multipliers": {
     "09:00": 0.95,
     "10:00": 1.0,
@@ -14,10 +14,10 @@
   },
   "retrained_today": false,
   "last_lessons": [
-    "Am ieșit din poziție la limită de timp cu un profit mic de 0,49 $ (2,11R), reținând că lipsa mișcării a invalidat potențialul maxim al știrii.",
-    "Botul a cumpărat acțiuni LLY pe bază de știri bune, dar a închis poziția pe 0 în minus după expirarea timpului, reținând că avântul fundamental nu a generat mișcarea de preț așteptată în intervalul alocat.",
-    "Tranzacția a eșuat din cauza expirării timpului fără nicio mișcare a prețului, așa că reținem să evităm intrările bazate pe știri când lipsesc volumele active.",
-    "Botul a cumpărat din greșeală pe termen scurt un activ pe care intenționa să-l vândă în lipsă (short), pierzând 0,17 $ din cauza timpului scurs, așa că pe viitor trebuie să corectăm neapărat direcția ordinului în scanner.",
-    "Am ieșit prematur din cauza expirării timpului pe un impuls bun, obținând un profit mic de 0,72 $ (3,06R), și reținem să ajustăm regulile de timp pentru a lăsa profitul să crească complet."
+    "Am cumpărat AMD pe un impuls puternic de creștere, dar prețul a scăzut direct la limită și ne-am oprit cu o pierdere mică de 0,23 $, reținând că momentele de entuziasm maxim pot duce la capcane rapide dacă lipsesc confirmările suplimentare.",
+    "Am pierdut 0,03 $ (0,036R) după ce prețul a urcat până la aproape 3R profit (MFE), dar nu a atins ținta și s-a întors direct în stop-loss; reținem necesitatea mutării unui stop la break-even după un avans atât de mare.",
+    "Prețul a lovit direct stop-ul fără nicio mișcare favorabilă, așa că reținem că entuziasmul din presă nu garantează profitul imediat.",
+    "Botul a pierdut 1,08R (-0,93$) pe un long QLD deoarece prețul a scăzut la stop-loss după o mișcare favorabilă minoră, învățând că trebuie să mute mai repede stopul la break-even când atinge profit.",
+    "Tranzacția a fost închisă automat după expirarea timpului (fără nicio mișcare de preț), pierzând 3 cenți, iar lecția este că trebuie să evităm intrările bazate pe știri dacă piața nu are suficient volum de moment."
   ]
 }
