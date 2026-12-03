@@ -9,7 +9,7 @@
   "today_pnl_pct": -0.3,
   "current_drawdown_pct": -0.31,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-03T13:55:41.251383-05:00",
+  "updated_at": "2026-12-03T13:56:47.037324-05:00",
   "positions": [],
   "premarket": {
     "updated_at": "2026-12-03T14:24:39.655949+00:00",
@@ -82,16 +82,16 @@
         "action": "enter",
         "symbol": "IONQ",
         "direction": "long",
-        "price": 34.52,
+        "price": 34.81,
         "prev_close": 28.79,
-        "gap_pct": 19.89,
-        "change_pct": 19.89,
+        "gap_pct": 20.91,
+        "change_pct": 20.91,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 34.0,
-        "target_price": 36.33,
+        "stop_price": 34.29,
+        "target_price": 36.64,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -99,24 +99,24 @@
           "Why Is SEALSQ Stock Soaring Thursday?",
           "Quantum X Labs' QuantumQ Security Says It Mathematically Determined Exact Number Of Identical Copies Of A Phase-Encoded Quantum Message That Can Be Encrypted Using A Single Secret Key Using IBM And IonQ Technologies; Files Patent On The Technology"
         ],
-        "reason_ro": "IonQ înregistrează o creștere de aproape 20% susținută de un nou brevet și validare tehnologică alături de Quantum X Labs și IBM, oferind un impuls intraday solid pentru continuarea tendinței. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "IonQ înregistrează o creștere de peste 20% susținută de o știre privind brevetul tehnologic în parteneriat cu Quantum X Labs și IBM, oferind un impuls intraday solid după trecerea primelor 15 minute. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-03T18:46:48.334318+00:00"
+        "evaluated_at": "2026-12-03T18:56:55.506275+00:00"
       },
       {
         "action": "enter",
         "symbol": "PANW",
         "direction": "long",
-        "price": 467.25,
+        "price": 469.94,
         "prev_close": 404.58,
-        "gap_pct": 15.49,
-        "change_pct": 15.49,
+        "gap_pct": 16.15,
+        "change_pct": 16.15,
         "stake_dollars": 25.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 460.24,
-        "target_price": 491.78,
+        "stop_price": 462.89,
+        "target_price": 494.61,
         "expected_profit_dollars": 1.31,
         "max_loss_dollars": 0.38,
         "headlines": [
@@ -124,24 +124,24 @@
           "A new crypto winter: bitcoin plunges on AI encryption fears",
           "Stock Market Today: Dow, Nasdaq Diverge; Bitcoin Slides; Huang Faces Senate (Live Coverage)"
         ],
-        "reason_ro": "PANW crește cu peste 15% susținută de catalizatori puternici din sectorul de securitate cibernetică (note bullish de la Morgan Stanley și TD Cowen, plus impulsul generat de NSA). Intrare LONG cu miză 25 $, Risc:Reward 1:3.5 (risc -0.38 $ / țintă profit +1.31 $).",
+        "reason_ro": "PANW înregistrează o creștere de 16.15% susținută de știri majore privind securitatea cibernetică (evaluări favorabile Morgan Stanley, TD Cowen și catalizatori NSA). Intrare LONG cu miză 25 $, Risc:Reward 1:3.5 (risc -0.38 $ / țintă profit +1.31 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-03T18:47:00.756844+00:00"
+        "evaluated_at": "2026-12-03T18:57:04.531682+00:00"
       },
       {
         "action": "enter",
         "symbol": "CRWD",
         "direction": "long",
-        "price": 273.96,
+        "price": 275.11,
         "prev_close": 239.27,
-        "gap_pct": 14.5,
-        "change_pct": 14.5,
+        "gap_pct": 14.98,
+        "change_pct": 14.98,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 269.85,
-        "target_price": 288.34,
+        "stop_price": 270.98,
+        "target_price": 289.55,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -149,24 +149,24 @@
           "CrowdStrike Stock What Changed After NSA Encryption Warnings And Earnings Beat",
           "A new crypto winter: bitcoin plunges on AI encryption fears"
         ],
-        "reason_ro": "CRWD crește cu 14.50% susținută de rezultate financiare solide și un impuls puternic generat de avertismentele NSA și cheltuirile enterprise pentru AI. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "CrowdStrike crește cu aproape 15% susținută de rezultate financiare solide și catalizatori puternici din sectorul de securitate cibernetică, menționați pozitiv de NSA și analiști. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-03T18:47:12.738377+00:00"
+        "evaluated_at": "2026-12-03T18:57:12.717644+00:00"
       },
       {
         "action": "enter",
         "symbol": "COIN",
         "direction": "short",
-        "price": 96.86,
+        "price": 97.03,
         "prev_close": 108.05,
-        "gap_pct": -10.36,
-        "change_pct": -10.36,
+        "gap_pct": -10.19,
+        "change_pct": -10.19,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 98.31,
-        "target_price": 91.77,
+        "stop_price": 98.49,
+        "target_price": 91.94,
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
         "headlines": [
@@ -174,107 +174,107 @@
           "A new crypto winter: bitcoin plunges on AI encryption fears",
           "Bitcoin Nears ‘Death Cross.’ Crypto’s Existential Threat Could Come Faster Than Anyone Imagined."
         ],
-        "reason_ro": "COIN scade puternic cu peste 10% pe fondul unui crash generalizat pe crypto, amenințări cu 'Death Cross' pe Bitcoin și temeri legate de securitatea cuantică. Această panică oferă un momentum descendent clar pentru un trade intraday pe partea de short. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "COIN scade puternic cu peste 10% pe fondul unui prăbușiri crypto generalizate, alimentată de temeri legate de securitatea cuantică și o posibilă iarnă crypto. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-03T18:47:23.747253+00:00"
+        "evaluated_at": "2026-12-03T18:57:23.567692+00:00"
       },
       {
         "action": "enter",
         "symbol": "MARA",
         "direction": "short",
-        "price": 5.84,
+        "price": 5.87,
         "prev_close": 6.38,
-        "gap_pct": -8.54,
-        "change_pct": -8.54,
+        "gap_pct": -8.14,
+        "change_pct": -8.14,
         "stake_dollars": 20.0,
-        "rr_ratio": 4.0,
+        "rr_ratio": 3.5,
         "stop_pct": 0.015,
-        "target_pct": 0.06,
-        "stop_price": 5.93,
-        "target_price": 5.49,
-        "expected_profit_dollars": 1.2,
+        "target_pct": 0.0525,
+        "stop_price": 5.96,
+        "target_price": 5.56,
+        "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
           "Elon Musk Warns of 'The Inevitable' as Bitcoin Crashes to 2024 Lows"
         ],
-        "reason_ro": "Bitcoin a scăzut la minimele anului 2024, avertizat de Elon Musk, ceea ce exercită o presiune negativă majoră și directă asupra acțiunilor MARA puternic corelate cu piața crypto. Intrare SHORT cu miză 20 $, Risc:Reward 1:4.0 (risc -0.30 $ / țintă profit +1.20 $).",
+        "reason_ro": "Bitcoin a scăzut la minimele anului 2024, avertismentul lui Elon Musk amplificând presiunea de vânzare pe acțiunile de crypto-mining precum MARA. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-03T18:47:36.066626+00:00"
+        "evaluated_at": "2026-12-03T18:57:36.515330+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "IONQ",
-        "price": 34.52,
+        "price": 34.81,
         "prev_close": 28.79,
-        "gap_pct": 19.89,
+        "gap_pct": 20.91,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "PANW",
-        "price": 467.25,
+        "price": 469.94,
         "prev_close": 404.58,
-        "gap_pct": 15.49,
+        "gap_pct": 16.15,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "CRWD",
-        "price": 273.96,
+        "price": 275.11,
         "prev_close": 239.27,
-        "gap_pct": 14.5,
+        "gap_pct": 14.98,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "COIN",
-        "price": 96.86,
+        "price": 97.03,
         "prev_close": 108.05,
-        "gap_pct": -10.36,
+        "gap_pct": -10.19,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "MARA",
-        "price": 5.84,
+        "price": 5.87,
         "prev_close": 6.38,
-        "gap_pct": -8.54,
+        "gap_pct": -8.14,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "CRM",
-        "price": 179.1,
+        "price": 180.3,
         "prev_close": 192.21,
-        "gap_pct": -6.82,
+        "gap_pct": -6.19,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "CCTG",
-        "price": 10.0,
+        "price": 10.28,
         "prev_close": 5.01,
-        "gap_pct": 99.8,
+        "gap_pct": 105.39,
         "source": "alpaca_movers"
       },
       {
         "symbol": "QXL",
-        "price": 3.92,
+        "price": 4.01,
         "prev_close": 2.0,
-        "gap_pct": 96.0,
+        "gap_pct": 100.5,
         "source": "alpaca_movers"
       },
       {
         "symbol": "JEM",
-        "price": 2.72,
-        "prev_close": 31.95,
-        "gap_pct": -91.49,
+        "price": 2.96,
+        "prev_close": 31.93,
+        "gap_pct": -90.73,
         "source": "alpaca_movers"
       },
       {
         "symbol": "LICN",
-        "price": 2.25,
+        "price": 2.2,
         "prev_close": 1.35,
-        "gap_pct": 66.67,
+        "gap_pct": 63.01,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-03T18:46:40.876299+00:00",
+    "last_scan_at": "2026-12-03T18:56:47.037328+00:00",
     "telegram_sent_date": "2026-12-03"
   },
   "spy_start_price": 767.64,
