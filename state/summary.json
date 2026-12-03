@@ -9,7 +9,7 @@
   "today_pnl_pct": -0.3,
   "current_drawdown_pct": -0.31,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-03T15:24:21.537092-05:00",
+  "updated_at": "2026-12-03T15:25:29.016397-05:00",
   "positions": [
     {
       "symbol": "COIN",
@@ -17,7 +17,7 @@
       "entry_time": "2026-12-03T15:21:29.114810-05:00",
       "qty": 0.1537,
       "entry_price": 97.586,
-      "current_price": 97.67,
+      "current_price": 97.68,
       "stop": 96.13,
       "initial_stop": 96.13,
       "unrealized_pnl": 0.01,
