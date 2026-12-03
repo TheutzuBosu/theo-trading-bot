@@ -12,168 +12,245 @@
   "updated_at": "2026-12-02T15:30:47.973464-05:00",
   "positions": [],
   "premarket": {
-    "updated_at": "2026-12-02T14:30:56.782598+00:00",
-    "risk_regime": "ATENȚIE (Mișcare Pre-Market / Raportări financiare)",
+    "updated_at": "2026-12-03T13:44:02.672027+00:00",
+    "risk_regime": "NORMAL",
     "quotes": {
       "SPY": {
-        "price": 740.27,
-        "prev_close": 739.16,
-        "gap_pct": 0.15
+        "price": 732.36,
+        "prev_close": 738.85,
+        "gap_pct": -0.88
       },
       "QQQ": {
-        "price": 667.32,
-        "prev_close": 670.16,
-        "gap_pct": -0.42
+        "price": 664.68,
+        "prev_close": 666.21,
+        "gap_pct": -0.23
       }
     },
-    "explanation_ro": "Piața pre-market arată o evoluție mixtă, cu SPY în ușoară creștere (+0.15%) și QQQ în scădere (-0.42%), influențate de datele macroeconomice stabile privind locurile de muncă în sectorul privat și de scăderea cererii de refinanțare ipotecară. Investitorii se concentrează pe rapoartele financiare programate pentru după închidere, în special cele de la CRM, menținând o prudență care favorizează o direcție neutru-short la deschidere pentru sectorul tehnologic.",
+    "explanation_ro": "Piața deschide în scădere moderată, cu SPY în gap negativ de -0.88% și QQQ de -0.23%, influențată de tensiunile geopolitice din Orientul Mijlociu și riscurile legate de piața gazelor și a energiei. Deși rapoartele financiare ale unor companii precum DG și DOCU sunt în vizor, lipsa unor catalizatori macroeconomici majori direcționează atenția spre o prudență inițială. Astfel, la deschidere este favorizată o direcție de tip Short sau cel puțin o atitudine defensivă până la clarificarea direcției intraday.",
     "headlines": [
-      "Jim Cramer's top 10 things to watch in the stock market Wednesday",
-      "Private companies added 76,000 jobs in November, close to expectations",
-      "Israeli troops demolish six settler outposts, military says, in rare West Bank crackdown - Reuters",
-      "Pope Leo decries 'racist' attacks on Palestinian churches - Reuters",
-      "Israel says tests of new Arrow-4 missile defence system a success - Reuters",
-      "Mortgage refinance demand plunges 13%, even as rates briefly fall back"
+      "What will happen to Warren Buffett’s $158 billion fortune?",
+      "Syria's navy commander among four senior officers killed in Saudi military exercise, source says - Reuters",
+      "Bitcoin vs. AI: Inside the high-stakes competition for capital",
+      "COMMENTARY: Asia's LNG imports set for 2026 drop as Iran conflict bites - Reuters",
+      "Malaysia's ex-PM Muhyiddin acquitted of sedition charge, lawyer says - Reuters",
+      "India's services activity hits five-month high but hiring stalls, PMI shows - Reuters"
     ],
     "earnings_today": [
       {
-        "symbol": "CRM",
-        "hour": "amc",
-        "eps_estimate": 3.4723,
-        "eps_actual": null,
-        "revenue_estimate": 11579922195,
-        "revenue_actual": null
-      },
-      {
-        "symbol": "AEO",
-        "hour": "amc",
-        "eps_estimate": 0.5143,
-        "eps_actual": null,
-        "revenue_estimate": 1466842462,
-        "revenue_actual": null
-      },
-      {
-        "symbol": "BLBD",
-        "hour": "amc",
-        "eps_estimate": 1.4612,
-        "eps_actual": null,
-        "revenue_estimate": 560325096,
-        "revenue_actual": null
-      },
-      {
-        "symbol": "CBRL",
+        "symbol": "BF.B",
         "hour": "bmo",
-        "eps_estimate": 0.0267,
+        "eps_estimate": 0.4712,
+        "eps_actual": 0.48,
+        "revenue_estimate": 1061885932,
+        "revenue_actual": 1015000000
+      },
+      {
+        "symbol": "CSIQ",
+        "hour": "bmo",
+        "eps_estimate": -0.8486,
+        "eps_actual": -4.92,
+        "revenue_estimate": 1402184412,
+        "revenue_actual": 1408010000
+      },
+      {
+        "symbol": "DG",
+        "hour": "bmo",
+        "eps_estimate": 1.4569,
+        "eps_actual": 1.49,
+        "revenue_estimate": 11472686703,
+        "revenue_actual": 11132530000
+      },
+      {
+        "symbol": "DOCU",
+        "hour": "amc",
+        "eps_estimate": 1.2009,
         "eps_actual": null,
-        "revenue_estimate": 832808070,
+        "revenue_estimate": 906546930,
         "revenue_actual": null
       },
       {
-        "symbol": "COO",
-        "hour": "amc",
-        "eps_estimate": 1.0797,
-        "eps_actual": null,
-        "revenue_estimate": 1078919996,
-        "revenue_actual": null
+        "symbol": "GCO",
+        "hour": "bmo",
+        "eps_estimate": 0.9696,
+        "eps_actual": 1.31,
+        "revenue_estimate": 594466476,
+        "revenue_actual": 597760000
       }
     ],
     "opportunities": [
       {
         "action": "enter",
-        "symbol": "RIOT",
+        "symbol": "CRWD",
         "direction": "long",
-        "price": 20.8,
-        "prev_close": 19.88,
-        "gap_pct": 4.6,
-        "change_pct": 4.6,
+        "price": 258.98,
+        "prev_close": 232.88,
+        "gap_pct": 11.21,
+        "change_pct": 11.21,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 20.49,
-        "target_price": 21.89,
+        "stop_price": 255.1,
+        "target_price": 272.58,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
-        "headlines": [],
-        "reason_ro": "RIOT înregistrează o mișcare tehnică puternică cu un avans de +4.60% pe volum ridicat în timpul sesiunii active NYSE, susținută de corelația pozitivă cu sectorul crypto. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "headlines": [
+          "CrowdStrike Stocks Slip 1.98% as Mizuho Cuts Target to $200",
+          "Bitcoin Dives, Cryptocurrency Stocks Jump: Tech Giants, U.S. Government Urge 'Post Quantum' Shift Amid AI Gains",
+          "CrowdStrike, Rigetti, IonQ and D-Wave Stocks Soar as Tech Companies Back New Cybersecurity Standards"
+        ],
+        "reason_ro": "CrowdStrike înregistrează o creștere puternică de +11.21% susținută de știri fundamentale majore privind adoptarea noilor standarde de securitate cibernetică post-cuantic de către giganții tech și avertismentele NSA. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-02T20:29:21.287743+00:00"
+        "evaluated_at": "2026-12-03T13:43:37.311548+00:00"
+      },
+      {
+        "action": "enter",
+        "symbol": "IONQ",
+        "direction": "long",
+        "price": 30.8,
+        "prev_close": 27.89,
+        "gap_pct": 10.41,
+        "change_pct": 10.41,
+        "stake_dollars": 20.0,
+        "rr_ratio": 4.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0675,
+        "stop_price": 30.34,
+        "target_price": 32.88,
+        "expected_profit_dollars": 1.35,
+        "max_loss_dollars": 0.3,
+        "headlines": [
+          "Quantinuum Soars 12% on Real-Time GPU Decoding Breakthrough: “The Quantum Industry’s First”"
+        ],
+        "reason_ro": "IONQ înregistrează o creștere solidă de 10.41% susținută de entuziasmul din sectorul computației cuantice, impulsionat de o știre majoră privind un avans tehnologic concurent. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-03T13:43:43.088887+00:00"
+      },
+      {
+        "action": "enter",
+        "symbol": "CRM",
+        "direction": "long",
+        "price": 174.35,
+        "prev_close": 194.53,
+        "gap_pct": -10.37,
+        "change_pct": -10.37,
+        "stake_dollars": 15.0,
+        "rr_ratio": 3.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0525,
+        "stop_price": 171.73,
+        "target_price": 183.5,
+        "expected_profit_dollars": 0.79,
+        "max_loss_dollars": 0.22,
+        "headlines": [
+          "Every Office Runs on Workday—Yet AI Fears Knocked Shares Down 13%",
+          "Main Street Businesses Run on HubSpot—Yet Shares Fell 14% This Month",
+          "Social Buzz: Wallstreetbets Stocks Mixed Pre-Bell; Snowflake to Rise, Strategy to Fall"
+        ],
+        "reason_ro": "Salesforce a crescut estimările de venituri pentru întregul an datorită unei creșteri solide în Q3, oferind un potențial puternic de revenire după o scădere exagerată provocată de temerile legate de AI. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-03T13:43:49.697196+00:00"
+      },
+      {
+        "action": "enter",
+        "symbol": "SNOW",
+        "direction": "long",
+        "price": 323.27,
+        "prev_close": 299.99,
+        "gap_pct": 7.76,
+        "change_pct": 7.76,
+        "stake_dollars": 25.0,
+        "rr_ratio": 4.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0675,
+        "stop_price": 318.42,
+        "target_price": 345.09,
+        "expected_profit_dollars": 1.69,
+        "max_loss_dollars": 0.38,
+        "headlines": [
+          "SNOW Stock Heads For Second Green Week: Snowflake’s AI Business Takes Off, But Analyst Flags Valuation Concerns",
+          "​​SNOW Stock Pops On Higher Product Revenue Forecast, Expanded Azure Deal — What’s The Nebius Connection?",
+          "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing"
+        ],
+        "reason_ro": "Snowflake (SNOW) înregistrează o creștere puternică de +7.76% susținută de rezultate financiare solide pe Q3, prognoze majore pentru veniturile din produse și extinderea parteneriatului cu Azure. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-03T13:43:55.843492+00:00"
       }
     ],
     "top_movers": [
       {
-        "symbol": "MRNA",
-        "price": 253.5,
-        "prev_close": 238.57,
-        "gap_pct": 6.26,
+        "symbol": "COIN",
+        "price": 95.4,
+        "prev_close": 109.6,
+        "gap_pct": -12.96,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "NIO",
-        "price": 2.52,
-        "prev_close": 2.67,
-        "gap_pct": -5.81,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "RIOT",
-        "price": 20.8,
-        "prev_close": 19.88,
-        "gap_pct": 4.6,
+        "symbol": "CRWD",
+        "price": 258.98,
+        "prev_close": 232.88,
+        "gap_pct": 11.21,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "IONQ",
-        "price": 29.09,
+        "price": 30.8,
         "prev_close": 27.89,
-        "gap_pct": 4.28,
+        "gap_pct": 10.41,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "LCID",
-        "price": 2.73,
-        "prev_close": 2.81,
-        "gap_pct": -3.02,
+        "symbol": "CRM",
+        "price": 174.35,
+        "prev_close": 194.53,
+        "gap_pct": -10.37,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "SNOW",
+        "price": 323.27,
+        "prev_close": 299.99,
+        "gap_pct": 7.76,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "MARA",
+        "price": 5.78,
+        "prev_close": 6.16,
+        "gap_pct": -6.17,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "EZGO",
-        "price": 4.77,
+        "price": 5.32,
         "prev_close": 1.24,
-        "gap_pct": 284.68,
+        "gap_pct": 329.03,
         "source": "alpaca_movers"
       },
       {
         "symbol": "VGAS",
-        "price": 3.08,
+        "price": 3.09,
         "prev_close": 1.0,
-        "gap_pct": 208.37,
+        "gap_pct": 209.37,
         "source": "alpaca_movers"
       },
       {
         "symbol": "RETO",
-        "price": 30.4,
+        "price": 30.99,
         "prev_close": 11.19,
-        "gap_pct": 171.63,
+        "gap_pct": 176.94,
         "source": "alpaca_movers"
       },
       {
         "symbol": "TWG",
-        "price": 3.62,
+        "price": 3.9,
         "prev_close": 1.58,
-        "gap_pct": 129.11,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "JEM",
-        "price": 26.73,
-        "prev_close": 14.03,
-        "gap_pct": 90.52,
+        "gap_pct": 146.84,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-02T20:29:08.362518+00:00",
-    "telegram_sent_date": "2026-12-02"
+    "last_scan_at": "2026-12-03T13:43:24.811224+00:00",
+    "telegram_sent_date": "2026-12-03"
   },
   "spy_start_price": 767.64,
   "weekend_briefing": {
