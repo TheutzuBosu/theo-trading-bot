@@ -7,7 +7,8 @@
     "MOVER|MU|2026-12-03|long",
     "MOVER|PANW|2026-12-03|long",
     "MOVER|SNOW|2026-12-03|long",
-    "QQQ|2026-12-03T10:57:00-05:00|long"
+    "QQQ|2026-12-03T10:57:00-05:00|long",
+    "QQQ|2026-12-03T13:15:00-05:00|long"
   ],
   "open_trades": {
     "MU": {
@@ -35,7 +36,7 @@
       "initial_risk_dollars": 0.3745,
       "equity_at_entry": 519.66,
       "partial_done": false,
-      "last_price": 760.015,
+      "last_price": 762.07,
       "entry_reason": "Micron înregistrează o creștere puternică de peste 7% susținută de sentimentul pozitiv din sectorul AI, evaluarea atractivă menționată de Jim Cramer și interesul instituțional ridicat. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $). · D33 Scanner: MU LONG -> BUY MU (miză ~24.97$, R:R 1:4.5)",
       "features": {
         "minute_of_day": 182.0,
@@ -48,6 +49,46 @@
         "vol_ratio_14d": 1.5,
         "day_of_week": 3.0,
         "cost_to_risk": 0.0026
+      }
+    },
+    "QLD": {
+      "trade_id": "theo-QLD-L-202612031315",
+      "signal_symbol": "QQQ",
+      "signal_direction": "long",
+      "exec_symbol": "QLD",
+      "exec_direction": "long",
+      "leverage": 2,
+      "signal_time": "2026-12-03T13:15:00-05:00",
+      "entry_time": "2026-12-03T13:21:57.409107-05:00",
+      "entry_price": 76.404099,
+      "qty": 3.3892,
+      "qty0": 3.3892,
+      "signal_entry_price": 671.94,
+      "signal_stop": 671.380842,
+      "signal_initial_stop": 671.380842,
+      "signal_target": 680.16036,
+      "signal_stop_after_target": 671.818136,
+      "exec_stop": 76.15,
+      "exec_initial_stop": 76.15,
+      "exec_target": 78.15,
+      "stop_order_id": "6224b4fd-62fb-4470-a439-c2ff77be4ca8",
+      "stop_seq": 0,
+      "initial_risk_dollars": 0.8612,
+      "equity_at_entry": 517.05,
+      "partial_done": false,
+      "last_price": 76.404099,
+      "entry_reason": "D1b long: Close=672.76, band=671.81, VWAP=670.58, tp0=680.16 · D31: QQQ LONG -> BUY QLD (2x) · AI p=0.60 · mult_oră=0.50",
+      "features": {
+        "minute_of_day": 225.0,
+        "dist_from_band_bps": 28.890891658415185,
+        "dist_from_vwap_bps": 32.543621788323485,
+        "rv_30m": 0.00044350871068076593,
+        "sigma_14d": 0.02858443017950772,
+        "overnight_gap_bps": -25.367376653008257,
+        "ret_since_open_bps": 123.99927767411168,
+        "vol_ratio_14d": 0.5525017404841788,
+        "day_of_week": 3.0,
+        "cost_to_risk": 0.0017945014860171118
       }
     }
   },
