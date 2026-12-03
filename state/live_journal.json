@@ -1,16 +1,8 @@
 {
   "processed_signals": [
-    "MOVER|AMD|2026-12-03|long",
-    "MOVER|COIN|2026-12-03|long",
-    "MOVER|COIN|2026-12-03|short",
-    "MOVER|CRWD|2026-12-03|long",
-    "MOVER|IONQ|2026-12-03|long",
-    "MOVER|MU|2026-12-03|long",
-    "MOVER|PANW|2026-12-03|long",
-    "MOVER|SNOW|2026-12-03|long",
     "QQQ|2026-12-03T10:57:00-05:00|long",
     "QQQ|2026-12-03T13:15:00-05:00|long"
   ],
   "open_trades": {},
-  "last_eod_date": "2026-12-02"
+  "last_eod_date": "2026-12-03"
 }
