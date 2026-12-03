@@ -33,7 +33,7 @@
       "initial_risk_dollars": 0.95,
       "equity_at_entry": 517.59,
       "partial_done": false,
-      "last_price": 76.52,
+      "last_price": 76.7078,
       "entry_reason": "D1b long: Close=671.29, band=669.10, VWAP=667.50, tp0=678.67 · D31: QQQ LONG -> BUY QLD (2x) · AI p=0.60 · mult_oră=1.00",
       "features": {
         "minute_of_day": 87.0,
