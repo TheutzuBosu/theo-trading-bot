@@ -5,11 +5,11 @@
     "entry_time": "2026-12-03T11:39:39.544973-05:00",
     "qty": 0.0305,
     "entry_price": 491.336,
-    "current_price": 487.04,
+    "current_price": 486.04,
     "stop": 483.96,
     "initial_stop": 483.96,
-    "unrealized_pnl": -0.13,
-    "unrealized_r": -0.58,
+    "unrealized_pnl": -0.16,
+    "unrealized_r": -0.72,
     "entry_reason": "AMD înregistrează o creștere puternică de +7.20% pe fondul schimbărilor de rating din sectorul semiconductorilor și al știrilor legate de concurența cu Nvidia, menținând un impuls intraday solid după deschiderea sesiunii principale. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: AMD LONG -> BUY AMD (miză ~14.98$, R:R 1:3.5)"
   },
   {
@@ -18,11 +18,11 @@
     "entry_time": "2026-12-03T12:32:59.713896-05:00",
     "qty": 0.0324,
     "entry_price": 770.728,
-    "current_price": 765.14,
+    "current_price": 763.33,
     "stop": 759.17,
     "initial_stop": 759.17,
-    "unrealized_pnl": -0.18,
-    "unrealized_r": -0.48,
+    "unrealized_pnl": -0.24,
+    "unrealized_r": -0.64,
     "entry_reason": "Micron înregistrează o creștere puternică de peste 7% susținută de sentimentul pozitiv din sectorul AI, evaluarea atractivă menționată de Jim Cramer și interesul instituțional ridicat. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $). · D33 Scanner: MU LONG -> BUY MU (miză ~24.97$, R:R 1:4.5)"
   },
   {
@@ -31,11 +31,11 @@
     "entry_time": "2026-12-03T10:59:23.518043-05:00",
     "qty": 3.3927,
     "entry_price": 76.24,
-    "current_price": 76.67,
+    "current_price": 76.6,
     "stop": 76.27,
     "initial_stop": 75.96,
-    "unrealized_pnl": 1.46,
-    "unrealized_r": 1.54,
+    "unrealized_pnl": 1.22,
+    "unrealized_r": 1.29,
     "entry_reason": "D1b long: Close=671.29, band=669.10, VWAP=667.50, tp0=678.67 · D31: QQQ LONG -> BUY QLD (2x) · AI p=0.60 · mult_oră=1.00"
   }
 ]
