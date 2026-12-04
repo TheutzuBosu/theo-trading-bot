@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 514.53,
-  "total_pnl": 14.53,
-  "total_pnl_pct": 2.91,
-  "today_pnl": -1.43,
-  "today_pnl_pct": -0.28,
+  "equity": 514.48,
+  "total_pnl": 14.48,
+  "total_pnl_pct": 2.9,
+  "today_pnl": -1.48,
+  "today_pnl_pct": -0.29,
   "current_drawdown_pct": -0.6,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-04T13:18:20.604575-05:00",
+  "updated_at": "2026-12-04T13:19:27.478087-05:00",
   "positions": [
     {
       "symbol": "NVD",
@@ -30,11 +30,11 @@
       "entry_time": "2026-12-04T13:17:06.027204-05:00",
       "qty": 4.3344,
       "entry_price": 59.35,
-      "current_price": 59.4,
+      "current_price": 59.39,
       "stop": 59.08,
       "initial_stop": 59.08,
-      "unrealized_pnl": 0.22,
-      "unrealized_r": 0.19,
+      "unrealized_pnl": 0.17,
+      "unrealized_r": 0.15,
       "entry_reason": "D1b short: Close=728.75, band=729.77, VWAP=731.36, tp0=720.73 · D31: SPY SHORT -> BUY SDS (2x) · AI p=0.60 · mult_oră=0.50"
     }
   ],
@@ -66,43 +66,18 @@
     "opportunities": [
       {
         "action": "enter",
-        "symbol": "ORCL",
-        "direction": "short",
-        "price": 97.03,
-        "prev_close": 107.67,
-        "gap_pct": -9.88,
-        "change_pct": -9.88,
-        "stake_dollars": 25.0,
-        "rr_ratio": 4.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0675,
-        "stop_price": 98.49,
-        "target_price": 90.48,
-        "expected_profit_dollars": 1.69,
-        "max_loss_dollars": 0.38,
-        "headlines": [
-          "Oracle Stock Just Fell Nearly 7%, and Its AI Spending Raises Questions About the Dividend",
-          "Stock Market Today: Dow Flat, Nasdaq Tumbles Amid Jobs Report Stunner; AI Stocks Get A Jolt (Live Coverage)",
-          "Friday rundown: Weak jobs report and tech sector getting hit"
-        ],
-        "reason_ro": "ORCL scade abrupt cu aproape 10% pe fondul îngrijorărilor majore legate de cheltuielile masive pentru Inteligența Artificială, sustenabilitatea dividendelor și comparații îngrijorătoare făcute în piață. Intrare SHORT cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-04T18:08:37.147348+00:00"
-      },
-      {
-        "action": "enter",
         "symbol": "ARM",
         "direction": "short",
-        "price": 162.69,
+        "price": 162.62,
         "prev_close": 179.74,
-        "gap_pct": -9.48,
-        "change_pct": -9.48,
+        "gap_pct": -9.52,
+        "change_pct": -9.52,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 165.13,
-        "target_price": 154.15,
+        "stop_price": 165.06,
+        "target_price": 154.08,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -110,159 +85,159 @@
           "Update: Market Chatter: OpenAI Grapples With Internal Q4 Revenue Target",
           "SNPS to Report Q4 Earnings: Should You Buy, Sell or Hold the Stock?"
         ],
-        "reason_ro": "Acțiunea ARM înregistrează o scădere puternică de -9.48% pe fondul atacului unui vânzător în lipsă (Hunterbrook) și al sentimentului negativ din sectorul AI, oferind o oportunitate clară de sell pe continuarea trendului intraday descendent. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "Acțiunea ARM înregistrează o scădere semnificativă de aproape 10%, catalizată de intrarea unui fond short seller cunoscut (Hunterbrook) și sentimentul general negativ din sectorul AI. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-04T18:08:43.639629+00:00"
+        "evaluated_at": "2026-12-04T18:19:37.875326+00:00"
       },
       {
         "action": "enter",
         "symbol": "AMD",
         "direction": "short",
-        "price": 446.08,
+        "price": 447.57,
         "prev_close": 490.57,
-        "gap_pct": -9.07,
-        "change_pct": -9.07,
-        "stake_dollars": 20.0,
-        "rr_ratio": 4.5,
+        "gap_pct": -8.77,
+        "change_pct": -8.77,
+        "stake_dollars": 15.0,
+        "rr_ratio": 3.5,
         "stop_pct": 0.015,
-        "target_pct": 0.0675,
-        "stop_price": 452.77,
-        "target_price": 415.97,
-        "expected_profit_dollars": 1.35,
-        "max_loss_dollars": 0.3,
+        "target_pct": 0.0525,
+        "stop_price": 454.28,
+        "target_price": 424.07,
+        "expected_profit_dollars": 0.79,
+        "max_loss_dollars": 0.22,
         "headlines": [
-          "AMD Sinks 9% as OpenAI Revenue Slowdown Report Revives AI Spending Fears",
-          "Jensen Huang Admits “The Company That We Became Is Not the Company I Built.” Nvidia’s Compliance Bill Is Coming",
-          "OpenAI Revenue Warning Sends Nvidia, AMD and Micron Stocks Tumbling"
+          "Stock Market Midday, Dec. 4: Nasdaq Plunges Nearly 2% as Nvidia and AMD Lead AI Sell-Off",
+          "Larry Ellison’s Oracle Stake Has Lost $163 Billion Since June. His Pledged Shares Rose to 413 Million From 346 Million",
+          "AMD shares slide 8% as OpenAI revenue concerns trigger AI sector selloff"
         ],
-        "reason_ro": "AMD scade cu peste 9% pe fondul unor știri majore privind încetinirea veniturilor OpenAI și temerile generalizate legate de cheltuielile pentru AI care afectează întregul sector de semiconductori. Intrare SHORT cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $).",
+        "reason_ro": "AMD scade puternic cu 8.77% pe fondul unui sell-off masiv în sectorul AI, declanșat de îngrijorările legate de veniturile OpenAI și scăderea generală a Nasdaq-ului. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-04T18:08:59.917357+00:00"
+        "evaluated_at": "2026-12-04T18:19:51.703819+00:00"
       },
       {
         "action": "enter",
         "symbol": "AVGO",
         "direction": "short",
-        "price": 314.4,
+        "price": 315.75,
         "prev_close": 344.11,
-        "gap_pct": -8.63,
-        "change_pct": -8.63,
-        "stake_dollars": 20.0,
-        "rr_ratio": 4.5,
+        "gap_pct": -8.24,
+        "change_pct": -8.24,
+        "stake_dollars": 15.0,
+        "rr_ratio": 3.5,
         "stop_pct": 0.015,
-        "target_pct": 0.0675,
-        "stop_price": 319.12,
-        "target_price": 293.18,
-        "expected_profit_dollars": 1.35,
-        "max_loss_dollars": 0.3,
+        "target_pct": 0.0525,
+        "stop_price": 320.49,
+        "target_price": 299.17,
+        "expected_profit_dollars": 0.79,
+        "max_loss_dollars": 0.22,
         "headlines": [
-          "Broadcom Sinks 9% as Report Says OpenAI’s Revenue Stalled at $50 Billion",
-          "OpenAI Revenue Warning Sends Nvidia, AMD and Micron Stocks Tumbling",
-          "Intel shares fall as OpenAI revenue concerns trigger semiconductor sell-off"
+          "Larry Ellison’s Oracle Stake Has Lost $163 Billion Since June. His Pledged Shares Rose to 413 Million From 346 Million",
+          "Broadcom's Earnings Risk Lies In The Weeks After",
+          "AMD shares slide 8% as OpenAI revenue concerns trigger AI sector selloff"
         ],
-        "reason_ro": "Broadcom scade cu peste 8.6% pe fondul unui val masiv de vânzări în sectorul semiconductorilor, declanșat de știrile privind stagnarea veniturilor OpenAI, oferind o oportunitate clară de continuare a tendinței descendente intraday. Intrare SHORT cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $).",
+        "reason_ro": "AVGO scade cu 8.24% pe fondul unui sell-off generalizat în sectorul AI, declanșat de îngrijorările legate de veniturile OpenAI și scăderea acțiunilor AMD, oferind un impuls intraday descendent clar. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-04T18:09:16.381087+00:00"
+        "evaluated_at": "2026-12-04T18:20:05.449167+00:00"
       },
       {
         "action": "enter",
         "symbol": "NVDA",
-        "direction": "short",
-        "price": 138.21,
+        "direction": "long",
+        "price": 138.64,
         "prev_close": 150.5,
-        "gap_pct": -8.17,
-        "change_pct": -8.17,
+        "gap_pct": -7.88,
+        "change_pct": -7.88,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 140.28,
-        "target_price": 130.95,
+        "stop_price": 136.56,
+        "target_price": 145.92,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
-          "Why Goldman's tone on Nvidia just shifted after Jensen's hearing",
-          "Planet Labs’ Defense Revenue Just Doubled—Here’s What Unlocks a $30 Rebound in 2027",
-          "Everyone Sees Anthropic’s $104B Loss—I Buy Because Almost Nobody Reads What’s Actually Inside"
+          "2 Dividend Stocks I'd Buy in December to Collect a Paycheck Every Quarter for Life",
+          "KNOT Offshore Partners LP Q3 2026 Earnings Call Summary",
+          "1 Reason Quantinuum Could Be the Best Quantum Computing Stock to Buy Before 2027"
         ],
-        "reason_ro": "NVDA înregistrează o scădere severă de peste 8%, amplificată de schimbarea de ton a Goldman Sachs după audierea lui Jensen Huang, oferind o oportunitate clară de continuare a impulsului negativ intraday. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "NVDA înregistrează o scădere puternică de -7.88%, însă interesul marilor investitori (Billionaire Lee Ainslie) indică o oportunitate de tip 'buy-the-dip' pe fondul unei supracumpărări a panicii intraday. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-04T18:09:23.899852+00:00"
+        "evaluated_at": "2026-12-04T18:20:28.189875+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "ORCL",
-        "price": 97.03,
+        "price": 96.91,
         "prev_close": 107.67,
-        "gap_pct": -9.88,
+        "gap_pct": -10.0,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ARM",
-        "price": 162.69,
+        "price": 162.62,
         "prev_close": 179.74,
-        "gap_pct": -9.48,
+        "gap_pct": -9.52,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "AMD",
-        "price": 446.08,
+        "price": 447.57,
         "prev_close": 490.57,
-        "gap_pct": -9.07,
+        "gap_pct": -8.77,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "AVGO",
-        "price": 314.4,
+        "price": 315.75,
         "prev_close": 344.11,
-        "gap_pct": -8.63,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "NVDA",
-        "price": 138.21,
-        "prev_close": 150.5,
-        "gap_pct": -8.17,
+        "gap_pct": -8.24,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "MARA",
-        "price": 5.34,
+        "price": 5.36,
         "prev_close": 5.82,
-        "gap_pct": -8.08,
+        "gap_pct": -7.91,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "GSIW",
-        "price": 18.15,
-        "prev_close": 9.3,
-        "gap_pct": 95.16,
-        "source": "alpaca_movers"
+        "symbol": "NVDA",
+        "price": 138.64,
+        "prev_close": 150.5,
+        "gap_pct": -7.88,
+        "source": "watchlist_snapshot"
       },
       {
         "symbol": "GOVX",
-        "price": 10.35,
+        "price": 13.51,
         "prev_close": 5.41,
-        "gap_pct": 91.22,
+        "gap_pct": 149.72,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "EHGO",
-        "price": 3.42,
-        "prev_close": 1.95,
-        "gap_pct": 75.38,
+        "symbol": "GSIW",
+        "price": 18.49,
+        "prev_close": 9.3,
+        "gap_pct": 98.82,
         "source": "alpaca_movers"
       },
       {
         "symbol": "SPWR",
-        "price": 3.78,
+        "price": 4.1,
         "prev_close": 2.32,
-        "gap_pct": 63.13,
+        "gap_pct": 76.72,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "EHGO",
+        "price": 3.32,
+        "prev_close": 1.95,
+        "gap_pct": 70.29,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-04T18:08:31.155590+00:00",
+    "last_scan_at": "2026-12-04T18:19:27.478092+00:00",
     "telegram_sent_date": "2026-12-04"
   },
   "spy_start_price": 767.64,
