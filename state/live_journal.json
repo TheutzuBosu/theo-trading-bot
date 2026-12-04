@@ -74,7 +74,7 @@
       "initial_risk_dollars": 1.1703,
       "equity_at_entry": 514.32,
       "partial_done": false,
-      "last_price": 59.2,
+      "last_price": 59.13,
       "entry_reason": "D1b short: Close=728.75, band=729.77, VWAP=731.36, tp0=720.73 · D31: SPY SHORT -> BUY SDS (2x) · AI p=0.60 · mult_oră=0.50",
       "features": {
         "minute_of_day": 225.0,
