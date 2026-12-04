@@ -34,7 +34,7 @@
       "initial_risk_dollars": 0.3571,
       "equity_at_entry": 515.96,
       "partial_done": false,
-      "last_price": 5.38,
+      "last_price": 5.37,
       "entry_reason": "NVDA înregistrează o scădere puternică de peste 8% pe fondul știrilor negative legate de OpenAI și al rotației capitalului spre alte sectoare, creând un impuls intraday descendent clar pentru o poziție de scurtă durată. Intrare SHORT cu miză 25 $, Risc:Reward 1:3.5 (risc -0.38 $ / țintă profit +1.31 $). · D33 Scanner: NVDA SHORT -> BUY NVD (miză ~11.87$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 19.0,
@@ -62,7 +62,7 @@
       "qty": 4.3344,
       "qty0": 4.3344,
       "signal_entry_price": 728.72,
-      "signal_stop": 730.2292691195097,
+      "signal_stop": 730.1925786054405,
       "signal_initial_stop": 730.2439375,
       "signal_target": 720.73375,
       "signal_stop_after_target": 729.77025,
