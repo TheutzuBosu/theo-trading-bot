@@ -12,270 +12,131 @@
   "updated_at": "2026-12-03T15:31:02.997660-05:00",
   "positions": [],
   "premarket": {
-    "updated_at": "2026-12-03T14:24:39.655949+00:00",
-    "risk_regime": "NORMAL",
+    "updated_at": "2026-12-04T13:44:13.337868+00:00",
+    "risk_regime": "ATENȚIE (Mișcare Pre-Market / Raportări financiare)",
     "quotes": {
       "SPY": {
-        "price": 732.36,
-        "prev_close": 738.85,
-        "gap_pct": -0.88
+        "price": 736.37,
+        "prev_close": 739.03,
+        "gap_pct": -0.36
       },
       "QQQ": {
-        "price": 662.56,
-        "prev_close": 666.21,
-        "gap_pct": -0.55
+        "price": 662.65,
+        "prev_close": 672.1,
+        "gap_pct": -1.41
       }
     },
-    "explanation_ro": "Piața deschide în scădere moderată (SPY -0.88%, QQQ -0.55%), influențată de tensiunile geopolitice din Orientul Mijlociu și temerile legate de impactul acestora asupra resurselor energetice. Deși sunt programate raportări importante precum DG și DOCU, sentimentul general de pre-market este dominat de prudență și aversiune față de risc. Astfel, direcția favorizată la deschidere pentru sesiunea intraday este Short.",
+    "explanation_ro": "Piața deschide în scădere, cu QQQ înregistrând un gap negativ mai accentuat de -1.41% din cauza presiunii pe sectorul de tehnologie, impulsionat și de audierea dificilă a CEO-ului Nvidia, Jensen Huang. În lipsa unor raportări financiare majore, tensiunile geopolitice din Orientul Mijlociu și creșterea stocurilor de petrol influențează sentimentul general de precauție. Din aceste motive, direcția favorizată la deschidere pentru ambele ETF-uri este cea de Short.",
     "headlines": [
-      "Our top 10 things to watch in the stock market Thursday",
-      "Apple was one of Warren Buffett's best investments. Here's what made it special",
-      "What will happen to Warren Buffett’s $158 billion fortune?",
-      "COMMENTARY: Asia's LNG imports set for 2026 drop as Iran conflict bites - Reuters",
-      "Syria's navy commander among four senior officers killed in Saudi military exercise, source says - Reuters",
-      "Bitcoin vs. AI: Inside the high-stakes competition for capital"
+      "Why this venture capitalist is betting on a token for U.S. home prices",
+      "How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters",
+      "Reformist Iraqi leader gains support of followers of influential cleric - Reuters",
+      "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
+      "Oil extends decline as rising US inventories offset Middle East disruptions - Reuters",
+      "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next"
     ],
-    "earnings_today": [
-      {
-        "symbol": "BF.B",
-        "hour": "bmo",
-        "eps_estimate": 0.4712,
-        "eps_actual": 0.48,
-        "revenue_estimate": 1061885932,
-        "revenue_actual": 1015000000
-      },
-      {
-        "symbol": "CSIQ",
-        "hour": "bmo",
-        "eps_estimate": -0.8486,
-        "eps_actual": -4.92,
-        "revenue_estimate": 1402184412,
-        "revenue_actual": 1408010000
-      },
-      {
-        "symbol": "DG",
-        "hour": "bmo",
-        "eps_estimate": 1.4569,
-        "eps_actual": 1.49,
-        "revenue_estimate": 11472686703,
-        "revenue_actual": 11132530000
-      },
-      {
-        "symbol": "DOCU",
-        "hour": "amc",
-        "eps_estimate": 1.2009,
-        "eps_actual": null,
-        "revenue_estimate": 906546930,
-        "revenue_actual": null
-      },
-      {
-        "symbol": "GCO",
-        "hour": "bmo",
-        "eps_estimate": 0.9696,
-        "eps_actual": 1.31,
-        "revenue_estimate": 594466476,
-        "revenue_actual": 597760000
-      }
-    ],
+    "earnings_today": [],
     "opportunities": [
       {
         "action": "enter",
-        "symbol": "IONQ",
-        "direction": "long",
-        "price": 34.24,
-        "prev_close": 28.79,
-        "gap_pct": 18.93,
-        "change_pct": 18.93,
-        "stake_dollars": 20.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 33.73,
-        "target_price": 36.04,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
-        "headlines": [
-          "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
-          "Why Is SEALSQ Stock Soaring Thursday?",
-          "Quantum X Labs' QuantumQ Security Says It Mathematically Determined Exact Number Of Identical Copies Of A Phase-Encoded Quantum Message That Can Be Encrypted Using A Single Secret Key Using IBM And IonQ Technologies; Files Patent On The Technology"
-        ],
-        "reason_ro": "IonQ înregistrează o creștere spectaculoasă de aproape 19% susținută de știri privind tehnologia de securitate cuantică dezvoltată împreună cu Quantum X Labs și IBM, beneficiind de un momentum intraday solid după trecerea primelor 15 minute ale sesiunii. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-03T20:21:31.346279+00:00"
-      },
-      {
-        "action": "enter",
         "symbol": "PANW",
-        "direction": "long",
-        "price": 464.06,
+        "direction": "short",
+        "price": 461.95,
         "prev_close": 404.58,
-        "gap_pct": 14.7,
-        "change_pct": 14.7,
-        "stake_dollars": 20.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 457.1,
-        "target_price": 488.42,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
-        "headlines": [
-          "Former NSA and CIA Director, Former U.S. Cyber Command Executive Director, and Palo Alto Networks Principal Architect Join Symmatrics Boards",
-          "Sector Update: Tech Stocks Rise in Afternoon Trading",
-          "Stock Market Today: Dow Slips as Nasdaq Rebounds; Bitcoin Slides While Nvidia Rivals Rally (Live Coverage)"
-        ],
-        "reason_ro": "PANW înregistrează o creștere solidă de 14.70% susținută de știri corporative favorabile și de un sentiment pozitiv general în sectorul tech pe fondul sesiunii de după-amiază. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-03T20:21:37.624872+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "CRWD",
-        "direction": "long",
-        "price": 272.43,
-        "prev_close": 239.27,
-        "gap_pct": 13.86,
-        "change_pct": 13.86,
-        "stake_dollars": 20.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 268.34,
-        "target_price": 286.73,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
-        "headlines": [
-          "Cathie Wood Sold $4.5 Million of Cloudflare. Two Days Later It Soared 16% After Big Tech Warned AI Could Crack the World’s Encryption",
-          "Sector Update: Tech Stocks Rise in Afternoon Trading",
-          "Stock Market Today: Dow Slips as Nasdaq Rebounds; Bitcoin Slides While Nvidia Rivals Rally (Live Coverage)"
-        ],
-        "reason_ro": "CRWD crește cu peste 13% susținută de interesul ridicat pentru securitatea cibernetică bazată pe AI și un impuls sectorial pozitiv pe Tech în sesiunea de după-amiază. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-03T20:21:46.387284+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "COIN",
-        "direction": "long",
-        "price": 97.64,
-        "prev_close": 108.05,
-        "gap_pct": -9.63,
-        "change_pct": -9.63,
+        "gap_pct": 14.18,
+        "change_pct": 14.18,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 96.18,
-        "target_price": 102.77,
+        "stop_price": 468.88,
+        "target_price": 437.7,
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
         "headlines": [
-          "Coinbase CEO Sounds 'Code Red' Alarm To Fast-Track Post-Quantum Security",
-          "The NSA never said bitcoin was at risk: Why it fell 13% anyway",
-          "Bitcoin crash drags Strategy, Coinbase, Circle stocks down"
+          "Michael Burry Plans to Short CrowdStrike and Palo Alto. Are They “Priced for the Moment”?",
+          "Stock Market Today: Quantum Fears Lift Cybersecurity and Sink Bitcoin as Huang Faces the Senate",
+          "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks"
         ],
-        "reason_ro": "Bitcoin și acțiunile crypto revin puternic la deschiderea Wall Street, după ce CEO-ul Coinbase a calmat temerile legate de criptarea post-cuantică, creând o oportunitate de tip bounce/rebound pe COIN după scăderea inițială. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "PANW a crescut masiv (+14.18%, +31% în 6 zile) pe fondul speculațiilor legate de securitatea cuantică, însă anunțul lui Michael Burry privind poziții de short și epuizarea mișcării parabolice oferă o oportunitate excelentă de vânzare în lipsa volumului de susținere la deschidere. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-03T20:21:52.266193+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "MARA",
-        "direction": "short",
-        "price": 5.86,
-        "prev_close": 6.38,
-        "gap_pct": -8.22,
-        "change_pct": -8.22,
-        "stake_dollars": 20.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 5.95,
-        "target_price": 5.55,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
-        "headlines": [
-          "Elon Musk Warns of 'The Inevitable' as Bitcoin Crashes to 2024 Lows"
-        ],
-        "reason_ro": "Prăbușirea Bitcoin la minimele anului 2024, avertizată de Elon Musk, exercită o presiune negativă majoră și directă asupra acțiunilor MARA. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-03T20:22:05.411009+00:00"
+        "evaluated_at": "2026-12-04T13:43:35.549153+00:00"
       }
     ],
     "top_movers": [
       {
-        "symbol": "IONQ",
-        "price": 34.24,
-        "prev_close": 28.79,
-        "gap_pct": 18.93,
+        "symbol": "PANW",
+        "price": 461.95,
+        "prev_close": 404.58,
+        "gap_pct": 14.18,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "PANW",
-        "price": 464.06,
-        "prev_close": 404.58,
-        "gap_pct": 14.7,
+        "symbol": "IONQ",
+        "price": 32.85,
+        "prev_close": 28.79,
+        "gap_pct": 14.1,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "CRWD",
-        "price": 272.43,
+        "price": 271.5,
         "prev_close": 239.27,
-        "gap_pct": 13.86,
+        "gap_pct": 13.47,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "COIN",
-        "price": 97.64,
+        "price": 97.52,
         "prev_close": 108.05,
-        "gap_pct": -9.63,
+        "gap_pct": -9.75,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "MARA",
-        "price": 5.86,
+        "price": 5.82,
         "prev_close": 6.38,
-        "gap_pct": -8.22,
+        "gap_pct": -8.93,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "AMD",
-        "price": 490.79,
-        "prev_close": 457.61,
-        "gap_pct": 7.25,
+        "symbol": "MRVL",
+        "price": 162.44,
+        "prev_close": 153.89,
+        "gap_pct": 5.56,
         "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "QXL",
-        "price": 4.47,
-        "prev_close": 2.0,
-        "gap_pct": 123.75,
-        "source": "alpaca_movers"
       },
       {
         "symbol": "CCTG",
-        "price": 11.03,
-        "prev_close": 5.0,
-        "gap_pct": 120.38,
+        "price": 12.31,
+        "prev_close": 5.01,
+        "gap_pct": 145.95,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "WQEY",
-        "price": 12.31,
-        "prev_close": 7.36,
-        "gap_pct": 67.26,
+        "symbol": "QXL",
+        "price": 4.17,
+        "prev_close": 2.0,
+        "gap_pct": 108.5,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "JEM",
+        "price": 2.02,
+        "prev_close": 31.96,
+        "gap_pct": -93.68,
         "source": "alpaca_movers"
       },
       {
         "symbol": "RETO",
-        "price": 10.59,
+        "price": 10.37,
         "prev_close": 30.99,
-        "gap_pct": -65.83,
+        "gap_pct": -66.54,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-03T20:21:29.114815+00:00",
-    "telegram_sent_date": "2026-12-03"
+    "last_scan_at": "2026-12-04T13:43:26.828702+00:00",
+    "telegram_sent_date": "2026-12-04"
   },
   "spy_start_price": 767.64,
   "weekend_briefing": {
