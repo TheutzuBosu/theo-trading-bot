@@ -9,7 +9,7 @@
   "today_pnl_pct": -0.32,
   "current_drawdown_pct": -0.64,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-04T12:16:38.244944-05:00",
+  "updated_at": "2026-12-04T12:18:34.780576-05:00",
   "positions": [
     {
       "symbol": "NVD",
@@ -17,7 +17,7 @@
       "entry_time": "2026-12-04T09:49:53.514514-05:00",
       "qty": 2.2319,
       "entry_price": 5.29,
-      "current_price": 5.3201,
+      "current_price": 5.3199,
       "stop": 5.13,
       "initial_stop": 5.13,
       "unrealized_pnl": 0.07,
