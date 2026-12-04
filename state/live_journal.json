@@ -62,7 +62,7 @@
       "qty": 4.3344,
       "qty0": 4.3344,
       "signal_entry_price": 728.72,
-      "signal_stop": 730.1925786054405,
+      "signal_stop": 730.1561702775059,
       "signal_initial_stop": 730.2439375,
       "signal_target": 720.73375,
       "signal_stop_after_target": 729.77025,
@@ -74,7 +74,7 @@
       "initial_risk_dollars": 1.1703,
       "equity_at_entry": 514.32,
       "partial_done": false,
-      "last_price": 59.66,
+      "last_price": 59.61,
       "entry_reason": "D1b short: Close=728.75, band=729.77, VWAP=731.36, tp0=720.73 · D31: SPY SHORT -> BUY SDS (2x) · AI p=0.60 · mult_oră=0.50",
       "features": {
         "minute_of_day": 225.0,
