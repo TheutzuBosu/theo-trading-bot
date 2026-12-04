@@ -1,13 +1,10 @@
 {
   "processed_signals": [
-    "MOVER|NVDA|2026-12-04|short",
-    "QQQ|2026-12-03T10:57:00-05:00|long",
-    "QQQ|2026-12-03T13:15:00-05:00|long",
     "QQQ|2026-12-04T10:11:00-05:00|short",
     "SPY|2026-12-04T10:11:00-05:00|short",
     "SPY|2026-12-04T10:57:00-05:00|short",
     "SPY|2026-12-04T13:15:00-05:00|short"
   ],
   "open_trades": {},
-  "last_eod_date": "2026-12-03"
+  "last_eod_date": "2026-12-04"
 }
