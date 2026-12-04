@@ -46,46 +46,6 @@
         "day_of_week": 4.0,
         "cost_to_risk": 0.1875
       }
-    },
-    "SDS": {
-      "trade_id": "theo-SDS-S-202612041011",
-      "signal_symbol": "SPY",
-      "signal_direction": "short",
-      "exec_symbol": "SDS",
-      "exec_direction": "long",
-      "leverage": 2,
-      "signal_time": "2026-12-04T10:11:00-05:00",
-      "entry_time": "2026-12-04T10:12:00.487501-05:00",
-      "entry_price": 59.02,
-      "qty": 4.3765,
-      "qty0": 4.3765,
-      "signal_entry_price": 730.64,
-      "signal_stop": 732.072535075338,
-      "signal_initial_stop": 732.1378119999999,
-      "signal_target": 722.6029599999999,
-      "signal_stop_after_target": 731.6628959999999,
-      "exec_stop": 58.82,
-      "exec_initial_stop": 58.72,
-      "exec_target": 60.26,
-      "stop_order_id": "8cd6dbc6-5454-4c8b-8d41-3a741e86c905",
-      "stop_seq": 2,
-      "initial_risk_dollars": 1.313,
-      "equity_at_entry": 516.08,
-      "partial_done": false,
-      "last_price": 58.93,
-      "entry_reason": "D1b short: Close=730.64, band=732.42, VWAP=732.74, tp0=722.60 · D31: SPY SHORT -> BUY SDS (2x) · AI p=0.60 · mult_oră=1.00",
-      "features": {
-        "minute_of_day": 41.0,
-        "dist_from_band_bps": 14.008768452961062,
-        "dist_from_vwap_bps": 28.692434422079582,
-        "rv_30m": 0.0009864840608731144,
-        "sigma_14d": 0.018899511382227046,
-        "overnight_gap_bps": -65.2206270381439,
-        "ret_since_open_bps": -48.62369076967133,
-        "vol_ratio_14d": 0.7474437760938815,
-        "day_of_week": 4.0,
-        "cost_to_risk": 0.020529946348406877
-      }
     }
   },
   "last_eod_date": "2026-12-03"
