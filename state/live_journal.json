@@ -4,7 +4,8 @@
     "QQQ|2026-12-03T10:57:00-05:00|long",
     "QQQ|2026-12-03T13:15:00-05:00|long",
     "QQQ|2026-12-04T10:11:00-05:00|short",
-    "SPY|2026-12-04T10:11:00-05:00|short"
+    "SPY|2026-12-04T10:11:00-05:00|short",
+    "SPY|2026-12-04T10:57:00-05:00|short"
   ],
   "open_trades": {
     "NVD": {
@@ -45,6 +46,46 @@
         "vol_ratio_14d": 1.5,
         "day_of_week": 4.0,
         "cost_to_risk": 0.1875
+      }
+    },
+    "SDS": {
+      "trade_id": "theo-SDS-S-202612041057",
+      "signal_symbol": "SPY",
+      "signal_direction": "short",
+      "exec_symbol": "SDS",
+      "exec_direction": "long",
+      "leverage": 2,
+      "signal_time": "2026-12-04T10:57:00-05:00",
+      "entry_time": "2026-12-04T10:58:11.308821-05:00",
+      "entry_price": 58.976869,
+      "qty": 4.3678,
+      "qty0": 4.3678,
+      "signal_entry_price": 731.02,
+      "signal_stop": 731.9530240343515,
+      "signal_initial_stop": 731.9530240343515,
+      "signal_target": 723.16669,
+      "signal_stop_after_target": 731.9530240343515,
+      "exec_stop": 58.79,
+      "exec_initial_stop": 58.79,
+      "exec_target": 60.21,
+      "stop_order_id": "a756ca79-e809-4bdb-b830-9b279cf1669d",
+      "stop_seq": 0,
+      "initial_risk_dollars": 0.8162,
+      "equity_at_entry": 514.92,
+      "partial_done": false,
+      "last_price": 58.976869,
+      "entry_reason": "D1b short: Close=731.21, band=731.52, VWAP=731.95, tp0=723.17 · D31: SPY SHORT -> BUY SDS (2x) · AI p=0.60 · mult_oră=1.00",
+      "features": {
+        "minute_of_day": 87.0,
+        "dist_from_band_bps": 8.935538854957237,
+        "dist_from_vwap_bps": 10.151253016977835,
+        "rv_30m": 0.0005095365203147781,
+        "sigma_14d": 0.018899511382227046,
+        "overnight_gap_bps": -65.2206270381439,
+        "ret_since_open_bps": -40.86024434426072,
+        "vol_ratio_14d": 0.6404228425434834,
+        "day_of_week": 4.0,
+        "cost_to_risk": 0.02051394264301637
       }
     }
   },
