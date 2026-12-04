@@ -12,13 +12,13 @@
   "updated_at": "2026-12-03T15:31:02.997660-05:00",
   "positions": [],
   "premarket": {
-    "updated_at": "2026-12-04T13:44:13.337868+00:00",
+    "updated_at": "2026-12-04T14:29:37.939420+00:00",
     "risk_regime": "ATENȚIE (Mișcare Pre-Market / Raportări financiare)",
     "quotes": {
       "SPY": {
-        "price": 736.37,
+        "price": 736.19,
         "prev_close": 739.03,
-        "gap_pct": -0.36
+        "gap_pct": -0.38
       },
       "QQQ": {
         "price": 662.65,
@@ -26,56 +26,30 @@
         "gap_pct": -1.41
       }
     },
-    "explanation_ro": "Piața deschide în scădere, cu QQQ înregistrând un gap negativ mai accentuat de -1.41% din cauza presiunii pe sectorul de tehnologie, impulsionat și de audierea dificilă a CEO-ului Nvidia, Jensen Huang. În lipsa unor raportări financiare majore, tensiunile geopolitice din Orientul Mijlociu și creșterea stocurilor de petrol influențează sentimentul general de precauție. Din aceste motive, direcția favorizată la deschidere pentru ambele ETF-uri este cea de Short.",
+    "explanation_ro": "Piața deschide în scădere moderată, cu QQQ înregistrând un gap negativ mai pronunțat (-1.41%) din cauza presiunilor din sectorul de tehnologie, după audierea dificilă a CEO-ului Nvidia, Jensen Huang. În lipsa unor raportări financiare majore astăzi, investitorii reacționează și la scăderea prețului petrolului și la incertitudinile geopolitice din Orientul Mijlociu. Din cauza acestor factori de presiune descendentă, direcția favorizată la deschidere pentru ambele ETF-uri este Short.",
     "headlines": [
+      "Oil extends decline as rising US inventories offset Middle East disruptions - Reuters",
       "Why this venture capitalist is betting on a token for U.S. home prices",
       "How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters",
       "Reformist Iraqi leader gains support of followers of influential cleric - Reuters",
       "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
-      "Oil extends decline as rising US inventories offset Middle East disruptions - Reuters",
       "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next"
     ],
     "earnings_today": [],
-    "opportunities": [
-      {
-        "action": "enter",
-        "symbol": "PANW",
-        "direction": "short",
-        "price": 461.95,
-        "prev_close": 404.58,
-        "gap_pct": 14.18,
-        "change_pct": 14.18,
-        "stake_dollars": 15.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 468.88,
-        "target_price": 437.7,
-        "expected_profit_dollars": 0.79,
-        "max_loss_dollars": 0.22,
-        "headlines": [
-          "Michael Burry Plans to Short CrowdStrike and Palo Alto. Are They “Priced for the Moment”?",
-          "Stock Market Today: Quantum Fears Lift Cybersecurity and Sink Bitcoin as Huang Faces the Senate",
-          "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks"
-        ],
-        "reason_ro": "PANW a crescut masiv (+14.18%, +31% în 6 zile) pe fondul speculațiilor legate de securitatea cuantică, însă anunțul lui Michael Burry privind poziții de short și epuizarea mișcării parabolice oferă o oportunitate excelentă de vânzare în lipsa volumului de susținere la deschidere. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-04T13:43:35.549153+00:00"
-      }
-    ],
+    "opportunities": [],
     "top_movers": [
       {
-        "symbol": "PANW",
-        "price": 461.95,
-        "prev_close": 404.58,
-        "gap_pct": 14.18,
+        "symbol": "IONQ",
+        "price": 33.18,
+        "prev_close": 28.79,
+        "gap_pct": 15.25,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "IONQ",
-        "price": 32.85,
-        "prev_close": 28.79,
-        "gap_pct": 14.1,
+        "symbol": "PANW",
+        "price": 461.95,
+        "prev_close": 404.58,
+        "gap_pct": 14.18,
         "source": "watchlist_snapshot"
       },
       {
@@ -87,9 +61,9 @@
       },
       {
         "symbol": "COIN",
-        "price": 97.52,
+        "price": 96.94,
         "prev_close": 108.05,
-        "gap_pct": -9.75,
+        "gap_pct": -10.28,
         "source": "watchlist_snapshot"
       },
       {
@@ -100,10 +74,10 @@
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "MRVL",
-        "price": 162.44,
-        "prev_close": 153.89,
-        "gap_pct": 5.56,
+        "symbol": "NVDA",
+        "price": 139.4,
+        "prev_close": 151.83,
+        "gap_pct": -8.19,
         "source": "watchlist_snapshot"
       },
       {
@@ -135,7 +109,7 @@
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-04T13:43:26.828702+00:00",
+    "last_scan_at": "2026-12-04T14:29:01.284799+00:00",
     "telegram_sent_date": "2026-12-04"
   },
   "spy_start_price": 767.64,
