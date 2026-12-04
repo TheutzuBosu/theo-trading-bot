@@ -18,11 +18,11 @@
     "entry_time": "2026-12-04T13:17:06.027204-05:00",
     "qty": 4.3344,
     "entry_price": 59.35,
-    "current_price": 59.4,
+    "current_price": 59.39,
     "stop": 59.08,
     "initial_stop": 59.08,
-    "unrealized_pnl": 0.22,
-    "unrealized_r": 0.19,
+    "unrealized_pnl": 0.17,
+    "unrealized_r": 0.15,
     "entry_reason": "D1b short: Close=728.75, band=729.77, VWAP=731.36, tp0=720.73 · D31: SPY SHORT -> BUY SDS (2x) · AI p=0.60 · mult_oră=0.50"
   }
 ]
