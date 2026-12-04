@@ -1,10 +1,10 @@
 {
-  "meta_samples": 23,
+  "meta_samples": 27,
   "meta_active": false,
-  "updated_at": "2026-12-03T15:31:02.997660-05:00",
-  "total_trades_analyzed": 152,
+  "updated_at": "2026-12-04T15:30:40.484407-05:00",
+  "total_trades_analyzed": 157,
   "hourly_multipliers": {
-    "09:00": 0.95,
+    "09:00": 0.96,
     "10:00": 1.0,
     "11:00": 1.0,
     "12:00": 1.0,
@@ -14,10 +14,10 @@
   },
   "retrained_today": false,
   "last_lessons": [
-    "Am cumpărat AMD pe un impuls puternic de creștere, dar prețul a scăzut direct la limită și ne-am oprit cu o pierdere mică de 0,23 $, reținând că momentele de entuziasm maxim pot duce la capcane rapide dacă lipsesc confirmările suplimentare.",
-    "Am pierdut 0,03 $ (0,036R) după ce prețul a urcat până la aproape 3R profit (MFE), dar nu a atins ținta și s-a întors direct în stop-loss; reținem necesitatea mutării unui stop la break-even după un avans atât de mare.",
-    "Prețul a lovit direct stop-ul fără nicio mișcare favorabilă, așa că reținem că entuziasmul din presă nu garantează profitul imediat.",
-    "Botul a pierdut 1,08R (-0,93$) pe un long QLD deoarece prețul a scăzut la stop-loss după o mișcare favorabilă minoră, învățând că trebuie să mute mai repede stopul la break-even când atinge profit.",
-    "Tranzacția a fost închisă automat după expirarea timpului (fără nicio mișcare de preț), pierzând 3 cenți, iar lecția este că trebuie să evităm intrările bazate pe știri dacă piața nu are suficient volum de moment."
+    "Botul a cumpărat inversul pieței (QID) pe baza unei semnale scurte greșite și a pierdut 0,47$, reținând că trebuie evitată intrarea împotriva tendinței principale.",
+    "Poziția long pe SDS a mers inițial în direcția bună (+0.83R), dar s-a întors sub stop (-0.77 $, -0.58R); pierderea a rămas sub control.",
+    "Botul a cumpărat ETF-ul invers SDS pe baza unui semnal de scădere, dar prețul a crescut temporar și a lovit *stop-loss*-ul, ducând la o pierdere mică de 0,47$, deși inițial avusese un profit potențial de 1,25R; pe viitor, trebuie să asigurăm profitul parțial (*take profit*) mai devreme când piața se mișcă favorabil.",
+    "Botul a cumpărat din greșeală un simbol greșit (NVD în loc de NVDA) și a închis rapid pe timp cu un profit minor de 0,18 $, învățând că trebuie să verifice corectitudinea simbolurilor înainte de execuție.",
+    "Am cumpărat SDS pe o scurtă scădere a pieței, dar, cum prețul n-a coborât suficient, am închis pe timp cu un profit mic de 1 dolar și reținem că trebuie să fim mai atenți la limitele de timp când piața ezită."
   ]
 }
