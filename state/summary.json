@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 516.06,
-  "total_pnl": 16.06,
-  "total_pnl_pct": 3.21,
-  "today_pnl": 0.1,
-  "today_pnl_pct": 0.02,
-  "current_drawdown_pct": -0.3,
+  "equity": 515.06,
+  "total_pnl": 15.06,
+  "total_pnl_pct": 3.01,
+  "today_pnl": -0.9,
+  "today_pnl_pct": -0.17,
+  "current_drawdown_pct": -0.49,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-04T10:40:19.864375-05:00",
+  "updated_at": "2026-12-04T10:41:27.694000-05:00",
   "positions": [
     {
       "symbol": "NVD",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-04T09:49:53.514514-05:00",
       "qty": 2.2319,
       "entry_price": 5.29,
-      "current_price": 5.405,
+      "current_price": 5.37,
       "stop": 5.13,
       "initial_stop": 5.13,
-      "unrealized_pnl": 0.26,
-      "unrealized_r": 0.72,
+      "unrealized_pnl": 0.18,
+      "unrealized_r": 0.5,
       "entry_reason": "NVDA înregistrează o scădere puternică de peste 8% pe fondul știrilor negative legate de OpenAI și al rotației capitalului spre alte sectoare, creând un impuls intraday descendent clar pentru o poziție de scurtă durată. Intrare SHORT cu miză 25 $, Risc:Reward 1:3.5 (risc -0.38 $ / țintă profit +1.31 $). · D33 Scanner: NVDA SHORT -> BUY NVD (miză ~11.87$, R:R 1:3.5)"
     },
     {
@@ -30,11 +30,11 @@
       "entry_time": "2026-12-04T10:12:00.487501-05:00",
       "qty": 4.3765,
       "entry_price": 59.02,
-      "current_price": 59.09,
-      "stop": 58.77,
+      "current_price": 58.88,
+      "stop": 58.82,
       "initial_stop": 58.72,
-      "unrealized_pnl": 0.31,
-      "unrealized_r": 0.23,
+      "unrealized_pnl": -0.61,
+      "unrealized_r": -0.47,
       "entry_reason": "D1b short: Close=730.64, band=732.42, VWAP=732.74, tp0=722.60 · D31: SPY SHORT -> BUY SDS (2x) · AI p=0.60 · mult_oră=1.00"
     }
   ],
@@ -66,43 +66,43 @@
     "opportunities": [
       {
         "action": "enter",
-        "symbol": "ARM",
+        "symbol": "NVDA",
         "direction": "short",
-        "price": 162.03,
-        "prev_close": 179.74,
-        "gap_pct": -9.85,
-        "change_pct": -9.85,
-        "stake_dollars": 20.0,
+        "price": 137.44,
+        "prev_close": 150.5,
+        "gap_pct": -8.68,
+        "change_pct": -8.68,
+        "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 164.46,
-        "target_price": 153.52,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
+        "stop_price": 139.5,
+        "target_price": 130.22,
+        "expected_profit_dollars": 0.79,
+        "max_loss_dollars": 0.22,
         "headlines": [
-          "SNPS to Report Q4 Earnings: Should You Buy, Sell or Hold the Stock?",
-          "Why Is Arm Stock Sinking Friday?",
-          "3 AI Stocks With Revenue Growth Over 14%"
+          "Stock Market Today: Dow Rises, Nasdaq Tumbles; OpenAI News Hits Anthropic, Nvidia; Jobs Report Due (Live Coverage)",
+          "Forget Palo Alto Networks: Why Fortinet Could Be the Smarter Cybersecurity Buy",
+          "Salesforce vs. Nvidia—Why Traders Keep Whiplash-Rotating Between Software and AI Silicon"
         ],
-        "reason_ro": "ARM înregistrează o scădere puternică de -9.85% după deschiderea pieței, reflectând o presiune masivă la vânzare pe fondul știrilor negative din sector. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "NVDA înregistrează o scădere puternică de -8.68% pe fondul știrilor despre presiunea concurențială din partea OpenAI și rotația capitalului spre software, oferind o oportunitate clară de sell pe continuarea trendului intraday. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-04T15:30:57.305907+00:00"
+        "evaluated_at": "2026-12-04T15:41:46.110726+00:00"
       },
       {
         "action": "enter",
         "symbol": "AVGO",
         "direction": "short",
-        "price": 314.32,
+        "price": 314.86,
         "prev_close": 344.11,
-        "gap_pct": -8.66,
-        "change_pct": -8.66,
+        "gap_pct": -8.5,
+        "change_pct": -8.5,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 319.03,
-        "target_price": 297.82,
+        "stop_price": 319.58,
+        "target_price": 298.33,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -110,107 +110,84 @@
           "Is Broadcom's Cash Keeping Up With Record Sales?",
           "Should You Buy Micron Stock Before Dec. 17?"
         ],
-        "reason_ro": "AVGO scade puternic cu 8.66% pe fondul îngrijorărilor legate de veniturile OpenAI și prăbușirea sectorului de cipuri AI, oferind un impuls clar pentru o poziție de sell intraday. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "AVGO scade puternic cu 8.50% pe fondul îngrijorărilor majore legate de veniturile OpenAI și scăderea generalizată a acțiunilor din sectorul AI și semiconductori. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-04T15:31:21.261839+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "RIOT",
-        "direction": "short",
-        "price": 18.68,
-        "prev_close": 20.42,
-        "gap_pct": -8.5,
-        "change_pct": -8.5,
-        "stake_dollars": 15.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 18.96,
-        "target_price": 17.7,
-        "expected_profit_dollars": 0.79,
-        "max_loss_dollars": 0.22,
-        "headlines": [
-          "Stock Market Today, Dec. 3: Strategy Stock Crashes 15% as Bitcoin Tumbles and New Risks Emerge"
-        ],
-        "reason_ro": "RIOT scade puternic cu 8.50% pe fondul prăbușirii Bitcoin și a noilor riscuri menționate în piață, oferind un impuls descendent clar pentru o intrare scurtă. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-04T15:31:38.518717+00:00"
+        "evaluated_at": "2026-12-04T15:41:59.432188+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "ARM",
-        "price": 162.03,
+        "price": 162.34,
         "prev_close": 179.74,
-        "gap_pct": -9.85,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "ASTS",
-        "price": 27.49,
-        "prev_close": 30.37,
-        "gap_pct": -9.48,
+        "gap_pct": -9.68,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "AMD",
-        "price": 446.41,
+        "price": 447.39,
         "prev_close": 490.57,
-        "gap_pct": -9.0,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "AVGO",
-        "price": 314.32,
-        "prev_close": 344.11,
-        "gap_pct": -8.66,
+        "gap_pct": -8.8,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "NVDA",
-        "price": 137.5,
+        "price": 137.44,
         "prev_close": 150.5,
-        "gap_pct": -8.64,
+        "gap_pct": -8.68,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "RIOT",
-        "price": 18.68,
-        "prev_close": 20.42,
+        "symbol": "ASTS",
+        "price": 27.78,
+        "prev_close": 30.37,
+        "gap_pct": -8.53,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "AVGO",
+        "price": 314.86,
+        "prev_close": 344.11,
         "gap_pct": -8.5,
         "source": "watchlist_snapshot"
       },
       {
+        "symbol": "MARA",
+        "price": 5.34,
+        "prev_close": 5.82,
+        "gap_pct": -8.08,
+        "source": "watchlist_snapshot"
+      },
+      {
         "symbol": "GOVX",
-        "price": 12.3,
+        "price": 15.06,
         "prev_close": 5.41,
-        "gap_pct": 127.36,
+        "gap_pct": 178.37,
         "source": "alpaca_movers"
       },
       {
         "symbol": "EHGO",
-        "price": 3.19,
+        "price": 3.23,
         "prev_close": 1.95,
-        "gap_pct": 63.59,
+        "gap_pct": 65.65,
         "source": "alpaca_movers"
       },
       {
         "symbol": "SXTC",
-        "price": 4.49,
+        "price": 4.8,
         "prev_close": 3.1,
-        "gap_pct": 44.84,
+        "gap_pct": 54.84,
         "source": "alpaca_movers"
       },
       {
         "symbol": "BCTX",
-        "price": 2.02,
+        "price": 2.0,
         "prev_close": 3.21,
-        "gap_pct": -37.07,
+        "gap_pct": -37.69,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-04T15:30:49.815326+00:00",
+    "last_scan_at": "2026-12-04T15:41:27.694004+00:00",
     "telegram_sent_date": "2026-12-04"
   },
   "spy_start_price": 767.64,
