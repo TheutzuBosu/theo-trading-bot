@@ -240,60 +240,55 @@
   },
   "spy_start_price": 767.64,
   "weekend_briefing": {
-    "updated_at": "2026-11-29T23:32:16.363221+00:00",
-    "period": "30 Noiembrie - 4 Decembrie 2026",
-    "executive_summary_ro": "Performanța recentă arată un win rate scăzut de 37.2%, dar un PnL total pozitiv (+16.04 $), ceea ce indică o bună gestionare a riscului și un raport favorabil risc-recompensă prin tăierea rapidă a pierderilor. Tensiunile geopolitice din Orientul Mijlociu și impasul OPEC+ aduc volatilitate ridicată, necesitând o vigilență sporită în piețe. Ne vom concentra pe evitarea capcanelor de preț generate de entuziasmul din pre-market și pe valorificarea oportunităților pe acțiuni cu raportări financiare.",
+    "updated_at": "2026-12-06T23:46:04.601197+00:00",
+    "period": "7 - 11 Decembrie 2026",
+    "executive_summary_ro": "Săptămâna precedentă a confirmat fragilitatea intrărilor bazate pe entuziasmul din pre-market și știri de moment, generând un Win Rate de 38.2% dar menținând totuși un PnL net pozitiv de +16.96$ prin controlul strict al riscului. Pentru perioada următoare, ne vom concentra pe prudență extremă în fața volatilității geopolitice din Orientul Mijlociu și a rapoartelor financiare majore. Botul va evita „capcanele de preț” generate de știri și va prioriza setup-urile tehnice validate pe SPY și QQQ.",
     "weekly_performance": {
-      "total_trades": 113,
-      "win_rate_pct": 37.2,
-      "total_pnl": 16.04,
+      "total_trades": 157,
+      "win_rate_pct": 38.2,
+      "total_pnl": 16.96,
       "best_trade": "SDS (LONG) +6.60 $",
       "worst_trade": "QID (LONG) -1.31 $"
     },
     "lessons_learned": [
-      "Evităm cumpărarea pe impulsul de moment generat de știri bune în pre-market, deoarece acestea se dovedesc adesea capcane de preț care declanșează imediat stop-loss-ul.",
-      "Menținem disciplina strictă a riscului prin menținerea pierderilor sub control (sub 1R), profitând de câștigurile asigurate prin mize mici corect gestionate.",
-      "Filtrăm mai atent falsul impuls din pre-market pentru a nu intra în poziții direct înainte ca prețul să se întoarcă împotriva noastră."
+      "Evitarea intrărilor impulsive pe baza entuziasmului generat de știri sau pre-market, acestea atrăgând frecvent capcane de preț și stop-loss-uri imediate.",
+      "Menținerea disciplinată a riscului sub control (cum s-a văzut în cazul SSO), protejând capitalul chiar și atunci când mișcările inițiale favorabile se inversează.",
+      "Valoarea mizelor mici corect gestionate, care pot genera randamente sigure (ex: 2.08R) în ciuda unui Win Rate general mai scăzut."
     ],
-    "macro_outlook_ro": "Contextul macro este dominat de tensiunile geopolitice din Orientul Mijlociu (atacuri Houthi, decizii OPEC+) și de optimismul generat de raliul recent de vineri care a ridicat și Nvidia. SPY și QQQ se află într-un punct de cotitură tehnic, fiind vulnerabile la știri externe bruște, dar oferind în același timp oportunități de swing trading pe volatilitate ridicată.",
+    "macro_outlook_ro": "Contextul macro este dominat de escaladarea tensiunilor geopolitice din Orientul Mijlociu, incluzând incidente militare în Strâmtoarea Hormuz și atacuri cu drone în Riad. Această incertitudine va exercita presiune pe piețele globale, în timp ce indicii SPY și QQQ vor reacționa sensibil la evoluțiile din sectorul tech (audierile legate de Nvidia) și la datele macroeconomice locale.",
     "key_events": [
       {
         "day": "Luni",
-        "event": "Raportări financiare multiple (BOSC, CANG, GORO)",
+        "event": "Raportări financiare ALZN, ARQQ, ASGI, BCV, CAL, COE",
         "impact": "MEDIUM"
       },
       {
         "day": "Miercuri",
-        "event": "Evoluția negocierilor OPEC+ și impactul asupra prețului petrolului",
+        "event": "Raport financiar AVGO (Broadcom) - Impact major pe sectorul Tech și QQQ",
         "impact": "HIGH"
       },
       {
         "day": "Joi",
-        "event": "Urmărirea evoluției sectorului tech și a efectului raliului de vineri asupra QQQ",
-        "impact": "HIGH"
-      },
-      {
-        "day": "Vineri",
-        "event": "Raportări financiare Salesforce (CRM) și impactul asupra sectorului software",
+        "event": "Raport financiar COST (Costco) - Indicator pentru consumul american",
         "impact": "HIGH"
       }
     ],
-    "tactical_plan_ro": "Se recomandă evitarea intrărilor agresive în primele 15 minute ale deschiderii pieței pentru a filtra zgomotul din pre-market. Risc maxim per trade setat strict la 1% din capital, cu utilizarea ordinelor de stop-loss obligatorii și validarea prealabilă a volumului.",
+    "tactical_plan_ro": "Se recomandă reducerea dimensiunii pozițiilor pe fondul riscului geopolitic ridicat. Este interzisă cumpărarea directă pe salturile din pre-market generate de știri; se vor căuta doar retestări ale suporturilor. Stop-loss-ul va fi setat strict la fiecare tranzacție, iar orele de tranzacționare se vor concentra în ferecile de lichiditate ridicată (10:30 - 15:00 EST), evitând primele 15 minute de volatilitate extremă.",
     "watchlist": [
       {
         "symbol": "SPY",
         "direction": "long",
-        "thesis_ro": "Urmărim confirmarea sprijinului tehnic după raliul de vineri și persistența impulsului pozitiv în macro."
+        "thesis_ro": "Urmărim reacția la nivelurile tehnice cheie în contextul tensiunilor geopolitice pentru oportunități de rebound controlat."
       },
       {
         "symbol": "QQQ",
-        "direction": "long",
-        "thesis_ro": "Monitorizăm acțiunea prețului pe sectorul de tehnologie și posibilele respingeri la niveluri cheie de rezistență."
+        "direction": "neutral",
+        "thesis_ro": "Monitorizăm volatilitatea din sectorul tech influențată de audierile recente și raportul Broadcom (AVGO)."
       },
       {
-        "symbol": "CRM",
+        "symbol": "AVGO",
         "direction": "long",
-        "thesis_ro": "Oportunitate de tranzacționare bazată pe volatilitatea dinaintea sau din timpul raportării financiare din 2 Decembrie."
+        "thesis_ro": "Plasat pe watchlist pentru oportunități de swing trading post-earnings, cu atenție sporită la falsul impuls."
       }
     ]
   }
