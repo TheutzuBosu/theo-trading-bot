@@ -35,7 +35,7 @@
       "initial_risk_dollars": 0.2876,
       "equity_at_entry": 515.44,
       "partial_done": false,
-      "last_price": 6.05,
+      "last_price": 6.0,
       "entry_reason": "NVIDIA scade masiv cu peste 8% pe fondul unei investigații în curs și a riscurilor legate de reglementările de export din Congres. Trendul intraday este puternic descendent, oferind o oportunitate clară de short. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: NVDA SHORT -> BUY NVD (miză ~9.76$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 9.0,
@@ -75,7 +75,7 @@
       "initial_risk_dollars": 0.2158,
       "equity_at_entry": 515.44,
       "partial_done": false,
-      "last_price": 143.64,
+      "last_price": 143.805,
       "entry_reason": "Marvell înregistrează o scădere de aproape 8% pe fondul unor știri mixte din piață, dar apărarea acordului și sinergiile legate de cererea AI oferă o oportunitate atractivă de cumpărare în retestarea suportului. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MRVL LONG -> BUY MRVL (miză ~14.40$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 9.0,
