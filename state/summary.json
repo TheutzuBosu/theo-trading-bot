@@ -9,7 +9,7 @@
   "today_pnl_pct": -0.27,
   "current_drawdown_pct": -0.69,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-07T13:09:09.727098-05:00",
+  "updated_at": "2026-12-07T13:09:28.589690-05:00",
   "positions": [
     {
       "symbol": "MRVL",
@@ -30,10 +30,10 @@
       "entry_time": "2026-12-07T12:30:58.982947-05:00",
       "qty": 4.2352,
       "entry_price": 60.74,
-      "current_price": 60.728,
+      "current_price": 60.73,
       "stop": 60.46,
       "initial_stop": 60.46,
-      "unrealized_pnl": -0.05,
+      "unrealized_pnl": -0.04,
       "unrealized_r": -0.04,
       "entry_reason": "D1b short: Close=719.96, band=720.18, VWAP=722.50, tp0=712.04 · D31: SPY SHORT -> BUY SDS (2x) · AI p=0.60 · mult_oră=1.00"
     }
