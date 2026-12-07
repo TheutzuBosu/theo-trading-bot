@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 515.31,
-  "total_pnl": 15.31,
-  "total_pnl_pct": 3.06,
-  "today_pnl": -0.13,
-  "today_pnl_pct": -0.03,
+  "equity": 515.33,
+  "total_pnl": 15.33,
+  "total_pnl_pct": 3.07,
+  "today_pnl": -0.11,
+  "today_pnl_pct": -0.02,
   "current_drawdown_pct": -0.44,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-07T10:31:56.303700-05:00",
+  "updated_at": "2026-12-07T10:33:20.237590-05:00",
   "positions": [
     {
       "symbol": "MRVL",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-07T09:39:28.362256-05:00",
       "qty": 0.102,
       "entry_price": 141.136,
-      "current_price": 146.575,
+      "current_price": 146.77,
       "stop": 139.02,
       "initial_stop": 139.02,
-      "unrealized_pnl": 0.55,
-      "unrealized_r": 2.57,
+      "unrealized_pnl": 0.57,
+      "unrealized_r": 2.66,
       "entry_reason": "Marvell înregistrează o scădere de aproape 8% pe fondul unor știri mixte din piață, dar apărarea acordului și sinergiile legate de cererea AI oferă o oportunitate atractivă de cumpărare în retestarea suportului. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MRVL LONG -> BUY MRVL (miză ~14.40$, R:R 1:3.5)"
     },
     {
@@ -30,11 +30,11 @@
       "entry_time": "2026-12-07T10:11:35.689751-05:00",
       "qty": 0.0976,
       "entry_price": 153.664,
-      "current_price": 154.89,
+      "current_price": 154.865,
       "stop": 151.36,
       "initial_stop": 151.36,
       "unrealized_pnl": 0.12,
-      "unrealized_r": 0.53,
+      "unrealized_r": 0.52,
       "entry_reason": "SHOP înregistrează o creștere puternică intraday de +8.46% susținută de volume ridicate, depășind zona de deschidere și oferind un momentum favorabil pentru continuarea trendului bullish. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: SHOP LONG -> BUY SHOP (miză ~14.99$, R:R 1:3.5)"
     }
   ],
@@ -107,149 +107,153 @@
     "opportunities": [
       {
         "action": "enter",
-        "symbol": "MU",
+        "symbol": "TSLA",
         "direction": "short",
-        "price": 672.83,
-        "prev_close": 727.43,
-        "gap_pct": -7.51,
-        "change_pct": -7.51,
+        "price": 367.76,
+        "prev_close": 410.61,
+        "gap_pct": -10.44,
+        "change_pct": -10.44,
         "stake_dollars": 20.0,
         "rr_ratio": 4.5,
         "stop_pct": 0.015,
         "target_pct": 0.0675,
-        "stop_price": 682.92,
-        "target_price": 627.41,
+        "stop_price": 373.28,
+        "target_price": 342.94,
         "expected_profit_dollars": 1.35,
         "max_loss_dollars": 0.3,
+        "headlines": [
+          "Potential SpaceX and Tesla Merger Is Called Off",
+          "Tesla, SpaceX Call Off Negotiations For Elon Musk's Mega Merger",
+          "SpaceX and Tesla end merger talks"
+        ],
+        "reason_ro": "Acțiunile Tesla (TSLA) scad puternic cu peste 10% ca urmare a anulării oficiale a discuțiilor privind mega-fuziunea cu SpaceX, un catalizator fundamental negativ clar care justifică continuarea trendului descendent intraday. Intrare SHORT cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-07T15:33:27.145407+00:00"
+      },
+      {
+        "action": "enter",
+        "symbol": "MU",
+        "direction": "short",
+        "price": 674.64,
+        "prev_close": 727.43,
+        "gap_pct": -7.26,
+        "change_pct": -7.26,
+        "stake_dollars": 15.0,
+        "rr_ratio": 4.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0675,
+        "stop_price": 684.76,
+        "target_price": 629.1,
+        "expected_profit_dollars": 1.01,
+        "max_loss_dollars": 0.22,
         "headlines": [
           "Micron Technology Stock: Should You Buy It Before Dec. 17?",
           "S&P 500 Premarket Movers: F5 and Palo Alto Gain as Tesla and Chip Stocks Fall",
           "Nvidia leads chip stocks lower as Micron gets a downgrade"
         ],
-        "reason_ro": "Micron (MU) înregistrează o scădere puternică de -7.51% pe fondul unui downgrade din partea Bernstein și a unui sentiment negativ general pe sectorul de semiconductori condus de Nvidia. Intrare SHORT cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $).",
+        "reason_ro": "Micron (MU) înregistrează o scădere puternică de -7.26% în urma unui downgrade din partea analiștilor (Bernstein), fiind trasă în jos și de sectorul de semiconductori condus de Nvidia. Trendul intraday este clar descendent, oferind o oportunitate de sell/short în sesiune. Intrare SHORT cu miză 15 $, Risc:Reward 1:4.5 (risc -0.22 $ / țintă profit +1.01 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-07T15:22:59.006835+00:00"
+        "evaluated_at": "2026-12-07T15:33:53.552119+00:00"
       },
       {
         "action": "enter",
-        "symbol": "MARA",
+        "symbol": "NVDA",
         "direction": "short",
-        "price": 4.71,
-        "prev_close": 5.07,
-        "gap_pct": -7.2,
-        "change_pct": -7.2,
+        "price": 130.86,
+        "prev_close": 138.66,
+        "gap_pct": -5.63,
+        "change_pct": -5.63,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 4.78,
-        "target_price": 4.46,
+        "stop_price": 132.82,
+        "target_price": 123.99,
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
-        "headlines": [],
-        "reason_ro": "MARA înregistrează o scădere puternică de -7.20% pe volum ridicat în timpul sesiunii active, continuând tendința descendentă fără semne de inversare. Ținând cont de lecțiile anterioare, urmăm trendul principal de scădere prin poziție short, evitând capcana cumpărării pe un trend căzut. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-07T15:23:12.236982+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "RBLX",
-        "direction": "long",
-        "price": 63.45,
-        "prev_close": 59.73,
-        "gap_pct": 6.22,
-        "change_pct": 6.22,
-        "stake_dollars": 20.0,
-        "rr_ratio": 4.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0675,
-        "stop_price": 62.5,
-        "target_price": 67.73,
-        "expected_profit_dollars": 1.35,
-        "max_loss_dollars": 0.3,
         "headlines": [
-          "Roblox On Verge Of ‘Major Supply-Side Boom,’ Says BofA – Analyst Raises RBLX Price Target By 67%",
-          "Roblox Shares Rise 6.11% as Bank of America Upgrades Stock to Buy, Citing AI Game Development Tools",
-          "Roblox stock jumps on BofA upgrade to Buy"
+          "Nvidia misses filing deadline as investigation widens",
+          "Broadcom Reports Into an AI Chip Selloff. What Investors Should Watch",
+          "Marvell Technology’s 50% 6-Month Downturn Sets Up a 130% Return Opportunity According to This Bank"
         ],
-        "reason_ro": "BofA a urcat ratingul RBLX la 'Buy' și a crescut ținta de preț cu 67%, menționând un nou boom pe partea de oferte și instrumente de dezvoltare AI. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $).",
+        "reason_ro": "NVDA scade puternic cu 5.63% pe fondul unor investigații în curs, întârzieri în raportare și riscuri geopolitice legate de controalele la export, oferind o oportunitate clară de sell. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-07T15:23:23.508538+00:00"
+        "evaluated_at": "2026-12-07T15:34:16.772475+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "TSLA",
-        "price": 363.63,
+        "price": 367.76,
         "prev_close": 410.61,
-        "gap_pct": -11.44,
+        "gap_pct": -10.44,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "SHOP",
-        "price": 154.97,
+        "price": 154.76,
         "prev_close": 141.64,
-        "gap_pct": 9.41,
+        "gap_pct": 9.27,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "LCID",
-        "price": 2.54,
+        "price": 2.52,
         "prev_close": 2.77,
-        "gap_pct": -8.14,
+        "gap_pct": -8.86,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "MU",
-        "price": 672.83,
+        "price": 674.64,
         "prev_close": 727.43,
-        "gap_pct": -7.51,
+        "gap_pct": -7.26,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "MARA",
-        "price": 4.71,
-        "prev_close": 5.07,
-        "gap_pct": -7.2,
+        "symbol": "CRWD",
+        "price": 252.29,
+        "prev_close": 267.36,
+        "gap_pct": -5.64,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "RBLX",
-        "price": 63.45,
-        "prev_close": 59.73,
-        "gap_pct": 6.22,
+        "symbol": "NVDA",
+        "price": 130.86,
+        "prev_close": 138.66,
+        "gap_pct": -5.63,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "POAS",
-        "price": 2.54,
-        "prev_close": 1.46,
-        "gap_pct": 73.63,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "JLHL",
-        "price": 7.26,
-        "prev_close": 4.23,
-        "gap_pct": 71.75,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "EPRX",
-        "price": 2.55,
-        "prev_close": 6.27,
-        "gap_pct": -59.33,
+        "symbol": "WFF",
+        "price": 2.39,
+        "prev_close": 0.72,
+        "gap_pct": 234.22,
         "source": "alpaca_movers"
       },
       {
         "symbol": "TWG",
-        "price": 2.71,
+        "price": 2.77,
         "prev_close": 1.7,
-        "gap_pct": 59.12,
+        "gap_pct": 62.94,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "VEEA",
+        "price": 9.04,
+        "prev_close": 5.61,
+        "gap_pct": 61.14,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "POAS",
+        "price": 2.34,
+        "prev_close": 1.46,
+        "gap_pct": 60.27,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-07T15:22:18.982350+00:00",
+    "last_scan_at": "2026-12-07T15:33:20.237594+00:00",
     "telegram_sent_date": "2026-12-07"
   },
   "spy_start_price": 767.64,
