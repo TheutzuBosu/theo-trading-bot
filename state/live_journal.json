@@ -36,7 +36,7 @@
       "initial_risk_dollars": 0.2158,
       "equity_at_entry": 515.44,
       "partial_done": false,
-      "last_price": 145.24,
+      "last_price": 145.01,
       "entry_reason": "Marvell înregistrează o scădere de aproape 8% pe fondul unor știri mixte din piață, dar apărarea acordului și sinergiile legate de cererea AI oferă o oportunitate atractivă de cumpărare în retestarea suportului. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MRVL LONG -> BUY MRVL (miză ~14.40$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 9.0,
@@ -76,7 +76,7 @@
       "initial_risk_dollars": 0.2249,
       "equity_at_entry": 515.24,
       "partial_done": false,
-      "last_price": 154.82,
+      "last_price": 155.1,
       "entry_reason": "SHOP înregistrează o creștere puternică intraday de +8.46% susținută de volume ridicate, depășind zona de deschidere și oferind un momentum favorabil pentru continuarea trendului bullish. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: SHOP LONG -> BUY SHOP (miză ~14.99$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 41.0,
