@@ -9,18 +9,31 @@
   "today_pnl_pct": -0.04,
   "current_drawdown_pct": -0.46,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-07T11:16:09.130272-05:00",
+  "updated_at": "2026-12-07T11:16:34.920012-05:00",
   "positions": [
+    {
+      "symbol": "COIN",
+      "direction": "long",
+      "entry_time": "2026-12-07T11:16:34.920012-05:00",
+      "qty": 0.153,
+      "entry_price": 98.056,
+      "current_price": 98.055,
+      "stop": 96.59,
+      "initial_stop": 96.59,
+      "unrealized_pnl": -0.0,
+      "unrealized_r": -0.0,
+      "entry_reason": "COIN înregistrează o creștere solidă de +7.40% susținută de sentimentul pozitiv din piața crypto și mențiunile recente optimiste legate de Bitcoin, depășind știrile contradictorii anterioare și stabilind un impuls intraday favorabil pentru continuarea direcției long. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: COIN LONG -> BUY COIN (miză ~15.00$, R:R 1:3.5)"
+    },
     {
       "symbol": "MRVL",
       "direction": "long",
       "entry_time": "2026-12-07T09:39:28.362256-05:00",
       "qty": 0.102,
       "entry_price": 141.136,
-      "current_price": 145.4,
+      "current_price": 145.42,
       "stop": 139.02,
       "initial_stop": 139.02,
-      "unrealized_pnl": 0.43,
+      "unrealized_pnl": 0.44,
       "unrealized_r": 2.02,
       "entry_reason": "Marvell înregistrează o scădere de aproape 8% pe fondul unor știri mixte din piață, dar apărarea acordului și sinergiile legate de cererea AI oferă o oportunitate atractivă de cumpărare în retestarea suportului. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MRVL LONG -> BUY MRVL (miză ~14.40$, R:R 1:3.5)"
     },
@@ -30,11 +43,11 @@
       "entry_time": "2026-12-07T10:11:35.689751-05:00",
       "qty": 0.0976,
       "entry_price": 153.664,
-      "current_price": 155.105,
+      "current_price": 155.05,
       "stop": 151.36,
       "initial_stop": 151.36,
       "unrealized_pnl": 0.14,
-      "unrealized_r": 0.63,
+      "unrealized_r": 0.6,
       "entry_reason": "SHOP înregistrează o creștere puternică intraday de +8.46% susținută de volume ridicate, depășind zona de deschidere și oferind un momentum favorabil pentru continuarea trendului bullish. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: SHOP LONG -> BUY SHOP (miză ~14.99$, R:R 1:3.5)"
     }
   ],
@@ -109,16 +122,16 @@
         "action": "enter",
         "symbol": "TSLA",
         "direction": "short",
-        "price": 367.06,
+        "price": 367.7,
         "prev_close": 410.61,
-        "gap_pct": -10.61,
-        "change_pct": -10.61,
+        "gap_pct": -10.45,
+        "change_pct": -10.45,
         "stake_dollars": 20.0,
         "rr_ratio": 4.5,
         "stop_pct": 0.015,
         "target_pct": 0.0675,
-        "stop_price": 372.57,
-        "target_price": 342.28,
+        "stop_price": 373.22,
+        "target_price": 342.88,
         "expected_profit_dollars": 1.35,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -126,109 +139,159 @@
           "Tesla, SpaceX Call Off Negotiations For Elon Musk's Mega Merger",
           "SpaceX and Tesla end merger talks"
         ],
-        "reason_ro": "TSLA scade puternic cu peste 10% după oficializarea eșecului negocierilor de fuziune cu SpaceX, creând un momentum negativ clar intraday pentru poziții short. Intrare SHORT cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $).",
+        "reason_ro": "TSLA scade masiv cu peste 10% după anularea oficială a discuțiilor de fuziune cu SpaceX, oferind un impuls fundamental clar de bearish pe care îl tranzacționăm în direcția trendului actual. Intrare SHORT cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-07T16:06:18.858641+00:00"
+        "evaluated_at": "2026-12-07T16:16:36.848031+00:00"
       },
       {
         "action": "enter",
         "symbol": "CRWD",
         "direction": "short",
-        "price": 247.47,
+        "price": 246.75,
         "prev_close": 267.36,
-        "gap_pct": -7.44,
-        "change_pct": -7.44,
+        "gap_pct": -7.71,
+        "change_pct": -7.71,
+        "stake_dollars": 20.0,
+        "rr_ratio": 3.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0525,
+        "stop_price": 250.45,
+        "target_price": 233.8,
+        "expected_profit_dollars": 1.05,
+        "max_loss_dollars": 0.3,
+        "headlines": [
+          "Cybersecurity Stocks Fall Amid Questions Over Encryption Budget Boost",
+          "Stock Market Today: Dow Flat, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Plunges (Live Coverage)",
+          "Cybersecurity Stocks Buck Nasdaq Sell-Off But IT Budget Questions Loom"
+        ],
+        "reason_ro": "CRWD scade puternic cu -7.71% pe fondul îngrijorărilor legate de bugetul pentru criptare și a presiunii sectoriale pe securitatea cibernetică, oferind o oportunitate clară de sell în continuarea trendului descendent intraday. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-07T16:17:14.460719+00:00"
+      },
+      {
+        "action": "enter",
+        "symbol": "MU",
+        "direction": "short",
+        "price": 671.39,
+        "prev_close": 727.43,
+        "gap_pct": -7.7,
+        "change_pct": -7.7,
+        "stake_dollars": 20.0,
+        "rr_ratio": 4.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0675,
+        "stop_price": 681.46,
+        "target_price": 626.07,
+        "expected_profit_dollars": 1.35,
+        "max_loss_dollars": 0.3,
+        "headlines": [
+          "Everyone Screams ‘Memory Peak’ While Jim Simons’ Fund Makes Micron Its #1 Holding—Why I Can’t Stop Buying at $727",
+          "Through-Silicon Via (TSV) for GPU and AI Accelerators Market Forecast to Grow from USD 14.21 Billion (2026) to USD 32.69 Billion by 2031, Profiling TSMC, Samsung, SK hynix, Micron & 16 Other Key Players",
+          "Intel Falls 4%, Nvidia Down 6% as Micron Downgrade Drags Chip Stocks: Bernstein Sees Memory “Normalization”"
+        ],
+        "reason_ro": "Micron scade cu 7.70% în urma unui downgrade major din partea Bernstein și a avertismentelor privind normalizarea prețurilor la memorii, care trag în jos întreg sectorul decipuri. Intrare SHORT cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-07T16:17:26.209242+00:00"
+      },
+      {
+        "action": "enter",
+        "symbol": "COIN",
+        "direction": "long",
+        "price": 98.08,
+        "prev_close": 91.32,
+        "gap_pct": 7.4,
+        "change_pct": 7.4,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 251.18,
-        "target_price": 234.48,
+        "stop_price": 96.61,
+        "target_price": 103.23,
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
         "headlines": [
-          "Stock Market Today: Dow Flat, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Plunges (Live Coverage)",
-          "Cybersecurity Stocks Buck Nasdaq Sell-Off But IT Budget Questions Loom",
-          "Cloudflare and More Cybersecurity Stocks That Offer Upside After a Stunning Rally"
+          "Before the bell: Crypto has a new night owl friend",
+          "Cathie Wood Drops Bold Bitcoin Prediction After Brutal Crash",
+          "Reason for Microsoft Slump Is Now Clear, Analyst Says. It’s Still a Buy."
         ],
-        "reason_ro": "CRWD scade puternic (-7.44%) pe fondul corecției din sectorul tech și al îngrijorărilor legate de bugetele IT, menținându-se într-un trend intraday descendent clar. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "COIN înregistrează o creștere solidă de +7.40% susținută de sentimentul pozitiv din piața crypto și mențiunile recente optimiste legate de Bitcoin, depășind știrile contradictorii anterioare și stabilind un impuls intraday favorabil pentru continuarea direcției long. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-07T16:06:48.101359+00:00"
+        "evaluated_at": "2026-12-07T16:17:37.777063+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "TSLA",
-        "price": 367.06,
+        "price": 367.7,
         "prev_close": 410.61,
-        "gap_pct": -10.61,
+        "gap_pct": -10.45,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "SHOP",
-        "price": 155.24,
+        "price": 155.28,
         "prev_close": 141.64,
-        "gap_pct": 9.6,
+        "gap_pct": 9.63,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "LCID",
-        "price": 2.52,
+        "price": 2.5,
         "prev_close": 2.77,
-        "gap_pct": -9.04,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "MU",
-        "price": 669.21,
-        "prev_close": 727.43,
-        "gap_pct": -8.0,
+        "gap_pct": -9.58,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "CRWD",
-        "price": 247.47,
+        "price": 246.75,
         "prev_close": 267.36,
-        "gap_pct": -7.44,
+        "gap_pct": -7.71,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "MU",
+        "price": 671.39,
+        "prev_close": 727.43,
+        "gap_pct": -7.7,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "COIN",
-        "price": 97.38,
+        "price": 98.08,
         "prev_close": 91.32,
-        "gap_pct": 6.63,
+        "gap_pct": 7.4,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "WFF",
-        "price": 2.45,
+        "price": 2.58,
         "prev_close": 0.72,
-        "gap_pct": 242.61,
+        "gap_pct": 260.79,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "JLHL",
+        "price": 8.35,
+        "prev_close": 4.23,
+        "gap_pct": 97.5,
         "source": "alpaca_movers"
       },
       {
         "symbol": "POAS",
-        "price": 2.53,
+        "price": 2.55,
         "prev_close": 1.46,
-        "gap_pct": 73.29,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "VEEA",
-        "price": 9.68,
-        "prev_close": 5.61,
-        "gap_pct": 72.55,
+        "gap_pct": 74.66,
         "source": "alpaca_movers"
       },
       {
         "symbol": "TWG",
-        "price": 2.88,
+        "price": 2.96,
         "prev_close": 1.7,
-        "gap_pct": 69.41,
+        "gap_pct": 73.82,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-07T16:06:12.731813+00:00",
+    "last_scan_at": "2026-12-07T16:16:34.920016+00:00",
     "telegram_sent_date": "2026-12-07"
   },
   "spy_start_price": 767.64,
