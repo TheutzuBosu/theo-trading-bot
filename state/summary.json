@@ -12,7 +12,7 @@
   "updated_at": "2026-12-04T15:30:40.484407-05:00",
   "positions": [],
   "premarket": {
-    "updated_at": "2026-12-07T13:44:04.422053+00:00",
+    "updated_at": "2026-12-07T14:30:15.113234+00:00",
     "risk_regime": "NORMAL",
     "quotes": {
       "SPY": {
@@ -26,14 +26,14 @@
         "gap_pct": 0.05
       }
     },
-    "explanation_ro": "Piața deschide mixt, cu SPY în ușor negativ (-0,45%) și QQQ stabil (+0,05%), influențate de tensiunile geopolitice și creșterea prețului petrolului cu 1% din cauza atacurilor asupra tancurilor petroliere. Investitorii urmăresc rapoartele financiare importante de azi, precum cel al GME, dar și știrile din sectorul pharma și tehnologie. Din cauza incertitudinii macroeconomice și a gap-ului ușor descendent pe SPY, direcția favorizată la deschidere este mai degrabă de prudență, cu o scurtă favorizare a oportunităților de tip Short pe indicele SPY.",
+    "explanation_ro": "Piața deschide mixt, cu SPY în ușor gap negativ din cauza tensiunilor geopolitice și a creșterii prețului petrolului, în timp ce QQQ rămâne stabil susținut de vestea pozitivă de la Eli Lilly privind noul medicament pentru obezitate. Raportările companiilor meme precum GME și cele imobiliare ca TOL vor domina sentimentul de azi, favorizând o prudență inițială cu o ușoară tendință short pe SPY și oportunități selective long pe QQQ.",
     "headlines": [
+      "Bodies of foreigners killed in Barrick mine attack in Pakistan flown to Karachi - Reuters",
+      "Oil rises as tanker attacks add to supply concerns - Reuters",
+      "Accenture fires Americas CEO over undisclosed employee relationship - Reuters",
       "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
       "Anthropic CEO says US should only pause AI development if China does too - Reuters",
-      "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
-      "COMMENTARY: Asia's refiners battle for profits as high fuel prices can't offset costs - Reuters",
-      "Bodies of foreigners killed in Barrick mine attack in Pakistan flown to Karachi - Reuters",
-      "Oil rises 1% as tanker attacks add to supply concerns - Reuters"
+      "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says"
     ],
     "earnings_today": [
       {
@@ -82,29 +82,61 @@
         "action": "enter",
         "symbol": "TSLA",
         "direction": "short",
-        "price": 375.63,
+        "price": 373.77,
         "prev_close": 424.71,
-        "gap_pct": -11.56,
-        "change_pct": -11.56,
-        "stake_dollars": 15.0,
-        "rr_ratio": 3.5,
+        "gap_pct": -12.0,
+        "change_pct": -12.0,
+        "stake_dollars": 25.0,
+        "rr_ratio": 4.5,
         "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 381.26,
-        "target_price": 355.91,
-        "expected_profit_dollars": 0.79,
-        "max_loss_dollars": 0.22,
+        "target_pct": 0.0675,
+        "stop_price": 379.38,
+        "target_price": 348.54,
+        "expected_profit_dollars": 1.69,
+        "max_loss_dollars": 0.38,
         "headlines": [
-          "YieldMax® ETFs Announces Distributions on MSST, NVIT, and TEST",
-          "Key Tesla and GM supplier makes a major comeback after cyberattack",
-          "Bitcoin crash: Deutsche Bank says watch these 3 things before the sell-off ends"
+          "Potential SpaceX and Tesla Merger Is Called Off",
+          "Tesla, SpaceX Call Off Negotiations For Elon Musk's Mega Merger",
+          "SpaceX and Tesla end merger talks"
         ],
-        "reason_ro": "TSLA înregistrează o scădere majoră de -11.56% în pre-market, alimentată de problemele critice ale furnizorului LGES cauzate de un atac cibernetic. Având în vedere trendul intraday extrem de puternic și știrea negativă fundamentală, căutăm o oportunitate de sell după deschiderea pieței, respectând regulile de stop-loss și fereastra de lichiditate. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "TSLA se prăbușește cu 12% după anularea oficială a discuțiilor de fuziune cu SpaceX, oferind un impuls bearish puternic pentru o poziție de sell intraday. Intrare SHORT cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-07T13:43:58.402083+00:00"
+        "evaluated_at": "2026-12-07T14:30:05.442127+00:00"
+      },
+      {
+        "action": "enter",
+        "symbol": "ORCL",
+        "direction": "short",
+        "price": 95.18,
+        "prev_close": 107.67,
+        "gap_pct": -11.6,
+        "change_pct": -11.6,
+        "stake_dollars": 20.0,
+        "rr_ratio": 4.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0675,
+        "stop_price": 96.61,
+        "target_price": 88.76,
+        "expected_profit_dollars": 1.35,
+        "max_loss_dollars": 0.3,
+        "headlines": [
+          "Potential SpaceX and Tesla Merger Is Called Off",
+          "Lawsuit Accuses Larry Ellison and Safra Catz of Pumping Oracle Stock With AI Hype",
+          "Jim Cramer Says Sell Nvidia Stock and Calls AMD “Such a Buy Here”"
+        ],
+        "reason_ro": "ORCL scade abrupt cu 11.60% pe fondul unui proces major care acuză conducerea de manipularea prețului prin exagerări legate de inteligența artificială, creând un impuls negativ puternic intraday. Intrare SHORT cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-07T14:30:15.113185+00:00"
       }
     ],
     "top_movers": [
+      {
+        "symbol": "NVDA",
+        "price": 129.73,
+        "prev_close": 150.5,
+        "gap_pct": -13.8,
+        "source": "watchlist_snapshot"
+      },
       {
         "symbol": "ARM",
         "price": 155.21,
@@ -113,38 +145,31 @@
         "source": "watchlist_snapshot"
       },
       {
+        "symbol": "AMD",
+        "price": 425.71,
+        "prev_close": 490.57,
+        "gap_pct": -13.22,
+        "source": "watchlist_snapshot"
+      },
+      {
         "symbol": "MARA",
-        "price": 5.04,
+        "price": 5.05,
         "prev_close": 5.82,
-        "gap_pct": -13.33,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "NVDA",
-        "price": 131.11,
-        "prev_close": 150.5,
-        "gap_pct": -12.88,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "ORCL",
-        "price": 94.64,
-        "prev_close": 107.67,
-        "gap_pct": -12.11,
+        "gap_pct": -13.16,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "TSLA",
-        "price": 375.63,
+        "price": 373.77,
         "prev_close": 424.71,
-        "gap_pct": -11.56,
+        "gap_pct": -12.0,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "INTC",
-        "price": 56.2,
-        "prev_close": 63.08,
-        "gap_pct": -10.91,
+        "symbol": "ORCL",
+        "price": 95.18,
+        "prev_close": 107.67,
+        "gap_pct": -11.6,
         "source": "watchlist_snapshot"
       },
       {
@@ -176,7 +201,7 @@
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-07T13:43:30.642489+00:00",
+    "last_scan_at": "2026-12-07T14:29:05.237875+00:00",
     "telegram_sent_date": "2026-12-07"
   },
   "spy_start_price": 767.64,
