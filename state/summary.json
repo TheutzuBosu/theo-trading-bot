@@ -9,7 +9,7 @@
   "today_pnl_pct": -0.46,
   "current_drawdown_pct": -0.88,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-07T13:55:28.688122-05:00",
+  "updated_at": "2026-12-07T13:56:19.733895-05:00",
   "positions": [
     {
       "symbol": "MRVL",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-07T09:39:28.362256-05:00",
       "qty": 0.102,
       "entry_price": 141.136,
-      "current_price": 146.82,
+      "current_price": 146.89,
       "stop": 139.02,
       "initial_stop": 139.02,
-      "unrealized_pnl": 0.58,
-      "unrealized_r": 2.69,
+      "unrealized_pnl": 0.59,
+      "unrealized_r": 2.72,
       "entry_reason": "Marvell înregistrează o scădere de aproape 8% pe fondul unor știri mixte din piață, dar apărarea acordului și sinergiile legate de cererea AI oferă o oportunitate atractivă de cumpărare în retestarea suportului. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MRVL LONG -> BUY MRVL (miză ~14.40$, R:R 1:3.5)"
     }
   ],
@@ -96,16 +96,16 @@
         "action": "enter",
         "symbol": "TSLA",
         "direction": "short",
-        "price": 366.56,
+        "price": 366.45,
         "prev_close": 410.61,
-        "gap_pct": -10.73,
-        "change_pct": -10.73,
+        "gap_pct": -10.75,
+        "change_pct": -10.75,
         "stake_dollars": 20.0,
         "rr_ratio": 4.5,
         "stop_pct": 0.015,
         "target_pct": 0.0675,
-        "stop_price": 372.06,
-        "target_price": 341.82,
+        "stop_price": 371.95,
+        "target_price": 341.71,
         "expected_profit_dollars": 1.35,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -113,49 +113,24 @@
           "Here's what Elon Musk thinks of bitcoin's long-term future after sell-off",
           "Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10% on SpaceX Merger Fallout"
         ],
-        "reason_ro": "TSLA scade masiv cu peste 10% pe fondul știrilor negative legate de fallout-ul fuziunii cu SpaceX și presiunii generale din sectorul tech, oferind o oportunitate clară de continuare a trendului descendent intraday. Intrare SHORT cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $).",
+        "reason_ro": "TSLA scade masiv cu peste 10% pe fondul știrilor negative legate de SpaceX Merger Fallout și presiunii generale din sectorul tech, oferind o oportunitate clară de continuare a trendului descendent intraday. Intrare SHORT cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-07T18:45:58.341695+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "MU",
-        "direction": "short",
-        "price": 673.05,
-        "prev_close": 727.43,
-        "gap_pct": -7.48,
-        "change_pct": -7.48,
-        "stake_dollars": 20.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 683.15,
-        "target_price": 637.71,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
-        "headlines": [
-          "Why Micron Stock Is Falling in Pre-Market After Bernstein Downgrade, December 7",
-          "Micron Stocks Fall 9.11% as Bernstein Downgrade Calls a DRAM Price Peak",
-          "SanDisk Shares Tumble as Wall Street Warns NAND Prices Could Peak by 2027"
-        ],
-        "reason_ro": "Micron (MU) înregistrează o scădere puternică de -7.48% susținută de un downgrade major din partea Bernstein privind prețurile DRAM și reducerea prețului țintă de către Mizuho, oferind un catalizator descendent clar pentru o poziție de sell în timpul sesiunii principale. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-07T18:46:19.262790+00:00"
+        "evaluated_at": "2026-12-07T18:56:35.078613+00:00"
       },
       {
         "action": "enter",
         "symbol": "CRWD",
         "direction": "short",
-        "price": 247.82,
+        "price": 246.65,
         "prev_close": 267.36,
-        "gap_pct": -7.31,
-        "change_pct": -7.31,
+        "gap_pct": -7.75,
+        "change_pct": -7.75,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 251.54,
-        "target_price": 234.81,
+        "stop_price": 250.35,
+        "target_price": 233.7,
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
         "headlines": [
@@ -163,34 +138,34 @@
           "CrowdStrike Holdings (CRWD) Positioned to Secure Expanding Enterprise AI Agent Ecosystem",
           "Are You Looking for a Top Momentum Pick? Why CrowdStrike Holdings (CRWD) is a Great Choice"
         ],
-        "reason_ro": "CRWD scade puternic cu -7.31% pe fondul îngrijorărilor legate de bugetul pentru criptografie, în ciuda știrilor pozitive recente. Având în vedere că suntem în ferecția de lichiditate ridicată și respectăm regula de a nu intra contra tendinței principale, profităm de impulsul de urs actual. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "CRWD înregistrează o scădere puternică de -7.75% pe fondul îngrijorărilor privind bugetul de criptare, în ciuda știrilor pozitive legate de cripografia post-cuantică. Trendul intraday este clar descendent, oferind o oportunitate de sell pe continuarea mișcării de urs. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-07T18:46:25.202976+00:00"
+        "evaluated_at": "2026-12-07T18:56:43.423545+00:00"
       },
       {
         "action": "enter",
-        "symbol": "NVDA",
+        "symbol": "MU",
         "direction": "short",
-        "price": 129.77,
-        "prev_close": 138.66,
-        "gap_pct": -6.41,
-        "change_pct": -6.41,
-        "stake_dollars": 15.0,
-        "rr_ratio": 3.5,
+        "price": 672.74,
+        "prev_close": 727.43,
+        "gap_pct": -7.52,
+        "change_pct": -7.52,
+        "stake_dollars": 20.0,
+        "rr_ratio": 4.5,
         "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 131.72,
-        "target_price": 122.96,
-        "expected_profit_dollars": 0.79,
-        "max_loss_dollars": 0.22,
+        "target_pct": 0.0675,
+        "stop_price": 682.83,
+        "target_price": 627.33,
+        "expected_profit_dollars": 1.35,
+        "max_loss_dollars": 0.3,
         "headlines": [
-          "Jensen Huang's odds of exiting Nvidia again are nearly a coin flip as a key Nvidia filing deadline looms",
-          "Broadcom Stocks Fall 3.75% Two Days Before a $21.7 Billion AI Test",
-          "Is CoreWeave Stock a Buy at Under $50?"
+          "Why Micron Stock Is Falling in Pre-Market After Bernstein Downgrade, December 7",
+          "Micron Stocks Fall 9.11% as Bernstein Downgrade Calls a DRAM Price Peak",
+          "SanDisk Shares Tumble as Wall Street Warns NAND Prices Could Peak by 2027"
         ],
-        "reason_ro": "NVDA înregistrează o scădere severă de -6.41% pe fondul problemelor legate de livrările din Taiwan și a unui sentiment general negativ pe sectorul tech și semiconductori (Broadcom, TSMC în declin). Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "Micron (MU) înregistrează o scădere puternică de -7.52% susținută de un downgrade major din partea Bernstein și reducerea prețului țintă de către Mizuho din cauza atingerii unui vârf de preț pe DRAM. Intrare SHORT cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-07T18:46:32.824080+00:00"
+        "evaluated_at": "2026-12-07T18:56:49.030197+00:00"
       }
     ],
     "top_movers": [
@@ -203,44 +178,44 @@
       },
       {
         "symbol": "TSLA",
-        "price": 366.56,
+        "price": 366.45,
         "prev_close": 410.61,
-        "gap_pct": -10.73,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "COIN",
-        "price": 98.7,
-        "prev_close": 91.32,
-        "gap_pct": 8.09,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "MU",
-        "price": 673.05,
-        "prev_close": 727.43,
-        "gap_pct": -7.48,
+        "gap_pct": -10.75,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "CRWD",
-        "price": 247.82,
+        "price": 246.65,
         "prev_close": 267.36,
-        "gap_pct": -7.31,
+        "gap_pct": -7.75,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "NVDA",
-        "price": 129.77,
-        "prev_close": 138.66,
-        "gap_pct": -6.41,
+        "symbol": "MU",
+        "price": 672.74,
+        "prev_close": 727.43,
+        "gap_pct": -7.52,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "COIN",
+        "price": 97.83,
+        "prev_close": 91.32,
+        "gap_pct": 7.13,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "MARA",
+        "price": 4.74,
+        "prev_close": 5.07,
+        "gap_pct": -6.61,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "AGXI",
-        "price": 114.75,
+        "price": 100.18,
         "prev_close": 21.2,
-        "gap_pct": 441.27,
+        "gap_pct": 372.55,
         "source": "alpaca_movers"
       },
       {
@@ -252,20 +227,20 @@
       },
       {
         "symbol": "JLHL",
-        "price": 8.32,
+        "price": 8.52,
         "prev_close": 4.23,
-        "gap_pct": 96.83,
+        "gap_pct": 101.63,
         "source": "alpaca_movers"
       },
       {
         "symbol": "TWG",
-        "price": 2.7,
+        "price": 2.78,
         "prev_close": 1.7,
-        "gap_pct": 58.82,
+        "gap_pct": 63.53,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-07T18:45:48.732178+00:00",
+    "last_scan_at": "2026-12-07T18:56:19.733899+00:00",
     "telegram_sent_date": "2026-12-07"
   },
   "spy_start_price": 767.64,
