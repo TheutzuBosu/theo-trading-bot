@@ -75,7 +75,7 @@
       "initial_risk_dollars": 0.2158,
       "equity_at_entry": 515.44,
       "partial_done": false,
-      "last_price": 143.4,
+      "last_price": 143.64,
       "entry_reason": "Marvell înregistrează o scădere de aproape 8% pe fondul unor știri mixte din piață, dar apărarea acordului și sinergiile legate de cererea AI oferă o oportunitate atractivă de cumpărare în retestarea suportului. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MRVL LONG -> BUY MRVL (miză ~14.40$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 9.0,
@@ -115,7 +115,7 @@
       "initial_risk_dollars": 0.2879,
       "equity_at_entry": 515.23,
       "partial_done": false,
-      "last_price": 52.95,
+      "last_price": 53.01,
       "entry_reason": "Acțiunea TSLA înregistrează o scădere puternică de -11.35% ca urmare a anulării oficiale a negocierilor pentru fuziunea cu SpaceX, oferind un catalizator negativ fundamental clar pentru un trade short în timpul sesiunii principale. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: TSLA SHORT -> BUY TSLS (miză ~19.20$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 24.0,
