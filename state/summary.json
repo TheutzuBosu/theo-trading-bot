@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 512.24,
-  "total_pnl": 12.24,
+  "equity": 512.25,
+  "total_pnl": 12.25,
   "total_pnl_pct": 2.45,
-  "today_pnl": -1.0,
+  "today_pnl": -0.99,
   "today_pnl_pct": -0.19,
   "current_drawdown_pct": -1.04,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-14T11:57:08.607814-05:00",
+  "updated_at": "2026-12-14T11:58:16.858987-05:00",
   "positions": [
     {
       "symbol": "MRVL",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-07T09:39:28.362256-05:00",
       "qty": 0.051,
       "entry_price": 141.136,
-      "current_price": 153.4674,
+      "current_price": 153.68,
       "stop": 142.19,
       "initial_stop": 139.02,
-      "unrealized_pnl": 0.63,
-      "unrealized_r": 2.91,
+      "unrealized_pnl": 0.64,
+      "unrealized_r": 2.96,
       "entry_reason": "Marvell înregistrează o scădere de aproape 8% pe fondul unor știri mixte din piață, dar apărarea acordului și sinergiile legate de cererea AI oferă o oportunitate atractivă de cumpărare în retestarea suportului. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MRVL LONG -> BUY MRVL (miză ~14.40$, R:R 1:3.5)"
     }
   ],
@@ -64,99 +64,74 @@
         "action": "enter",
         "symbol": "MARA",
         "direction": "short",
-        "price": 4.34,
+        "price": 4.33,
         "prev_close": 4.65,
-        "gap_pct": -6.56,
-        "change_pct": -6.56,
-        "stake_dollars": 20.0,
+        "gap_pct": -6.88,
+        "change_pct": -6.88,
+        "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 4.41,
-        "target_price": 4.11,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
+        "stop_price": 4.39,
+        "target_price": 4.1,
+        "expected_profit_dollars": 0.79,
+        "max_loss_dollars": 0.22,
         "headlines": [
           "Keybanc Initiates Coverage On MARA Holdings with Underweight Rating, Announces Price Target of $3"
         ],
-        "reason_ro": "Keybanc a inițiat acoperirea pentru MARA Holdings cu un rating Underweight și un preț țintă de 3$, catalizator negativ puternic ce susține continuarea tendinței descrescătoare actuale de -6.56%. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "MARA înregistrează o scădere de -6.88% în timpul sesiunii active NYSE, fiind penalizată de un downgrade recent cu rating 'Underweight' și un preț țintă de 3$ din partea Keybanc. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-14T16:48:07.518294+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "BA",
-        "direction": "short",
-        "price": 152.83,
-        "prev_close": 159.87,
-        "gap_pct": -4.4,
-        "change_pct": -4.4,
-        "stake_dollars": 20.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 155.12,
-        "target_price": 144.81,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
-        "headlines": [
-          "Stock Market Today: Dow Up, Anthropic Reverses Higher; Telecom, Software Stocks Shine (Live Coverage)",
-          "Oracle, Micron, Anthropic, Bristol Myers, Boeing, and More Stocks That Explain Today’s Market",
-          "Boeing stock sinks as the 777X's latest setback puts 2027 deliveries at risk"
-        ],
-        "reason_ro": "Boeing înregistrează o scădere semnificativă de -4.40% pe fondul unor știri negative majore privind noi întârzieri la programul 777X și riscul livrărilor pentru 2027. Având în vedere trendul intraday puternic descendent și catalizatorul fundamental solid, mergem pe o poziție scurtă. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-14T16:48:38.271860+00:00"
+        "evaluated_at": "2026-12-14T16:58:30.717402+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "LCID",
-        "price": 2.75,
+        "price": 2.72,
         "prev_close": 2.97,
-        "gap_pct": -7.58,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "MARA",
-        "price": 4.34,
-        "prev_close": 4.65,
-        "gap_pct": -6.56,
+        "gap_pct": -8.42,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "RDW",
-        "price": 6.26,
+        "price": 6.22,
         "prev_close": 6.69,
-        "gap_pct": -6.43,
+        "gap_pct": -6.95,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "MARA",
+        "price": 4.33,
+        "prev_close": 4.65,
+        "gap_pct": -6.88,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "SNOW",
-        "price": 279.76,
+        "price": 280.58,
         "prev_close": 264.59,
-        "gap_pct": 5.73,
+        "gap_pct": 6.04,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "NIO",
-        "price": 2.79,
+        "price": 2.77,
         "prev_close": 2.64,
-        "gap_pct": 5.68,
+        "gap_pct": 4.92,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "BA",
-        "price": 152.83,
-        "prev_close": 159.87,
-        "gap_pct": -4.4,
+        "symbol": "U",
+        "price": 50.19,
+        "prev_close": 52.66,
+        "gap_pct": -4.69,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ESYN",
-        "price": 4.16,
+        "price": 3.77,
         "prev_close": 0.92,
-        "gap_pct": 352.17,
+        "gap_pct": 309.24,
         "source": "alpaca_movers"
       },
       {
@@ -170,18 +145,18 @@
         "symbol": "MSAI",
         "price": 3.63,
         "prev_close": 2.27,
-        "gap_pct": 59.92,
+        "gap_pct": 60.13,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "VOGX",
-        "price": 16.59,
-        "prev_close": 11.09,
-        "gap_pct": 49.55,
+        "symbol": "AIOK",
+        "price": 8.45,
+        "prev_close": 5.54,
+        "gap_pct": 52.53,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-14T16:47:59.070789+00:00",
+    "last_scan_at": "2026-12-14T16:58:16.858993+00:00",
     "telegram_sent_date": "2026-12-14"
   },
   "spy_start_price": 767.64,
