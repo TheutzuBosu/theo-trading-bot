@@ -220,55 +220,55 @@
   },
   "spy_start_price": 767.64,
   "weekend_briefing": {
-    "updated_at": "2026-12-06T23:46:04.601197+00:00",
-    "period": "7 - 11 Decembrie 2026",
-    "executive_summary_ro": "Săptămâna precedentă a confirmat fragilitatea intrărilor bazate pe entuziasmul din pre-market și știri de moment, generând un Win Rate de 38.2% dar menținând totuși un PnL net pozitiv de +16.96$ prin controlul strict al riscului. Pentru perioada următoare, ne vom concentra pe prudență extremă în fața volatilității geopolitice din Orientul Mijlociu și a rapoartelor financiare majore. Botul va evita „capcanele de preț” generate de știri și va prioriza setup-urile tehnice validate pe SPY și QQQ.",
+    "updated_at": "2026-12-14T07:18:08.478221+00:00",
+    "period": "14 - 18 Decembrie 2026",
+    "executive_summary_ro": "Performanța recentă a botului indică un win rate modest de 36.6% pe un volum de 164 de tranzacții, dar cu un PnL net pozitiv de +13.99 $, demonstrând eficiența managementului strict al riscului. Săptămâna viitoare ne concentrăm pe evitarea capcanelor de preț generate de entuziasmul din pre-market și știrile de ultimă oră. Vom menține o disciplină riguroasă pe SPY și QQQ, adaptându-ne la volatilitatea provocată de deciziile băncilor centrale.",
     "weekly_performance": {
-      "total_trades": 157,
-      "win_rate_pct": 38.2,
-      "total_pnl": 16.96,
+      "total_trades": 164,
+      "win_rate_pct": 36.6,
+      "total_pnl": 13.99,
       "best_trade": "SDS (LONG) +6.60 $",
       "worst_trade": "QID (LONG) -1.31 $"
     },
     "lessons_learned": [
-      "Evitarea intrărilor impulsive pe baza entuziasmului generat de știri sau pre-market, acestea atrăgând frecvent capcane de preț și stop-loss-uri imediate.",
-      "Menținerea disciplinată a riscului sub control (cum s-a văzut în cazul SSO), protejând capitalul chiar și atunci când mișcările inițiale favorabile se inversează.",
-      "Valoarea mizelor mici corect gestionate, care pot genera randamente sigure (ex: 2.08R) în ciuda unui Win Rate general mai scăzut."
+      "Evitarea intrărilor bazate strict pe entuziasmul din pre-market sau pe știri de moment, deoarece acestea se dovedesc adesea a fi capcane de preț care lovesc rapid stop-loss-ul.",
+      "Menținerea unui control strict al riscului per trade (sub 1R), profiturile mici dar constante fiind cheia menținerii PnL-ului pozitiv în ciuda unui win rate sub 40%.",
+      "Atenție sporită la falsul impuls din pre-market; validarea tehnică după deschiderea pieței oficiale este obligatorie."
     ],
-    "macro_outlook_ro": "Contextul macro este dominat de escaladarea tensiunilor geopolitice din Orientul Mijlociu, incluzând incidente militare în Strâmtoarea Hormuz și atacuri cu drone în Riad. Această incertitudine va exercita presiune pe piețele globale, în timp ce indicii SPY și QQQ vor reacționa sensibil la evoluțiile din sectorul tech (audierile legate de Nvidia) și la datele macroeconomice locale.",
+    "macro_outlook_ro": "Dolarul american avansează în așteptarea unei ploi de decizii din partea băncilor centrale majore, creând o dinamică volatilă pentru indicii SPY și QQQ. Tensiunile geopolitice și riscurile de la Marea Roșie influențează piața petrolului, în timp ce investitorii cântăresc impactul politicilor globale asupra sectorului tech și industrial.",
     "key_events": [
       {
         "day": "Luni",
-        "event": "Raportări financiare ALZN, ARQQ, ASGI, BCV, CAL, COE",
+        "event": "Raportări financiare GIS și HEI alături de un val de companii mai mici (AMEN, AQUC, ATHR, BACK, CSBR, GNSS)",
         "impact": "MEDIUM"
       },
       {
         "day": "Miercuri",
-        "event": "Raport financiar AVGO (Broadcom) - Impact major pe sectorul Tech și QQQ",
+        "event": "Sesiune cheie cu decizii de politică monetară din partea băncilor centrale globale",
         "impact": "HIGH"
       },
       {
-        "day": "Joi",
-        "event": "Raport financiar COST (Costco) - Indicator pentru consumul american",
+        "day": "Vineri",
+        "event": "Închidere opțiuni și expirări lunare, potențial generator de volatilitate ridicată pe SPY și QQQ",
         "impact": "HIGH"
       }
     ],
-    "tactical_plan_ro": "Se recomandă reducerea dimensiunii pozițiilor pe fondul riscului geopolitic ridicat. Este interzisă cumpărarea directă pe salturile din pre-market generate de știri; se vor căuta doar retestări ale suporturilor. Stop-loss-ul va fi setat strict la fiecare tranzacție, iar orele de tranzacționare se vor concentra în ferecile de lichiditate ridicată (10:30 - 15:00 EST), evitând primele 15 minute de volatilitate extremă.",
+    "tactical_plan_ro": "Se recomandă evitarea primelor 15 minute de la deschiderea pieței pentru a filtra zgomotul din pre-market. Risc maxim per tranzacție: 0.5% din capital. Atenție deosebită la tranzacționarea pe știri; toate intrările necesită confirmare prin acțiunea prețului (price action) și nu doar pe sentimentul optimist de moment.",
     "watchlist": [
       {
         "symbol": "SPY",
         "direction": "long",
-        "thesis_ro": "Urmărim reacția la nivelurile tehnice cheie în contextul tensiunilor geopolitice pentru oportunități de rebound controlat."
+        "thesis_ro": "Urmărim indicii pentru oportunități de cumpărare pe retrageri (pullbacks), menținând o structură defensivă în fața deciziilor băncilor centrale."
       },
       {
         "symbol": "QQQ",
-        "direction": "neutral",
-        "thesis_ro": "Monitorizăm volatilitatea din sectorul tech influențată de audierile recente și raportul Broadcom (AVGO)."
+        "direction": "long",
+        "thesis_ro": "Monitorizăm sectorul tehnologic pentru a identifica eventuale supracumpărări generate de știri și pentru a evita capcanele de preț în pre-market."
       },
       {
-        "symbol": "AVGO",
+        "symbol": "GIS",
         "direction": "long",
-        "thesis_ro": "Plasat pe watchlist pentru oportunități de swing trading post-earnings, cu atenție sporită la falsul impuls."
+        "thesis_ro": "Monitorizat în contextul raportărilor financiare de pe 15 Decembrie, căutând volatilitate și oportunități intraday pe baza rezultatelor."
       }
     ]
   }
