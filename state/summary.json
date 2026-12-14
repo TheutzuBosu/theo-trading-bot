@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 512.95,
-  "total_pnl": 12.95,
-  "total_pnl_pct": 2.59,
-  "today_pnl": -0.29,
-  "today_pnl_pct": -0.06,
-  "current_drawdown_pct": -0.9,
+  "equity": 512.89,
+  "total_pnl": 12.89,
+  "total_pnl_pct": 2.58,
+  "today_pnl": -0.35,
+  "today_pnl_pct": -0.07,
+  "current_drawdown_pct": -0.91,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-14T10:53:13.122000-05:00",
+  "updated_at": "2026-12-14T10:54:21.197729-05:00",
   "positions": [
     {
       "symbol": "MRVL",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-07T09:39:28.362256-05:00",
       "qty": 0.051,
       "entry_price": 141.136,
-      "current_price": 156.34,
+      "current_price": 155.855,
       "stop": 142.19,
       "initial_stop": 139.02,
-      "unrealized_pnl": 0.78,
-      "unrealized_r": 3.59,
+      "unrealized_pnl": 0.75,
+      "unrealized_r": 3.48,
       "entry_reason": "Marvell înregistrează o scădere de aproape 8% pe fondul unor știri mixte din piață, dar apărarea acordului și sinergiile legate de cererea AI oferă o oportunitate atractivă de cumpărare în retestarea suportului. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MRVL LONG -> BUY MRVL (miză ~14.40$, R:R 1:3.5)"
     },
     {
@@ -30,11 +30,11 @@
       "entry_time": "2026-12-14T09:39:11.086935-05:00",
       "qty": 0.1401,
       "entry_price": 102.864,
-      "current_price": 102.5701,
+      "current_price": 102.43,
       "stop": 101.32,
       "initial_stop": 101.32,
-      "unrealized_pnl": -0.04,
-      "unrealized_r": -0.19,
+      "unrealized_pnl": -0.06,
+      "unrealized_r": -0.28,
       "entry_reason": "ORCL înregistrează o creștere puternică de +5.52%, susținută de știri pozitive privind integrarea hardware-ului său în centrele de date AWS, Azure și Google. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: ORCL LONG -> BUY ORCL (miză ~14.40$, R:R 1:3.5)"
     },
     {
@@ -43,11 +43,11 @@
       "entry_time": "2026-12-14T10:32:57.472297-05:00",
       "qty": 0.0705,
       "entry_price": 283.514,
-      "current_price": 284.7099,
+      "current_price": 284.52,
       "stop": 279.26,
       "initial_stop": 279.26,
-      "unrealized_pnl": 0.08,
-      "unrealized_r": 0.28,
+      "unrealized_pnl": 0.07,
+      "unrealized_r": 0.24,
       "entry_reason": "Snowflake înregistrează o creștere puternică de peste 7% în timpul sesiunii principale NYSE, susținută de interesul ridicat pentru segmentul de inteligență artificială, în ciuda provocărilor macroeconomice legate de dolarul puternic. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: SNOW LONG -> BUY SNOW (miză ~20.01$, R:R 1:3.5)"
     }
   ],
@@ -88,64 +88,64 @@
     "opportunities": [
       {
         "action": "enter",
-        "symbol": "NIO",
-        "direction": "long",
-        "price": 2.85,
-        "prev_close": 2.64,
-        "gap_pct": 8.14,
-        "change_pct": 8.14,
-        "stake_dollars": 20.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 2.81,
-        "target_price": 3.0,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
-        "headlines": [
-          "Chinese EV stocks rise on hopes of more govt support"
-        ],
-        "reason_ro": "Acțiunile NIO cresc cu 8.14% pe fondul optimismului generat de așteptările privind un nou pachet de sprijin guvernamental pentru sectorul EV din China, beneficiind de un impuls intraday susținut după trecerea primelor 15 minute ale sesiunii. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-14T15:43:35.197983+00:00"
-      },
-      {
-        "action": "enter",
         "symbol": "SNOW",
         "direction": "long",
-        "price": 283.95,
+        "price": 284.35,
         "prev_close": 264.59,
-        "gap_pct": 7.32,
-        "change_pct": 7.32,
+        "gap_pct": 7.47,
+        "change_pct": 7.47,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 279.69,
-        "target_price": 298.86,
+        "stop_price": 280.08,
+        "target_price": 299.28,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
           "Snowflake Stock and 2 AI Giants Facing a Stronger US Dollar"
         ],
-        "reason_ro": "Snowflake înregistrează o creștere solidă de peste 7%, susținută de interesul ridicat pentru AI și momentumul pozitiv din piață, depășind cu succes faza de zgomot de la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "Snowflake înregistrează o creștere puternică de peste 7%, susținută de interesul pentru IA, depășind volatilitatea legată de dolarul american. O ținem sub observație pentru continuarea trendului bullish intraday. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-14T15:43:49.032689+00:00"
+        "evaluated_at": "2026-12-14T15:54:26.507610+00:00"
+      },
+      {
+        "action": "enter",
+        "symbol": "NIO",
+        "direction": "long",
+        "price": 2.83,
+        "prev_close": 2.64,
+        "gap_pct": 7.39,
+        "change_pct": 7.39,
+        "stake_dollars": 20.0,
+        "rr_ratio": 3.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0525,
+        "stop_price": 2.79,
+        "target_price": 2.98,
+        "expected_profit_dollars": 1.05,
+        "max_loss_dollars": 0.3,
+        "headlines": [
+          "Chinese EV stocks rise on hopes of more govt support"
+        ],
+        "reason_ro": "NIO crește cu 7.39% pe fondul optimismului generat de speranțele privind noi pachete de stimulare guvernamentală în China pentru sectorul EV. Având în vedere că am trecut de primele 15 minute ale sesiunii NYSE, momentumul bullish este confirmat de acțiunea prețului. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-14T15:54:32.211544+00:00"
       },
       {
         "action": "enter",
         "symbol": "ORCL",
         "direction": "long",
-        "price": 103.1,
+        "price": 102.5,
         "prev_close": 97.16,
-        "gap_pct": 6.11,
-        "change_pct": 6.11,
+        "gap_pct": 5.5,
+        "change_pct": 5.5,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 101.55,
-        "target_price": 108.51,
+        "stop_price": 100.96,
+        "target_price": 107.88,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -153,24 +153,24 @@
           "Sky Harbour Completes $40M Hangar Campus at Bradley Airport: NYSE Content Update",
           "Update: US Equity Futures Rise Slightly Pre-Bell as Traders Assess Last Week's AI-Related Selloff"
         ],
-        "reason_ro": "ORCL înregistrează o creștere puternică de +6.11% susținută de extinderea strategică a infrastructurii hardware în centre de date majore (AWS, Azure, Google). Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "ORCL înregistrează o creștere puternică de +5.50% susținută de știri fundamentale favorabile privind expansiunea hardware în centrele cloud majore (AWS, Azure, Google). Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-14T15:43:54.910324+00:00"
+        "evaluated_at": "2026-12-14T15:54:54.168746+00:00"
       },
       {
         "action": "enter",
         "symbol": "MRVL",
         "direction": "long",
-        "price": 156.59,
+        "price": 155.89,
         "prev_close": 149.06,
-        "gap_pct": 5.05,
-        "change_pct": 5.05,
+        "gap_pct": 4.58,
+        "change_pct": 4.58,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 154.24,
-        "target_price": 164.81,
+        "stop_price": 153.55,
+        "target_price": 164.07,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -178,98 +178,98 @@
           "Marvell Drops 8% Before Raising Guidance While Broadcom Rides a $125B AI Run Rate",
           "Get Paid Now To Buy Marvell Stock Much Lower"
         ],
-        "reason_ro": "Marvell beneficiază de un upgrade din partea BofA și de interesul major pentru cipurile ASIC, menținând un impuls intraday puternic de +5.05% în timpul sesiunii principale. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "Marvell beneficiază de un upgrade puternic din partea BofA și de cererea ridicată pentru cipuri ASIC și TPU Google, justificând o poziție long cu confirmare pe price action. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-14T15:44:00.341837+00:00"
+        "evaluated_at": "2026-12-14T15:54:59.707192+00:00"
       },
       {
         "action": "enter",
-        "symbol": "MU",
-        "direction": "long",
-        "price": 791.91,
-        "prev_close": 756.7,
-        "gap_pct": 4.65,
-        "change_pct": 4.65,
+        "symbol": "BA",
+        "direction": "short",
+        "price": 152.61,
+        "prev_close": 159.87,
+        "gap_pct": -4.54,
+        "change_pct": -4.54,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 780.03,
-        "target_price": 833.49,
+        "stop_price": 154.9,
+        "target_price": 144.6,
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
         "headlines": [
-          "Futures rise after the worst December start since the 1980s",
-          "Update: US Equity Futures Rise Slightly Pre-Bell as Traders Assess Last Week's AI-Related Selloff",
-          "Micron Guides $61.5B at 3x Forward Earnings—SanDisk Faces a China NAND Flood"
+          "S&P 500 Premarket Movers Ahead of Monday's US Open",
+          "What Are Boeing Stock Bears Missing?",
+          "Boeing, GE Aerospace fall as 777X engine fix fails testing"
         ],
-        "reason_ro": "Micron (MU) înregistrează o creștere puternică de +4.65% pe fondul unor ghidaje financiare solide de 61.5 miliarde dolari și evaluări atractive la 3x forward earnings, susținută și de sentimentul pozitiv al futures-urilor. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "Boeing scade puternic cu -4.54% după ce testul pentru reparația motorului 777X a eșuat, un catalizator negativ fundamental solid care justifică o poziție de urs în timpul sesiunii principale. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-14T15:44:13.811061+00:00"
+        "evaluated_at": "2026-12-14T15:55:14.976352+00:00"
       }
     ],
     "top_movers": [
       {
-        "symbol": "NIO",
-        "price": 2.85,
-        "prev_close": 2.64,
-        "gap_pct": 8.14,
-        "source": "watchlist_snapshot"
-      },
-      {
         "symbol": "SNOW",
-        "price": 283.95,
+        "price": 284.35,
         "prev_close": 264.59,
-        "gap_pct": 7.32,
+        "gap_pct": 7.47,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "ORCL",
-        "price": 103.1,
-        "prev_close": 97.16,
-        "gap_pct": 6.11,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "MRVL",
-        "price": 156.59,
-        "prev_close": 149.06,
-        "gap_pct": 5.05,
+        "symbol": "NIO",
+        "price": 2.83,
+        "prev_close": 2.64,
+        "gap_pct": 7.39,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "LCID",
-        "price": 2.83,
+        "price": 2.79,
         "prev_close": 2.97,
-        "gap_pct": -4.88,
+        "gap_pct": -6.06,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "MU",
-        "price": 791.91,
-        "prev_close": 756.7,
-        "gap_pct": 4.65,
+        "symbol": "ORCL",
+        "price": 102.5,
+        "prev_close": 97.16,
+        "gap_pct": 5.5,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "MRVL",
+        "price": 155.89,
+        "prev_close": 149.06,
+        "gap_pct": 4.58,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "BA",
+        "price": 152.61,
+        "prev_close": 159.87,
+        "gap_pct": -4.54,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ESYN",
-        "price": 3.68,
+        "price": 3.32,
         "prev_close": 0.92,
-        "gap_pct": 300.01,
+        "gap_pct": 260.87,
         "source": "alpaca_movers"
       },
       {
         "symbol": "YAAS",
-        "price": 4.63,
+        "price": 5.45,
         "prev_close": 1.65,
-        "gap_pct": 180.61,
+        "gap_pct": 230.3,
         "source": "alpaca_movers"
       },
       {
         "symbol": "MSAI",
-        "price": 3.65,
+        "price": 3.71,
         "prev_close": 2.27,
-        "gap_pct": 60.8,
+        "gap_pct": 63.44,
         "source": "alpaca_movers"
       },
       {
@@ -280,7 +280,7 @@
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-14T15:43:33.128702+00:00",
+    "last_scan_at": "2026-12-14T15:54:21.197734+00:00",
     "telegram_sent_date": "2026-12-14"
   },
   "spy_start_price": 767.64,
