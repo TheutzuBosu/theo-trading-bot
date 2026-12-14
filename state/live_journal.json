@@ -41,7 +41,7 @@
       "initial_risk_dollars": 0.2158,
       "equity_at_entry": 515.44,
       "partial_done": true,
-      "last_price": 157.38,
+      "last_price": 157.32,
       "entry_reason": "Marvell înregistrează o scădere de aproape 8% pe fondul unor știri mixte din piață, dar apărarea acordului și sinergiile legate de cererea AI oferă o oportunitate atractivă de cumpărare în retestarea suportului. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MRVL LONG -> BUY MRVL (miză ~14.40$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 9.0,
@@ -81,7 +81,7 @@
       "initial_risk_dollars": 0.2163,
       "equity_at_entry": 513.9,
       "partial_done": false,
-      "last_price": 102.64,
+      "last_price": 102.8,
       "entry_reason": "ORCL înregistrează o creștere puternică de +5.52%, susținută de știri pozitive privind integrarea hardware-ului său în centrele de date AWS, Azure și Google. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: ORCL LONG -> BUY ORCL (miză ~14.40$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 9.0,
@@ -121,7 +121,7 @@
       "initial_risk_dollars": 0.2883,
       "equity_at_entry": 514.0,
       "partial_done": false,
-      "last_price": 798.09,
+      "last_price": 801.61,
       "entry_reason": "Micron (MU) înregistrează o creștere puternică de +5.55% susținută de ghidajul financiar excelent de 61.5 miliarde $ la un P/E forward atractiv de 3x, depășind presiunile recente din sectorul AI. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: MU LONG -> BUY MU (miză ~19.22$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 20.0,
