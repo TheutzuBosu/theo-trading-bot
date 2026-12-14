@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 511.62,
-  "total_pnl": 11.62,
+  "equity": 511.6,
+  "total_pnl": 11.6,
   "total_pnl_pct": 2.32,
-  "today_pnl": -1.62,
+  "today_pnl": -1.64,
   "today_pnl_pct": -0.32,
   "current_drawdown_pct": -1.16,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-14T13:54:46.755462-05:00",
+  "updated_at": "2026-12-14T13:55:11.959254-05:00",
   "positions": [
     {
       "symbol": "MRVL",
@@ -30,11 +30,11 @@
       "entry_time": "2026-12-14T13:13:01.215165-05:00",
       "qty": 0.476,
       "entry_price": 15.738,
-      "current_price": 16.24,
+      "current_price": 16.205,
       "stop": 15.5,
       "initial_stop": 15.5,
-      "unrealized_pnl": 0.24,
-      "unrealized_r": 2.11,
+      "unrealized_pnl": 0.22,
+      "unrealized_r": 1.96,
       "entry_reason": "Riot Platforms a primit o inițiere de acoperire din partea Keybanc cu rating 'Overweight' și un preț țintă de 33$, oferind un catalizator fundamental puternic pentru o recuperare intraday după scăderea curentă. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: RIOT LONG -> BUY RIOT (miză ~7.50$, R:R 1:3.5)"
     },
     {
@@ -43,7 +43,7 @@
       "entry_time": "2026-12-14T13:33:53.827712-05:00",
       "qty": 0.0274,
       "entry_price": 364.56,
-      "current_price": 366.24,
+      "current_price": 366.2495,
       "stop": 359.09,
       "initial_stop": 359.09,
       "unrealized_pnl": 0.05,
@@ -92,37 +92,37 @@
         "direction": "short",
         "price": 4.38,
         "prev_close": 4.65,
-        "gap_pct": -5.81,
-        "change_pct": -5.81,
-        "stake_dollars": 20.0,
-        "rr_ratio": 3.5,
+        "gap_pct": -5.7,
+        "change_pct": -5.7,
+        "stake_dollars": 15.0,
+        "rr_ratio": 4.0,
         "stop_pct": 0.015,
-        "target_pct": 0.0525,
+        "target_pct": 0.06,
         "stop_price": 4.45,
-        "target_price": 4.15,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
+        "target_price": 4.12,
+        "expected_profit_dollars": 0.9,
+        "max_loss_dollars": 0.22,
         "headlines": [
           "Keybanc Initiates Coverage On MARA Holdings with Underweight Rating, Announces Price Target of $3"
         ],
-        "reason_ro": "MARA a primit un rating Underweight și un preț țintă de 3$ de la Keybanc, catalizator negativ puternic ce susține continuarea trendului descendent intraday de -5.81%. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "Keybanc a inițiat acoperirea MARA Holdings cu un rating Underweight și un preț țintă de 3$, justificând o poziție scurtă în direcția tendinței de scădere actuale (-5.70%). Intrare SHORT cu miză 15 $, Risc:Reward 1:4.0 (risc -0.22 $ / țintă profit +0.90 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-14T18:45:08.159362+00:00"
+        "evaluated_at": "2026-12-14T18:55:33.018529+00:00"
       },
       {
         "action": "enter",
         "symbol": "TSLA",
         "direction": "long",
-        "price": 367.35,
+        "price": 366.22,
         "prev_close": 349.1,
-        "gap_pct": 5.23,
-        "change_pct": 5.23,
+        "gap_pct": 4.9,
+        "change_pct": 4.9,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 361.84,
-        "target_price": 386.64,
+        "stop_price": 360.73,
+        "target_price": 385.45,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -130,9 +130,9 @@
           "Teslas Carry About 80 Million Cameras. Who Gets To See The Footage?",
           "Musk: “Access Your Grok Bots From Your Tesla!” The Merger Is Dead. So What Does Tesla Get Out of It?"
         ],
-        "reason_ro": "Tesla înregistrează o creștere puternică de peste 5% susținută de catalizatori fundamentali majori: extinderea abonamentului FSD în China și infrastructura dedicată pentru Robotaxi. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "Tesla înregistrează o creștere solidă de aproape 5% susținută de catalizatori fundamentali puternici: extinderea abonamentelor FSD în China și infrastructura dedicată pentru Robotaxi. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-14T18:45:17.089593+00:00"
+        "evaluated_at": "2026-12-14T18:55:44.639538+00:00"
       }
     ],
     "top_movers": [
@@ -145,44 +145,44 @@
       },
       {
         "symbol": "SNOW",
-        "price": 281.18,
+        "price": 280.87,
         "prev_close": 264.59,
-        "gap_pct": 6.27,
+        "gap_pct": 6.15,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "NIO",
+        "price": 2.79,
+        "prev_close": 2.64,
+        "gap_pct": 5.87,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "MARA",
         "price": 4.38,
         "prev_close": 4.65,
-        "gap_pct": -5.81,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "TSLA",
-        "price": 367.35,
-        "prev_close": 349.1,
-        "gap_pct": 5.23,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "NIO",
-        "price": 2.77,
-        "prev_close": 2.64,
-        "gap_pct": 5.11,
+        "gap_pct": -5.7,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "RDW",
-        "price": 6.38,
+        "price": 6.34,
         "prev_close": 6.69,
-        "gap_pct": -4.56,
+        "gap_pct": -5.23,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "TSLA",
+        "price": 366.22,
+        "prev_close": 349.1,
+        "gap_pct": 4.9,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ESYN",
-        "price": 3.69,
+        "price": 3.57,
         "prev_close": 0.92,
-        "gap_pct": 300.6,
+        "gap_pct": 288.04,
         "source": "alpaca_movers"
       },
       {
@@ -194,20 +194,20 @@
       },
       {
         "symbol": "YAAS",
-        "price": 3.0,
+        "price": 2.99,
         "prev_close": 1.65,
-        "gap_pct": 81.82,
+        "gap_pct": 81.22,
         "source": "alpaca_movers"
       },
       {
         "symbol": "MSAI",
-        "price": 3.56,
+        "price": 3.78,
         "prev_close": 2.27,
-        "gap_pct": 56.83,
+        "gap_pct": 66.52,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-14T18:44:46.830909+00:00",
+    "last_scan_at": "2026-12-14T18:55:11.959258+00:00",
     "telegram_sent_date": "2026-12-14"
   },
   "spy_start_price": 767.64,
