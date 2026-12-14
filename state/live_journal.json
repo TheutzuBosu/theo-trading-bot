@@ -45,7 +45,7 @@
       "initial_risk_dollars": 0.2158,
       "equity_at_entry": 515.44,
       "partial_done": true,
-      "last_price": 150.62,
+      "last_price": 151.285,
       "entry_reason": "Marvell înregistrează o scădere de aproape 8% pe fondul unor știri mixte din piață, dar apărarea acordului și sinergiile legate de cererea AI oferă o oportunitate atractivă de cumpărare în retestarea suportului. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MRVL LONG -> BUY MRVL (miză ~14.40$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 9.0,
@@ -85,7 +85,7 @@
       "initial_risk_dollars": 0.8366,
       "equity_at_entry": 512.1,
       "partial_done": false,
-      "last_price": 64.23,
+      "last_price": 64.275,
       "entry_reason": "D1b short: Close=699.98, band=700.02, VWAP=707.29, tp0=692.28 · D31: SPY SHORT -> BUY SDS (2x) · AI p=0.60 · mult_oră=1.00",
       "features": {
         "minute_of_day": 179.0,
