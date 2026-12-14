@@ -26,197 +26,114 @@
     }
   ],
   "premarket": {
-    "updated_at": "2026-12-07T14:30:15.113234+00:00",
-    "risk_regime": "NORMAL",
+    "updated_at": "2026-12-14T13:44:02.162386+00:00",
+    "risk_regime": "ATENȚIE (Mișcare Pre-Market / Raportări financiare)",
     "quotes": {
       "SPY": {
-        "price": 724.88,
-        "prev_close": 728.16,
-        "gap_pct": -0.45
+        "price": 705.85,
+        "prev_close": 705.35,
+        "gap_pct": 0.07
       },
       "QQQ": {
-        "price": 654.91,
-        "prev_close": 654.57,
-        "gap_pct": 0.05
+        "price": 641.28,
+        "prev_close": 640.19,
+        "gap_pct": 0.17
       }
     },
-    "explanation_ro": "Piața deschide mixt, cu SPY în ușor gap negativ din cauza tensiunilor geopolitice și a creșterii prețului petrolului, în timp ce QQQ rămâne stabil susținut de vestea pozitivă de la Eli Lilly privind noul medicament pentru obezitate. Raportările companiilor meme precum GME și cele imobiliare ca TOL vor domina sentimentul de azi, favorizând o prudență inițială cu o ușoară tendință short pe SPY și oportunități selective long pe QQQ.",
+    "explanation_ro": "Piața deschide în ușoară creștere (SPY +0.07%, QQQ +0.17%), susținută de un sentiment stabil, în timp ce investitorii urmăresc summitul G20 organizat de Trump în Florida și tensiunile geopolitice din Orientul Mijlociu. Deși nu există date macroeconomice majore în această dimineață, atenția rămâne îndreptată spre raportarea financiară a celor de la ORCL programată pentru după închiderea ședinței. Având în vedere indicii aflați la maxime și lipsa unor știri negative majore, direcția favorizată la deschidere este ușor Long, cu o atitudine de prudență.",
     "headlines": [
-      "Bodies of foreigners killed in Barrick mine attack in Pakistan flown to Karachi - Reuters",
-      "Oil rises as tanker attacks add to supply concerns - Reuters",
-      "Accenture fires Americas CEO over undisclosed employee relationship - Reuters",
-      "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
-      "Anthropic CEO says US should only pause AI development if China does too - Reuters",
-      "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says"
+      "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
+      "Trump gathers world leaders in south Florida for G20 summit - Reuters",
+      "Nominate a company for CNBC's 15th annual Disruptor 50 list",
+      "Yemen's Houthis say Saudi strike on Hodeidah hospital kills seven people - Reuters",
+      "EU adopts sanctions against Iran over French supermarket cyber attack - Reuters",
+      "Rio Tinto bets $4 billion on copper growth despite AI jitters"
     ],
     "earnings_today": [
       {
-        "symbol": "CAL",
-        "hour": "",
-        "eps_estimate": 0.6397,
-        "eps_actual": null,
-        "revenue_estimate": 809110323,
-        "revenue_actual": null
-      },
-      {
-        "symbol": "DBI",
-        "hour": "",
-        "eps_estimate": 0.2475,
-        "eps_actual": null,
-        "revenue_estimate": 768226200,
-        "revenue_actual": null
-      },
-      {
-        "symbol": "GME",
-        "hour": "",
-        "eps_estimate": 0.298,
-        "eps_actual": null,
-        "revenue_estimate": 779332836,
-        "revenue_actual": null
-      },
-      {
-        "symbol": "MOMO",
-        "hour": "bmo",
-        "eps_estimate": 1.3668,
-        "eps_actual": 1.8660040000000002,
-        "revenue_estimate": 2488232543,
-        "revenue_actual": 2396149065
-      },
-      {
-        "symbol": "TOL",
+        "symbol": "ORCL",
         "hour": "amc",
-        "eps_estimate": 4.9526,
+        "eps_estimate": 1.9322,
         "eps_actual": null,
-        "revenue_estimate": 3550402904,
+        "revenue_estimate": 21741804991,
         "revenue_actual": null
       }
     ],
-    "opportunities": [
-      {
-        "action": "enter",
-        "symbol": "TSLA",
-        "direction": "short",
-        "price": 366.71,
-        "prev_close": 410.61,
-        "gap_pct": -10.69,
-        "change_pct": -10.69,
-        "stake_dollars": 20.0,
-        "rr_ratio": 4.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0675,
-        "stop_price": 372.21,
-        "target_price": 341.96,
-        "expected_profit_dollars": 1.35,
-        "max_loss_dollars": 0.3,
-        "headlines": [
-          "Tesla, GM Supplier LG Energy Hits Reset After Cyberattack Halts Production",
-          "Here's what Elon Musk thinks of bitcoin's long-term future after sell-off",
-          "Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10% on SpaceX Merger Fallout"
-        ],
-        "reason_ro": "TSLA scade puternic cu peste 10% pe fondul știrilor negative legate de un posibil fuziune cu SpaceX și întreruperea producției la furnizorul LG Energy, oferind un trend intraday descendent foarte clar pentru o poziție de scurtă durată. Intrare SHORT cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-07T19:07:23.156207+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "CRWD",
-        "direction": "short",
-        "price": 247.29,
-        "prev_close": 267.36,
-        "gap_pct": -7.51,
-        "change_pct": -7.51,
-        "stake_dollars": 15.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 251.0,
-        "target_price": 234.31,
-        "expected_profit_dollars": 0.79,
-        "max_loss_dollars": 0.22,
-        "headlines": [
-          "CRWD Stock Gets Price Target Hikes As Wall Street Turns Bullish On Shift To Post-Quantum Encryption, Zscaler Integration",
-          "CrowdStrike Holdings (CRWD) Positioned to Secure Expanding Enterprise AI Agent Ecosystem",
-          "Are You Looking for a Top Momentum Pick? Why CrowdStrike Holdings (CRWD) is a Great Choice"
-        ],
-        "reason_ro": "CRWD înregistrează o scădere puternică de -7,51% pe fondul unor întrebări legate de bugetul pentru criptare în sectorul de securitate cibernetică, în timp ce Wall Street rămâne optimist pe termen lung. Dinamica intraday indică presiune la vânzare pe un trend descendent clar, oferind o oportunitate de short. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-07T19:07:28.958781+00:00"
-      }
-    ],
+    "opportunities": [],
     "top_movers": [
       {
-        "symbol": "LCID",
-        "price": 2.36,
-        "prev_close": 2.77,
-        "gap_pct": -14.65,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "TSLA",
-        "price": 366.71,
-        "prev_close": 410.61,
-        "gap_pct": -10.69,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "CRWD",
-        "price": 247.29,
-        "prev_close": 267.36,
-        "gap_pct": -7.51,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "MU",
-        "price": 674.25,
-        "prev_close": 727.43,
-        "gap_pct": -7.31,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "COIN",
-        "price": 97.97,
-        "prev_close": 91.32,
-        "gap_pct": 7.29,
-        "source": "watchlist_snapshot"
-      },
-      {
         "symbol": "MARA",
-        "price": 4.71,
+        "price": 4.55,
         "prev_close": 5.07,
-        "gap_pct": -7.2,
+        "gap_pct": -10.26,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "AGXI",
-        "price": 134.65,
-        "prev_close": 21.2,
-        "gap_pct": 535.14,
+        "symbol": "SHOP",
+        "price": 161.23,
+        "prev_close": 146.25,
+        "gap_pct": 10.24,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "NIO",
+        "price": 2.73,
+        "prev_close": 2.49,
+        "gap_pct": 9.64,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "RIVN",
+        "price": 12.0,
+        "prev_close": 11.02,
+        "gap_pct": 8.94,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "AVGO",
+        "price": 349.31,
+        "prev_close": 322.67,
+        "gap_pct": 8.26,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "RIOT",
+        "price": 16.45,
+        "prev_close": 17.8,
+        "gap_pct": -7.56,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "CABO",
+        "price": 3.95,
+        "prev_close": 1.47,
+        "gap_pct": 168.71,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "JLHL",
-        "price": 9.23,
-        "prev_close": 4.23,
-        "gap_pct": 118.36,
+        "symbol": "LITZ",
+        "price": 4.53,
+        "prev_close": 32.15,
+        "gap_pct": -85.91,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "ELRY",
-        "price": 7.65,
-        "prev_close": 3.9,
-        "gap_pct": 96.15,
+        "symbol": "ZSQR",
+        "price": 3.0,
+        "prev_close": 1.67,
+        "gap_pct": 79.64,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "TWG",
-        "price": 2.79,
-        "prev_close": 1.7,
-        "gap_pct": 64.12,
+        "symbol": "TANH",
+        "price": 45.3,
+        "prev_close": 28.23,
+        "gap_pct": 60.47,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-07T19:07:08.409100+00:00",
-    "telegram_sent_date": "2026-12-07"
+    "last_scan_at": "2026-12-14T13:43:26.536980+00:00",
+    "telegram_sent_date": "2026-12-14"
   },
   "spy_start_price": 767.64,
   "weekend_briefing": {
