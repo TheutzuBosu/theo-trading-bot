@@ -14,7 +14,8 @@
     "SPY|2026-12-04T10:57:00-05:00|short",
     "SPY|2026-12-04T13:15:00-05:00|short",
     "SPY|2026-12-07T11:43:00-05:00|short",
-    "SPY|2026-12-07T12:29:00-05:00|short"
+    "SPY|2026-12-07T12:29:00-05:00|short",
+    "SPY|2026-12-14T10:11:00-05:00|long"
   ],
   "open_trades": {
     "MRVL": {
@@ -42,7 +43,7 @@
       "initial_risk_dollars": 0.2158,
       "equity_at_entry": 515.44,
       "partial_done": true,
-      "last_price": 157.47,
+      "last_price": 157.33,
       "entry_reason": "Marvell înregistrează o scădere de aproape 8% pe fondul unor știri mixte din piață, dar apărarea acordului și sinergiile legate de cererea AI oferă o oportunitate atractivă de cumpărare în retestarea suportului. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MRVL LONG -> BUY MRVL (miză ~14.40$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 9.0,
@@ -82,7 +83,7 @@
       "initial_risk_dollars": 0.2163,
       "equity_at_entry": 513.9,
       "partial_done": false,
-      "last_price": 103.03,
+      "last_price": 102.985,
       "entry_reason": "ORCL înregistrează o creștere puternică de +5.52%, susținută de știri pozitive privind integrarea hardware-ului său în centrele de date AWS, Azure și Google. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: ORCL LONG -> BUY ORCL (miză ~14.40$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 9.0,
@@ -122,7 +123,7 @@
       "initial_risk_dollars": 0.2883,
       "equity_at_entry": 514.0,
       "partial_done": false,
-      "last_price": 798.91,
+      "last_price": 797.9,
       "entry_reason": "Micron (MU) înregistrează o creștere puternică de +5.55% susținută de ghidajul financiar excelent de 61.5 miliarde $ la un P/E forward atractiv de 3x, depășind presiunile recente din sectorul AI. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: MU LONG -> BUY MU (miză ~19.22$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 20.0,
@@ -162,7 +163,7 @@
       "initial_risk_dollars": 0.6545,
       "equity_at_entry": 513.85,
       "partial_done": false,
-      "last_price": 70.76,
+      "last_price": 70.735,
       "entry_reason": "D1b long: Close=648.17, band=646.07, VWAP=647.81, tp0=655.30 · D31: QQQ LONG -> BUY QLD (2x) · AI p=0.60 · mult_oră=1.00",
       "features": {
         "minute_of_day": 41.0,
@@ -175,6 +176,46 @@
         "vol_ratio_14d": 0.6062825880948306,
         "day_of_week": 0.0,
         "cost_to_risk": 0.0027890624363196355
+      }
+    },
+    "SSO": {
+      "trade_id": "theo-SSO-L-202612141011",
+      "signal_symbol": "SPY",
+      "signal_direction": "long",
+      "exec_symbol": "SSO",
+      "exec_direction": "long",
+      "leverage": 2,
+      "signal_time": "2026-12-14T10:11:00-05:00",
+      "entry_time": "2026-12-14T10:17:36.934500-05:00",
+      "entry_price": 58.82,
+      "qty": 3.5471,
+      "qty0": 3.5471,
+      "signal_entry_price": 710.31,
+      "signal_stop": 709.9350999370876,
+      "signal_initial_stop": 709.9350999370876,
+      "signal_target": 718.0829699999999,
+      "signal_stop_after_target": 709.9350999370876,
+      "exec_stop": 58.71,
+      "exec_initial_stop": 58.71,
+      "exec_target": 60.06,
+      "stop_order_id": "f564f952-f4da-4eb5-8a67-1eb7b936f846",
+      "stop_seq": 0,
+      "initial_risk_dollars": 0.3902,
+      "equity_at_entry": 513.76,
+      "partial_done": false,
+      "last_price": 58.82,
+      "entry_reason": "D1b long: Close=710.27, band=709.51, VWAP=709.94, tp0=718.08 · D31: SPY LONG -> BUY SSO (2x) · AI p=0.60 · mult_oră=1.00",
+      "features": {
+        "minute_of_day": 41.0,
+        "dist_from_band_bps": 12.378015091554229,
+        "dist_from_vwap_bps": 4.717333499106857,
+        "rv_30m": 0.0005477972747317971,
+        "sigma_14d": 0.01691325651280239,
+        "overnight_gap_bps": 32.32437796838461,
+        "ret_since_open_bps": 37.3076325198185,
+        "vol_ratio_14d": 0.7638088915910811,
+        "day_of_week": 0.0,
+        "cost_to_risk": 0.004493549492039815
       }
     }
   },
