@@ -26,7 +26,7 @@
     }
   ],
   "premarket": {
-    "updated_at": "2026-12-14T13:44:02.162386+00:00",
+    "updated_at": "2026-12-14T14:29:37.939503+00:00",
     "risk_regime": "ATENȚIE (Mișcare Pre-Market / Raportări financiare)",
     "quotes": {
       "SPY": {
@@ -40,14 +40,14 @@
         "gap_pct": 0.17
       }
     },
-    "explanation_ro": "Piața deschide în ușoară creștere (SPY +0.07%, QQQ +0.17%), susținută de un sentiment stabil, în timp ce investitorii urmăresc summitul G20 organizat de Trump în Florida și tensiunile geopolitice din Orientul Mijlociu. Deși nu există date macroeconomice majore în această dimineață, atenția rămâne îndreptată spre raportarea financiară a celor de la ORCL programată pentru după închiderea ședinței. Având în vedere indicii aflați la maxime și lipsa unor știri negative majore, direcția favorizată la deschidere este ușor Long, cu o atitudine de prudență.",
+    "explanation_ro": "În Pre-Market, piața SUA este în creștere ușoară: SPY la 705.85 $ (+0.07%) și QQQ la 641.28 $ (+0.17%). Raportări financiare urmărite azi: ORCL (după închidere). La 16:30 (09:30 ET) botul măsoară banda de zgomot și VWAP-ul, iar de la 17:12 (10:12 ET) execută automat pe direcția spargerii (Long sau Short cu levier 2x).",
     "headlines": [
+      "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+      "We're selling more shares of a big 2026 winner to protect profits",
+      "Israel's new government launches inquiry into October 7 security lapses - Reuters",
+      "Pro-Hezbollah protesters block roads near Lebanon's central bank as rallies spread - Reuters",
       "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
-      "Trump gathers world leaders in south Florida for G20 summit - Reuters",
-      "Nominate a company for CNBC's 15th annual Disruptor 50 list",
-      "Yemen's Houthis say Saudi strike on Hodeidah hospital kills seven people - Reuters",
-      "EU adopts sanctions against Iran over French supermarket cyber attack - Reuters",
-      "Rio Tinto bets $4 billion on copper growth despite AI jitters"
+      "Trump gathers world leaders in south Florida for G20 summit - Reuters"
     ],
     "earnings_today": [
       {
@@ -59,13 +59,37 @@
         "revenue_actual": null
       }
     ],
-    "opportunities": [],
+    "opportunities": [
+      {
+        "action": "enter",
+        "symbol": "MARA",
+        "direction": "short",
+        "price": 4.53,
+        "prev_close": 5.07,
+        "gap_pct": -10.65,
+        "change_pct": -10.65,
+        "stake_dollars": 15.0,
+        "rr_ratio": 4.0,
+        "stop_pct": 0.02,
+        "target_pct": 0.08,
+        "stop_price": 4.62,
+        "target_price": 4.17,
+        "expected_profit_dollars": 1.2,
+        "max_loss_dollars": 0.3,
+        "headlines": [
+          "Keybanc Initiates Coverage On MARA Holdings with Underweight Rating, Announces Price Target of $3"
+        ],
+        "reason_ro": "Keybanc a inițiat acoperirea pentru MARA Holdings cu un rating Underweight și un preț țintă de 3$, generând presiune puternică la vânzare și un gap bearish de peste 10%. Intrare SHORT cu miză 15 $, Risc:Reward 1:4.0 (risc -0.30 $ / țintă profit +1.20 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-14T14:29:05.046860+00:00"
+      }
+    ],
     "top_movers": [
       {
         "symbol": "MARA",
-        "price": 4.55,
+        "price": 4.53,
         "prev_close": 5.07,
-        "gap_pct": -10.26,
+        "gap_pct": -10.65,
         "source": "watchlist_snapshot"
       },
       {
@@ -76,31 +100,31 @@
         "source": "watchlist_snapshot"
       },
       {
+        "symbol": "AVGO",
+        "price": 353.29,
+        "prev_close": 322.67,
+        "gap_pct": 9.49,
+        "source": "watchlist_snapshot"
+      },
+      {
         "symbol": "NIO",
-        "price": 2.73,
+        "price": 2.72,
         "prev_close": 2.49,
-        "gap_pct": 9.64,
+        "gap_pct": 9.24,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "RIVN",
-        "price": 12.0,
+        "price": 12.02,
         "prev_close": 11.02,
-        "gap_pct": 8.94,
+        "gap_pct": 9.12,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "AVGO",
-        "price": 349.31,
-        "prev_close": 322.67,
-        "gap_pct": 8.26,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "RIOT",
-        "price": 16.45,
-        "prev_close": 17.8,
-        "gap_pct": -7.56,
+        "symbol": "MU",
+        "price": 768.0,
+        "prev_close": 709.96,
+        "gap_pct": 8.18,
         "source": "watchlist_snapshot"
       },
       {
@@ -132,7 +156,7 @@
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-14T13:43:26.536980+00:00",
+    "last_scan_at": "2026-12-14T14:29:03.155372+00:00",
     "telegram_sent_date": "2026-12-14"
   },
   "spy_start_price": 767.64,
