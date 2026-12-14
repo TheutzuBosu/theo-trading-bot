@@ -1,26 +1,9 @@
 {
   "processed_signals": [
-    "MOVER|COIN|2026-12-07|long",
-    "MOVER|MRVL|2026-12-07|long",
-    "MOVER|MU|2026-12-14|long",
-    "MOVER|NVDA|2026-12-07|short",
-    "MOVER|ORCL|2026-12-14|long",
-    "MOVER|RBLX|2026-12-07|long",
-    "MOVER|RIOT|2026-12-14|long",
-    "MOVER|SHOP|2026-12-07|long",
-    "MOVER|SNOW|2026-12-14|long",
-    "MOVER|TSLA|2026-12-07|short",
-    "MOVER|TSLA|2026-12-14|long",
-    "QQQ|2026-12-04T10:11:00-05:00|short",
     "QQQ|2026-12-14T10:11:00-05:00|long",
-    "SPY|2026-12-04T10:11:00-05:00|short",
-    "SPY|2026-12-04T10:57:00-05:00|short",
-    "SPY|2026-12-04T13:15:00-05:00|short",
-    "SPY|2026-12-07T11:43:00-05:00|short",
-    "SPY|2026-12-07T12:29:00-05:00|short",
     "SPY|2026-12-14T10:11:00-05:00|long",
     "SPY|2026-12-14T12:29:00-05:00|short"
   ],
   "open_trades": {},
-  "last_eod_date": "2026-12-04"
+  "last_eod_date": "2026-12-14"
 }
