@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 511.53,
-  "total_pnl": 11.53,
+  "equity": 511.54,
+  "total_pnl": 11.54,
   "total_pnl_pct": 2.31,
-  "today_pnl": -1.71,
+  "today_pnl": -1.7,
   "today_pnl_pct": -0.33,
   "current_drawdown_pct": -1.17,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-14T14:26:07.330329-05:00",
+  "updated_at": "2026-12-14T14:26:43.510531-05:00",
   "positions": [
     {
       "symbol": "MRVL",
@@ -17,7 +17,7 @@
       "entry_time": "2026-12-07T09:39:28.362256-05:00",
       "qty": 0.051,
       "entry_price": 141.136,
-      "current_price": 152.695,
+      "current_price": 152.67,
       "stop": 142.19,
       "initial_stop": 139.02,
       "unrealized_pnl": 0.59,
@@ -30,11 +30,11 @@
       "entry_time": "2026-12-14T13:13:01.215165-05:00",
       "qty": 0.476,
       "entry_price": 15.738,
-      "current_price": 16.255,
+      "current_price": 16.265,
       "stop": 15.5,
       "initial_stop": 15.5,
       "unrealized_pnl": 0.25,
-      "unrealized_r": 2.17,
+      "unrealized_r": 2.21,
       "entry_reason": "Riot Platforms a primit o inițiere de acoperire din partea Keybanc cu rating 'Overweight' și un preț țintă de 33$, oferind un catalizator fundamental puternic pentru o recuperare intraday după scăderea curentă. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: RIOT LONG -> BUY RIOT (miză ~7.50$, R:R 1:3.5)"
     },
     {
@@ -43,7 +43,7 @@
       "entry_time": "2026-12-14T13:33:53.827712-05:00",
       "qty": 0.0274,
       "entry_price": 364.56,
-      "current_price": 364.6,
+      "current_price": 364.615,
       "stop": 359.09,
       "initial_stop": 359.09,
       "unrealized_pnl": 0.0,
@@ -90,124 +90,147 @@
         "action": "enter",
         "symbol": "MARA",
         "direction": "short",
-        "price": 4.38,
+        "price": 4.34,
         "prev_close": 4.65,
-        "gap_pct": -5.7,
-        "change_pct": -5.7,
+        "gap_pct": -6.67,
+        "change_pct": -6.67,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 4.45,
-        "target_price": 4.15,
+        "stop_price": 4.41,
+        "target_price": 4.11,
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
         "headlines": [
           "Keybanc Initiates Coverage On MARA Holdings with Underweight Rating, Announces Price Target of $3"
         ],
-        "reason_ro": "MARA Holdings a primit un rating Underweight și un preț țintă de 3$ de la Keybanc, declanșând o scădere intraday de -5.70% pe un catalizator fundamental negativ clar. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "MARA Holdings a primit un rating Underweight și un preț țintă de 3$ din partea Keybanc, catalizator negativ puternic ce susține continuarea trendului descendent intraday de -6.67%. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-14T19:16:41.594979+00:00"
+        "evaluated_at": "2026-12-14T19:26:45.741064+00:00"
       },
       {
         "action": "enter",
-        "symbol": "NFLX",
-        "direction": "short",
-        "price": 59.09,
-        "prev_close": 61.89,
-        "gap_pct": -4.53,
-        "change_pct": -4.53,
+        "symbol": "NIO",
+        "direction": "long",
+        "price": 2.79,
+        "prev_close": 2.64,
+        "gap_pct": 5.49,
+        "change_pct": 5.49,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 59.98,
-        "target_price": 55.99,
+        "stop_price": 2.75,
+        "target_price": 2.94,
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
         "headlines": [
-          "NFLX Stock Eyes Worst Day In Over A Month On Jefferies Price Target Cut: Analyst Sees Trouble For Internet Companies",
-          "Netflix to Announce Fourth Quarter 2026 Financial Results",
-          "Netflix (NFLX) Could Be 25% Undervalued Following Its FIFA World Cup Rights Deal"
+          "Chinese EV stocks rise on hopes of more govt support"
         ],
-        "reason_ro": "Netflix înregistrează o scădere puternică de peste 4.5% în urma reducerii prețului țintă de către Jefferies și a îngrijorărilor legate de costul de 3.5 miliarde $ pentru drepturile FIFA World Cup, creând un momentum negativ clar pentru o poziție de scurtă durată. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "NIO crește cu 5.49% susținută de optimismul privind posibile noi măsuri de stimulare guvernamentală pentru producătorii chinezi de vehicule electrice. Deși tranzacționarea pe știri necesită prudență, impulsul intraday este puternic și justifică o poziție long moderată. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-14T19:17:14.253645+00:00"
+        "evaluated_at": "2026-12-14T19:27:17.345498+00:00"
+      },
+      {
+        "action": "enter",
+        "symbol": "TSLA",
+        "direction": "long",
+        "price": 364.5,
+        "prev_close": 349.1,
+        "gap_pct": 4.41,
+        "change_pct": 4.41,
+        "stake_dollars": 20.0,
+        "rr_ratio": 3.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0525,
+        "stop_price": 359.03,
+        "target_price": 383.64,
+        "expected_profit_dollars": 1.05,
+        "max_loss_dollars": 0.3,
+        "headlines": [
+          "Tesla Stocks Jump 4.44% as China Appears on Its FSD Subscription List",
+          "Teslas Carry About 80 Million Cameras. Who Gets To See The Footage?",
+          "Musk: “Access Your Grok Bots From Your Tesla!” The Merger Is Dead. So What Does Tesla Get Out of It?"
+        ],
+        "reason_ro": "TSLA înregistrează o creștere puternică susținută de știri majore privind introducerea abonamentului FSD în China și stațiile dedicate pentru Robotaxi. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-14T19:27:29.673093+00:00"
       }
     ],
     "top_movers": [
       {
+        "symbol": "MARA",
+        "price": 4.34,
+        "prev_close": 4.65,
+        "gap_pct": -6.67,
+        "source": "watchlist_snapshot"
+      },
+      {
         "symbol": "LCID",
-        "price": 2.79,
+        "price": 2.78,
         "prev_close": 2.97,
-        "gap_pct": -6.06,
+        "gap_pct": -6.4,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "RDW",
+        "price": 6.29,
+        "prev_close": 6.69,
+        "gap_pct": -5.98,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "SNOW",
+        "price": 279.33,
+        "prev_close": 264.59,
+        "gap_pct": 5.57,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "NIO",
         "price": 2.79,
         "prev_close": 2.64,
-        "gap_pct": 5.87,
+        "gap_pct": 5.49,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "MARA",
-        "price": 4.38,
-        "prev_close": 4.65,
-        "gap_pct": -5.7,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "SNOW",
-        "price": 279.59,
-        "prev_close": 264.59,
-        "gap_pct": 5.67,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "RDW",
-        "price": 6.32,
-        "prev_close": 6.69,
-        "gap_pct": -5.53,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "NFLX",
-        "price": 59.09,
-        "prev_close": 61.89,
-        "gap_pct": -4.53,
+        "symbol": "TSLA",
+        "price": 364.5,
+        "prev_close": 349.1,
+        "gap_pct": 4.41,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ESYN",
-        "price": 3.56,
+        "price": 3.83,
         "prev_close": 0.92,
-        "gap_pct": 286.9,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "RPGL",
-        "price": 41.0,
-        "prev_close": 20.81,
-        "gap_pct": 97.02,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "MSAI",
-        "price": 4.0,
-        "prev_close": 2.27,
-        "gap_pct": 76.21,
+        "gap_pct": 315.76,
         "source": "alpaca_movers"
       },
       {
         "symbol": "YAAS",
-        "price": 2.82,
+        "price": 2.86,
         "prev_close": 1.65,
-        "gap_pct": 70.91,
+        "gap_pct": 73.19,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "MSAI",
+        "price": 3.86,
+        "prev_close": 2.27,
+        "gap_pct": 70.04,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "RPGL",
+        "price": 34.0,
+        "prev_close": 20.81,
+        "gap_pct": 63.38,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-14T19:16:13.925038+00:00",
+    "last_scan_at": "2026-12-14T19:26:43.510537+00:00",
     "telegram_sent_date": "2026-12-14"
   },
   "spy_start_price": 767.64,
