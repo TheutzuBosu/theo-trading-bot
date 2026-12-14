@@ -9,7 +9,7 @@
   "today_pnl_pct": -0.19,
   "current_drawdown_pct": -1.04,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-14T11:56:01.429405-05:00",
+  "updated_at": "2026-12-14T11:57:08.607814-05:00",
   "positions": [
     {
       "symbol": "MRVL",
@@ -17,7 +17,7 @@
       "entry_time": "2026-12-07T09:39:28.362256-05:00",
       "qty": 0.051,
       "entry_price": 141.136,
-      "current_price": 153.47,
+      "current_price": 153.4674,
       "stop": 142.19,
       "initial_stop": 139.02,
       "unrealized_pnl": 0.63,
