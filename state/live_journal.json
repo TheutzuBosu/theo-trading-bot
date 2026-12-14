@@ -47,7 +47,7 @@
       "initial_risk_dollars": 0.2158,
       "equity_at_entry": 515.44,
       "partial_done": true,
-      "last_price": 153.165,
+      "last_price": 153.1,
       "entry_reason": "Marvell înregistrează o scădere de aproape 8% pe fondul unor știri mixte din piață, dar apărarea acordului și sinergiile legate de cererea AI oferă o oportunitate atractivă de cumpărare în retestarea suportului. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MRVL LONG -> BUY MRVL (miză ~14.40$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 9.0,
@@ -87,7 +87,7 @@
       "initial_risk_dollars": 0.1133,
       "equity_at_entry": 511.27,
       "partial_done": false,
-      "last_price": 16.285,
+      "last_price": 16.28,
       "entry_reason": "Riot Platforms a primit o inițiere de acoperire din partea Keybanc cu rating 'Overweight' și un preț țintă de 33$, oferind un catalizator fundamental puternic pentru o recuperare intraday după scăderea curentă. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: RIOT LONG -> BUY RIOT (miză ~7.50$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 223.0,
@@ -127,7 +127,7 @@
       "initial_risk_dollars": 0.1499,
       "equity_at_entry": 511.5,
       "partial_done": false,
-      "last_price": 366.22,
+      "last_price": 366.15,
       "entry_reason": "TSLA înregistrează o creștere puternică susținută de catalizatori fundamentali majori, inclusiv avansul FSD în China și infrastructura dedicată pentru Robotaxi. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: TSLA LONG -> BUY TSLA (miză ~9.99$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 243.0,
