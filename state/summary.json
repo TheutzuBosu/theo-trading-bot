@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 512.32,
-  "total_pnl": 12.32,
+  "equity": 512.3,
+  "total_pnl": 12.3,
   "total_pnl_pct": 2.46,
-  "today_pnl": -0.92,
+  "today_pnl": -0.94,
   "today_pnl_pct": -0.18,
-  "current_drawdown_pct": -1.02,
+  "current_drawdown_pct": -1.03,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-14T11:36:47.966081-05:00",
+  "updated_at": "2026-12-14T11:37:57.031259-05:00",
   "positions": [
     {
       "symbol": "MRVL",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-07T09:39:28.362256-05:00",
       "qty": 0.051,
       "entry_price": 141.136,
-      "current_price": 155.065,
+      "current_price": 154.79,
       "stop": 142.19,
       "initial_stop": 139.02,
-      "unrealized_pnl": 0.71,
-      "unrealized_r": 3.29,
+      "unrealized_pnl": 0.7,
+      "unrealized_r": 3.23,
       "entry_reason": "Marvell înregistrează o scădere de aproape 8% pe fondul unor știri mixte din piață, dar apărarea acordului și sinergiile legate de cererea AI oferă o oportunitate atractivă de cumpărare în retestarea suportului. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MRVL LONG -> BUY MRVL (miză ~14.40$, R:R 1:3.5)"
     }
   ],
@@ -62,172 +62,101 @@
     "opportunities": [
       {
         "action": "enter",
-        "symbol": "NIO",
-        "direction": "long",
-        "price": 2.82,
-        "prev_close": 2.64,
-        "gap_pct": 6.82,
-        "change_pct": 6.82,
-        "stake_dollars": 15.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 2.78,
-        "target_price": 2.97,
-        "expected_profit_dollars": 0.79,
-        "max_loss_dollars": 0.22,
-        "headlines": [
-          "Chinese EV stocks rise on hopes of more govt support"
-        ],
-        "reason_ro": "Acțiunile NIO cresc cu 6.82% pe fondul optimismului generat de speranțele privind noi măsuri de stimulare guvernamentală pentru vehiculele electrice în China. Trecând de primele 15 minute, acțiunea arată un impuls intraday valid confirmat de preț. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-14T16:26:52.906541+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "SNOW",
-        "direction": "long",
-        "price": 280.27,
-        "prev_close": 264.59,
-        "gap_pct": 5.93,
-        "change_pct": 5.93,
-        "stake_dollars": 20.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 276.07,
-        "target_price": 294.98,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
-        "headlines": [
-          "Snowflake Stock and 2 AI Giants Facing a Stronger US Dollar"
-        ],
-        "reason_ro": "SNOW înregistrează o creștere solidă de aproape 6% pe un volum bun în timpul sesiunii principale, susținută de poziționarea sa puternică în sectorul AI, în ciuda provocărilor macroeconomice legate de dolarul puternic. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-14T16:27:00.735945+00:00"
-      },
-      {
-        "action": "enter",
         "symbol": "MARA",
         "direction": "short",
-        "price": 4.41,
+        "price": 4.36,
         "prev_close": 4.65,
-        "gap_pct": -5.27,
-        "change_pct": -5.27,
+        "gap_pct": -6.34,
+        "change_pct": -6.34,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 4.48,
-        "target_price": 4.18,
+        "stop_price": 4.43,
+        "target_price": 4.13,
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
         "headlines": [
           "Keybanc Initiates Coverage On MARA Holdings with Underweight Rating, Announces Price Target of $3"
         ],
-        "reason_ro": "Keybanc a inițiat acoperirea pentru MARA Holdings cu rating Underweight și un preț țintă de 3$, generând presiune puternică la vânzare și un gap bearish de -5.27%. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "MARA are un catalizator negativ puternic, primind o inițiere de acoperire de la Keybanc cu rating Underweight și un preț țintă de 3 $, ceea ce justifică o poziție de sell pe fondul presiunii de vânzare intraday. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-14T16:27:20.725431+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "ORCL",
-        "direction": "long",
-        "price": 101.61,
-        "prev_close": 97.16,
-        "gap_pct": 4.59,
-        "change_pct": 4.59,
-        "stake_dollars": 20.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 100.09,
-        "target_price": 106.94,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
-        "headlines": [
-          "Oracle On Deck: Stock Rallies Ahead Of Earnings",
-          "Oracle Moves Ahead of Earnings; Anthropic Shares Edge Lower | Stock Movers",
-          "Stock Market Today: Dow Up, Anthropic Reverses Higher; Telecom, Software Stocks Shine (Live Coverage)"
-        ],
-        "reason_ro": "ORCL înregistrează o creștere solidă de +4.59% susținută de raliul pre-earnings și interesul masiv pentru investițiile în AI. Fiind deja în timpul sesiunii principale și având un impuls puternic confirmat, mergem long cu gestionarea strictă a riscului. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-14T16:27:32.413095+00:00"
+        "evaluated_at": "2026-12-14T16:38:15.653259+00:00"
       }
     ],
     "top_movers": [
       {
-        "symbol": "NIO",
-        "price": 2.82,
-        "prev_close": 2.64,
-        "gap_pct": 6.82,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "SNOW",
-        "price": 280.27,
-        "prev_close": 264.59,
-        "gap_pct": 5.93,
-        "source": "watchlist_snapshot"
-      },
-      {
         "symbol": "LCID",
-        "price": 2.8,
+        "price": 2.74,
         "prev_close": 2.97,
-        "gap_pct": -5.72,
+        "gap_pct": -7.74,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "MARA",
-        "price": 4.41,
+        "price": 4.36,
         "prev_close": 4.65,
-        "gap_pct": -5.27,
+        "gap_pct": -6.34,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "NIO",
+        "price": 2.8,
+        "prev_close": 2.64,
+        "gap_pct": 6.06,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "RDW",
-        "price": 6.36,
+        "price": 6.3,
         "prev_close": 6.69,
-        "gap_pct": -5.01,
+        "gap_pct": -5.75,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "ORCL",
-        "price": 101.61,
-        "prev_close": 97.16,
-        "gap_pct": 4.59,
+        "symbol": "SNOW",
+        "price": 279.17,
+        "prev_close": 264.59,
+        "gap_pct": 5.51,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "TSLA",
+        "price": 364.19,
+        "prev_close": 349.1,
+        "gap_pct": 4.32,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ESYN",
-        "price": 3.56,
+        "price": 4.11,
         "prev_close": 0.92,
-        "gap_pct": 286.93,
+        "gap_pct": 346.74,
         "source": "alpaca_movers"
       },
       {
         "symbol": "YAAS",
-        "price": 5.12,
+        "price": 3.94,
         "prev_close": 1.65,
-        "gap_pct": 210.3,
+        "gap_pct": 138.79,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "GNLN",
+        "price": 2.0,
+        "prev_close": 1.15,
+        "gap_pct": 73.91,
         "source": "alpaca_movers"
       },
       {
         "symbol": "MSAI",
-        "price": 3.64,
+        "price": 3.69,
         "prev_close": 2.27,
-        "gap_pct": 60.35,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "LRCU",
-        "price": 7.3,
-        "prev_close": 14.04,
-        "gap_pct": -48.01,
+        "gap_pct": 62.78,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-14T16:26:48.980913+00:00",
+    "last_scan_at": "2026-12-14T16:37:57.031264+00:00",
     "telegram_sent_date": "2026-12-14"
   },
   "spy_start_price": 767.64,
