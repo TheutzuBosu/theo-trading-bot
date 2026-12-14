@@ -1,23 +1,23 @@
 {
-  "meta_samples": 27,
+  "meta_samples": 32,
   "meta_active": false,
-  "updated_at": "2026-12-04T15:30:40.484407-05:00",
-  "total_trades_analyzed": 157,
+  "updated_at": "2026-12-14T15:30:06.209678-05:00",
+  "total_trades_analyzed": 173,
   "hourly_multipliers": {
-    "09:00": 0.96,
-    "10:00": 1.0,
+    "09:00": 0.969,
+    "10:00": 0.932,
     "11:00": 1.0,
     "12:00": 1.0,
-    "13:00": 0.5,
+    "13:00": 0.734,
     "14:00": 1.0,
     "15:00": 1.0
   },
   "retrained_today": false,
   "last_lessons": [
-    "Botul a cumpărat inversul pieței (QID) pe baza unei semnale scurte greșite și a pierdut 0,47$, reținând că trebuie evitată intrarea împotriva tendinței principale.",
-    "Poziția long pe SDS a mers inițial în direcția bună (+0.83R), dar s-a întors sub stop (-0.77 $, -0.58R); pierderea a rămas sub control.",
-    "Botul a cumpărat ETF-ul invers SDS pe baza unui semnal de scădere, dar prețul a crescut temporar și a lovit *stop-loss*-ul, ducând la o pierdere mică de 0,47$, deși inițial avusese un profit potențial de 1,25R; pe viitor, trebuie să asigurăm profitul parțial (*take profit*) mai devreme când piața se mișcă favorabil.",
-    "Botul a cumpărat din greșeală un simbol greșit (NVD în loc de NVDA) și a închis rapid pe timp cu un profit minor de 0,18 $, învățând că trebuie să verifice corectitudinea simbolurilor înainte de execuție.",
-    "Am cumpărat SDS pe o scurtă scădere a pieței, dar, cum prețul n-a coborât suficient, am închis pe timp cu un profit mic de 1 dolar și reținem că trebuie să fim mai atenți la limitele de timp când piața ezită."
+    "Botul a cumpărat SNOW pe creşterea din AI, dar preţul a scăzut direct în stop-loss fără nicio ezitare pozitivă, aşa că reţinem să fim mai atenţi la volatilitatea intraday a acțiunilor tehnologice.",
+    "Botul a cumpărat inversul pieței (SDS) pe baza unui semnal de scădere, dar prețul a crescut și a lovit stop-loss-ul, generând o mică pierdere; reținem că pariurile contra tendinței principale cer prudență maximă.",
+    "Botul a închis prematur poziția pe MRVL din cauza limitei de timp înainte ca prețul să se miște, obținând totuși un profit mic de 1,1$ (5,11R) datorită unui risc inițial foarte controlat; reținem că trebuie să ajustăm timpii de ieșire pentru a lăsa tranzacțiile câștigătoare să se dezvolte.",
+    "Deși vestea bună de la Keybanc trebuia să urce acțiunea RIOT, botul a închis tranzacția pe timpul expirat cu un profit mic de 0,26$, reținând că momentele favorabile fundamentale au nevoie și de volum rapid pentru a nu bloca capitalul.",
+    "Tranzacția pe TSLA s-a încheiat aproape la zero din cauza expirării timpului alocat, reținând că lipsa volatilității imediate a anulat potențialul optimist al știrilor fundamentale."
   ]
 }
