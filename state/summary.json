@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 511.28,
-  "total_pnl": 11.28,
-  "total_pnl_pct": 2.26,
-  "today_pnl": -1.96,
+  "equity": 511.27,
+  "total_pnl": 11.27,
+  "total_pnl_pct": 2.25,
+  "today_pnl": -1.97,
   "today_pnl_pct": -0.38,
   "current_drawdown_pct": -1.22,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-14T12:39:59.636167-05:00",
+  "updated_at": "2026-12-14T12:41:14.816518-05:00",
   "positions": [
     {
       "symbol": "MRVL",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-07T09:39:28.362256-05:00",
       "qty": 0.051,
       "entry_price": 141.136,
-      "current_price": 152.61,
+      "current_price": 152.3,
       "stop": 142.19,
       "initial_stop": 139.02,
-      "unrealized_pnl": 0.59,
-      "unrealized_r": 2.71,
+      "unrealized_pnl": 0.57,
+      "unrealized_r": 2.64,
       "entry_reason": "Marvell înregistrează o scădere de aproape 8% pe fondul unor știri mixte din piață, dar apărarea acordului și sinergiile legate de cererea AI oferă o oportunitate atractivă de cumpărare în retestarea suportului. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MRVL LONG -> BUY MRVL (miză ~14.40$, R:R 1:3.5)"
     }
   ],
@@ -64,124 +64,124 @@
         "action": "enter",
         "symbol": "MARA",
         "direction": "short",
-        "price": 4.29,
+        "price": 4.31,
         "prev_close": 4.65,
-        "gap_pct": -7.85,
-        "change_pct": -7.85,
+        "gap_pct": -7.31,
+        "change_pct": -7.31,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 4.35,
-        "target_price": 4.06,
+        "stop_price": 4.37,
+        "target_price": 4.08,
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
         "headlines": [
           "Keybanc Initiates Coverage On MARA Holdings with Underweight Rating, Announces Price Target of $3"
         ],
-        "reason_ro": "MARA înregistrează o scădere de -7.85% pe fondul unui downgrade negativ din partea Keybanc cu preț țintă de 3$, oferind o oportunitate clară de sell pe continuarea trendului descendent intraday. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "MARA înregistrează o scădere puternică de -7.31% pe fondul inițierii acoperirii de către Keybanc cu rating Underweight și un preț țintă de 3$, oferind o oportunitate clară de sell în direcția tendinței descendente. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-14T17:30:48.523976+00:00"
+        "evaluated_at": "2026-12-14T17:41:31.641536+00:00"
       },
       {
         "action": "enter",
-        "symbol": "NFLX",
+        "symbol": "BA",
         "direction": "short",
-        "price": 58.93,
-        "prev_close": 61.89,
-        "gap_pct": -4.78,
-        "change_pct": -4.78,
-        "stake_dollars": 15.0,
+        "price": 153.06,
+        "prev_close": 159.87,
+        "gap_pct": -4.26,
+        "change_pct": -4.26,
+        "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 59.81,
-        "target_price": 55.84,
-        "expected_profit_dollars": 0.79,
-        "max_loss_dollars": 0.22,
+        "stop_price": 155.36,
+        "target_price": 145.02,
+        "expected_profit_dollars": 1.05,
+        "max_loss_dollars": 0.3,
         "headlines": [
-          "How Mattel is evolving from toymaker to entertainment company via fandom",
-          "Netflix Reportedly Paid $3.5 Billion for the World Cup. Can It Turn The Stock Around?",
-          "Netflix Makes $4 Billion World Cup Power Play, Outbids Amazon and Fox: Report"
+          "Stock Market Today: Dow Up, Anthropic Reverses Higher; Telecom, Software Stocks Shine (Live Coverage)",
+          "Oracle, Micron, Anthropic, Bristol Myers, Boeing, and More Stocks That Explain Today’s Market",
+          "Boeing stock sinks as the 777X's latest setback puts 2027 deliveries at risk"
         ],
-        "reason_ro": "Netflix se confruntă cu o presiune de vânzare puternică (-4.78%) în urma știrilor privind achiziția masivă de 3.5-4 miliarde de dolari pentru Cupa Mondială, investitorii punând la îndoială rentabilitatea acestei investitii majore. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "Acțiunile Boeing (BA) înregistrează o scădere puternică (-4.26%) pe fondul unor noi întârzieri majore la programul 777X și riscurile privind livrările din 2027, confirmate de problemele cu GE Aerospace. Având în vedere sesiunea principală în desfășurare și presiunea fundamentală negativă clară, există premise pentru continuarea tendinței descendențe intraday. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-14T17:31:15.952720+00:00"
+        "evaluated_at": "2026-12-14T17:41:48.970101+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "LCID",
-        "price": 2.7,
+        "price": 2.71,
         "prev_close": 2.97,
-        "gap_pct": -9.09,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "MARA",
-        "price": 4.29,
-        "prev_close": 4.65,
-        "gap_pct": -7.85,
+        "gap_pct": -8.59,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "RDW",
-        "price": 6.18,
+        "price": 6.17,
         "prev_close": 6.69,
-        "gap_pct": -7.62,
+        "gap_pct": -7.77,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "MARA",
+        "price": 4.31,
+        "prev_close": 4.65,
+        "gap_pct": -7.31,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "SNOW",
-        "price": 279.41,
+        "price": 279.79,
         "prev_close": 264.59,
-        "gap_pct": 5.6,
+        "gap_pct": 5.74,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "NFLX",
-        "price": 58.93,
+        "price": 59.11,
         "prev_close": 61.89,
-        "gap_pct": -4.78,
+        "gap_pct": -4.49,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "QCOM",
-        "price": 148.66,
-        "prev_close": 155.71,
-        "gap_pct": -4.52,
+        "symbol": "BA",
+        "price": 153.06,
+        "prev_close": 159.87,
+        "gap_pct": -4.26,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ESYN",
-        "price": 3.22,
+        "price": 3.47,
         "prev_close": 0.92,
-        "gap_pct": 249.99,
+        "gap_pct": 277.17,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "YAAS",
+        "price": 2.57,
+        "prev_close": 1.65,
+        "gap_pct": 55.76,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "RPGL",
+        "price": 32.0,
+        "prev_close": 20.81,
+        "gap_pct": 53.77,
         "source": "alpaca_movers"
       },
       {
         "symbol": "MSAI",
-        "price": 3.55,
+        "price": 3.42,
         "prev_close": 2.27,
-        "gap_pct": 56.39,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "LRCU",
-        "price": 6.87,
-        "prev_close": 14.04,
-        "gap_pct": -51.07,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "CRIS",
-        "price": 2.33,
-        "prev_close": 4.45,
-        "gap_pct": -47.64,
+        "gap_pct": 50.67,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-14T17:30:21.021649+00:00",
+    "last_scan_at": "2026-12-14T17:41:14.816524+00:00",
     "telegram_sent_date": "2026-12-14"
   },
   "spy_start_price": 767.64,
