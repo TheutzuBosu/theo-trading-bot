@@ -31,11 +31,11 @@
     "entry_time": "2026-12-14T13:33:53.827712-05:00",
     "qty": 0.0274,
     "entry_price": 364.56,
-    "current_price": 366.01,
+    "current_price": 366.25,
     "stop": 359.09,
     "initial_stop": 359.09,
-    "unrealized_pnl": 0.04,
-    "unrealized_r": 0.27,
+    "unrealized_pnl": 0.05,
+    "unrealized_r": 0.31,
     "entry_reason": "TSLA înregistrează o creștere puternică susținută de catalizatori fundamentali majori, inclusiv avansul FSD în China și infrastructura dedicată pentru Robotaxi. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: TSLA LONG -> BUY TSLA (miză ~9.99$, R:R 1:3.5)"
   }
 ]
