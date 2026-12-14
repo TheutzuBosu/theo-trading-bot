@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 511.39,
-  "total_pnl": 11.39,
-  "total_pnl_pct": 2.28,
-  "today_pnl": -1.85,
-  "today_pnl_pct": -0.36,
-  "current_drawdown_pct": -1.2,
+  "equity": 511.43,
+  "total_pnl": 11.43,
+  "total_pnl_pct": 2.29,
+  "today_pnl": -1.81,
+  "today_pnl_pct": -0.35,
+  "current_drawdown_pct": -1.19,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-14T13:22:55.654662-05:00",
+  "updated_at": "2026-12-14T13:23:23.485542-05:00",
   "positions": [
     {
       "symbol": "MRVL",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-07T09:39:28.362256-05:00",
       "qty": 0.051,
       "entry_price": 141.136,
-      "current_price": 152.67,
+      "current_price": 152.9594,
       "stop": 142.19,
       "initial_stop": 139.02,
-      "unrealized_pnl": 0.59,
-      "unrealized_r": 2.73,
+      "unrealized_pnl": 0.6,
+      "unrealized_r": 2.79,
       "entry_reason": "Marvell înregistrează o scădere de aproape 8% pe fondul unor știri mixte din piață, dar apărarea acordului și sinergiile legate de cererea AI oferă o oportunitate atractivă de cumpărare în retestarea suportului. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MRVL LONG -> BUY MRVL (miză ~14.40$, R:R 1:3.5)"
     },
     {
@@ -30,11 +30,11 @@
       "entry_time": "2026-12-14T13:13:01.215165-05:00",
       "qty": 0.476,
       "entry_price": 15.738,
-      "current_price": 15.95,
+      "current_price": 16.005,
       "stop": 15.5,
       "initial_stop": 15.5,
-      "unrealized_pnl": 0.1,
-      "unrealized_r": 0.89,
+      "unrealized_pnl": 0.13,
+      "unrealized_r": 1.12,
       "entry_reason": "Riot Platforms a primit o inițiere de acoperire din partea Keybanc cu rating 'Overweight' și un preț țintă de 33$, oferind un catalizator fundamental puternic pentru o recuperare intraday după scăderea curentă. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: RIOT LONG -> BUY RIOT (miză ~7.50$, R:R 1:3.5)"
     }
   ],
@@ -77,123 +77,124 @@
         "action": "enter",
         "symbol": "MARA",
         "direction": "short",
-        "price": 4.25,
+        "price": 4.31,
         "prev_close": 4.65,
-        "gap_pct": -8.6,
-        "change_pct": -8.6,
+        "gap_pct": -7.31,
+        "change_pct": -7.31,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 4.31,
-        "target_price": 4.03,
+        "stop_price": 4.37,
+        "target_price": 4.08,
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
         "headlines": [
           "Keybanc Initiates Coverage On MARA Holdings with Underweight Rating, Announces Price Target of $3"
         ],
-        "reason_ro": "MARA Holdings a primit un rating de Underweight și un preț țintă de 3$ de la Keybanc, declanșând o scădere de -8.60% și oferind o oportunitate clară de vânzare în lipsa unei tendințe contrare. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "Keybanc a inițiat acoperirea MARA Holdings cu un rating Underweight și un preț țintă de 3$, oferind un catalizator negativ puternic ce susține continuarea trendului descendent intraday de -7.31%. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-14T18:13:04.803494+00:00"
+        "evaluated_at": "2026-12-14T18:23:40.431090+00:00"
       },
       {
         "action": "enter",
-        "symbol": "RIOT",
-        "direction": "long",
-        "price": 15.76,
-        "prev_close": 16.45,
-        "gap_pct": -4.22,
-        "change_pct": -4.22,
+        "symbol": "NFLX",
+        "direction": "short",
+        "price": 59.33,
+        "prev_close": 61.89,
+        "gap_pct": -4.14,
+        "change_pct": -4.14,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 15.52,
-        "target_price": 16.59,
+        "stop_price": 60.22,
+        "target_price": 56.22,
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
         "headlines": [
-          "This Anthropic Analyst Begins Coverage On A Bullish Note; Here Are Top 5 Initiations For Monday",
-          "Keybanc Initiates Coverage On Riot Platforms with Overweight Rating, Announces Price Target of $33"
+          "NFLX Stock Eyes Worst Day In Over A Month On Jefferies Price Target Cut: Analyst Sees Trouble For Internet Companies",
+          "Netflix to Announce Fourth Quarter 2026 Financial Results",
+          "Netflix (NFLX) Could Be 25% Undervalued Following Its FIFA World Cup Rights Deal"
         ],
-        "reason_ro": "Riot Platforms a primit o inițiere de acoperire din partea Keybanc cu rating 'Overweight' și un preț țintă de 33$, oferind un catalizator fundamental puternic pentru o recuperare intraday după scăderea curentă. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "NFLX înregistrează o scădere puternică de -4.14% pe fondul tăierii prețului țintă de către Jefferies și al îngrijorărilor legate de costul de 3.5 miliarde $ pentru drepturile FIFA World Cup. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-14T18:13:43.294814+00:00"
+        "evaluated_at": "2026-12-14T18:24:13.759913+00:00"
       }
     ],
     "top_movers": [
       {
-        "symbol": "MARA",
-        "price": 4.25,
-        "prev_close": 4.65,
-        "gap_pct": -8.6,
-        "source": "watchlist_snapshot"
-      },
-      {
         "symbol": "LCID",
         "price": 2.73,
         "prev_close": 2.97,
-        "gap_pct": -8.25,
+        "gap_pct": -8.08,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "MARA",
+        "price": 4.31,
+        "prev_close": 4.65,
+        "gap_pct": -7.31,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "RDW",
-        "price": 6.19,
+        "price": 6.29,
         "prev_close": 6.69,
-        "gap_pct": -7.47,
+        "gap_pct": -5.9,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "SNOW",
-        "price": 279.25,
+        "price": 279.78,
         "prev_close": 264.59,
-        "gap_pct": 5.54,
+        "gap_pct": 5.74,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "QCOM",
-        "price": 149.03,
-        "prev_close": 155.71,
-        "gap_pct": -4.29,
+        "symbol": "NIO",
+        "price": 2.76,
+        "prev_close": 2.64,
+        "gap_pct": 4.55,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "RIOT",
-        "price": 15.76,
-        "prev_close": 16.45,
-        "gap_pct": -4.22,
+        "symbol": "NFLX",
+        "price": 59.33,
+        "prev_close": 61.89,
+        "gap_pct": -4.14,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ESYN",
-        "price": 3.35,
+        "price": 3.38,
         "prev_close": 0.92,
-        "gap_pct": 264.13,
+        "gap_pct": 267.93,
         "source": "alpaca_movers"
       },
       {
         "symbol": "YAAS",
-        "price": 3.12,
+        "price": 3.06,
         "prev_close": 1.65,
-        "gap_pct": 89.39,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "RPGL",
-        "price": 31.83,
-        "prev_close": 20.81,
-        "gap_pct": 52.96,
+        "gap_pct": 85.5,
         "source": "alpaca_movers"
       },
       {
         "symbol": "MSAI",
-        "price": 3.44,
+        "price": 3.5,
         "prev_close": 2.27,
-        "gap_pct": 51.55,
+        "gap_pct": 54.07,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "RPGL",
+        "price": 31.7,
+        "prev_close": 20.81,
+        "gap_pct": 52.33,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-14T18:13:01.215171+00:00",
+    "last_scan_at": "2026-12-14T18:23:23.485546+00:00",
     "telegram_sent_date": "2026-12-14"
   },
   "spy_start_price": 767.64,
