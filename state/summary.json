@@ -9,7 +9,7 @@
   "today_pnl_pct": -0.26,
   "current_drawdown_pct": -1.45,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-15T10:59:13.277295-05:00",
+  "updated_at": "2026-12-15T10:59:46.990434-05:00",
   "positions": [],
   "premarket": {
     "updated_at": "2026-12-15T14:25:25.100219+00:00",
@@ -72,69 +72,67 @@
     "opportunities": [
       {
         "action": "enter",
-        "symbol": "MARA",
+        "symbol": "NIO",
         "direction": "short",
-        "price": 4.22,
-        "prev_close": 4.39,
-        "gap_pct": -3.87,
-        "change_pct": -3.87,
+        "price": 2.63,
+        "prev_close": 2.77,
+        "gap_pct": -5.05,
+        "change_pct": -5.05,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 4.28,
-        "target_price": 4.0,
+        "stop_price": 2.67,
+        "target_price": 2.49,
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
-        "headlines": [
-          "KeyBanc Sees 32% Downside in MARA Holdings. Is It Time to Sell?"
-        ],
-        "reason_ro": "KeyBanc a emis un downgrade major pentru MARA Holdings, indicând un potențial downside de 32% și declanșând presiune puternică la vânzare înregistrată deja prin scăderea de -3.87%. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "headlines": [],
+        "reason_ro": "NIO înregistrează o scădere puternică de -5.05% pe volum ridicat în timpul sesiunii active, confirmând un impuls tehnic descendent clar după trecerea primelor 15 minute. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-15T15:17:35.856028+00:00"
+        "evaluated_at": "2026-12-15T16:00:29.302407+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "ORCL",
-        "price": 108.3,
+        "price": 106.69,
         "prev_close": 98.56,
-        "gap_pct": 9.88,
+        "gap_pct": 8.25,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ARM",
-        "price": 161.38,
+        "price": 159.86,
         "prev_close": 151.88,
-        "gap_pct": 6.25,
+        "gap_pct": 5.25,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "RKLB",
-        "price": 59.93,
+        "price": 59.78,
         "prev_close": 56.89,
-        "gap_pct": 5.34,
+        "gap_pct": 5.09,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "NIO",
-        "price": 2.62,
+        "price": 2.63,
         "prev_close": 2.77,
-        "gap_pct": -5.23,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "COIN",
-        "price": 90.77,
-        "prev_close": 94.66,
-        "gap_pct": -4.11,
+        "gap_pct": -5.05,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "IONQ",
-        "price": 29.58,
+        "price": 29.72,
         "prev_close": 28.41,
-        "gap_pct": 4.1,
+        "gap_pct": 4.59,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "PFE",
+        "price": 26.76,
+        "prev_close": 27.94,
+        "gap_pct": -4.22,
         "source": "watchlist_snapshot"
       },
       {
@@ -153,20 +151,20 @@
       },
       {
         "symbol": "SPWH",
-        "price": 2.72,
+        "price": 2.73,
         "prev_close": 1.39,
-        "gap_pct": 95.68,
+        "gap_pct": 96.04,
         "source": "alpaca_movers"
       },
       {
         "symbol": "PPCB",
-        "price": 3.64,
+        "price": 3.58,
         "prev_close": 1.87,
-        "gap_pct": 94.63,
+        "gap_pct": 91.52,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-15T15:49:15.191709+00:00",
+    "last_scan_at": "2026-12-15T15:59:46.990438+00:00",
     "telegram_sent_date": "2026-12-15"
   },
   "spy_start_price": 767.64,
