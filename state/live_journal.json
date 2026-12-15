@@ -10,47 +10,6 @@
     "SPY|2026-12-14T10:11:00-05:00|long",
     "SPY|2026-12-14T12:29:00-05:00|short"
   ],
-  "open_trades": {
-    "TSLA": {
-      "trade_id": "theo-TSLA-L-202612150931",
-      "signal_symbol": "TSLA",
-      "signal_direction": "long",
-      "exec_symbol": "TSLA",
-      "exec_direction": "long",
-      "leverage": 1,
-      "signal_time": "2026-12-15T09:31:07.812338-05:00",
-      "entry_time": "2026-12-15T09:31:07.812338-05:00",
-      "entry_price": 373.276,
-      "qty": 0.0389,
-      "qty0": 0.0389,
-      "signal_entry_price": 373.28,
-      "signal_stop": 367.68,
-      "signal_initial_stop": 367.68,
-      "signal_target": 392.88,
-      "signal_stop_after_target": 376.08,
-      "exec_stop": 367.68,
-      "exec_initial_stop": 367.68,
-      "exec_target": 393.63,
-      "stop_order_id": "d16a748f-2ad1-498f-80c2-4b3e799a9eca",
-      "stop_seq": 0,
-      "initial_risk_dollars": 0.2177,
-      "equity_at_entry": 511.45,
-      "partial_done": false,
-      "last_price": 368.24,
-      "entry_reason": "Tesla are un impuls puternic de +6.53% susținut de aprobarea mult așteptată a UE pentru sistemul de conducere asistată și de creșterea prețului la Model Y, indicând o putere de preț solidă. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: TSLA LONG -> BUY TSLA (miză ~14.55$, R:R 1:3.5)",
-      "features": {
-        "minute_of_day": 1.0,
-        "dist_from_band_bps": 326.5,
-        "dist_from_vwap_bps": 195.9,
-        "rv_30m": 0.0075,
-        "sigma_14d": 0.015,
-        "overnight_gap_bps": 653.0,
-        "ret_since_open_bps": 653.0,
-        "vol_ratio_14d": 1.5,
-        "day_of_week": 1.0,
-        "cost_to_risk": 0.0053
-      }
-    }
-  },
+  "open_trades": {},
   "last_eod_date": "2026-12-14"
 }
