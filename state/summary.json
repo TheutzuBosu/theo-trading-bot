@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 510.44,
-  "total_pnl": 10.44,
+  "equity": 510.45,
+  "total_pnl": 10.45,
   "total_pnl_pct": 2.09,
-  "today_pnl": -1.01,
+  "today_pnl": -1.0,
   "today_pnl_pct": -0.2,
-  "current_drawdown_pct": -1.39,
+  "current_drawdown_pct": -1.38,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-15T10:04:47.167623-05:00",
+  "updated_at": "2026-12-15T10:05:54.175380-05:00",
   "positions": [
     {
       "symbol": "TSLA",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-15T09:31:07.812338-05:00",
       "qty": 0.0389,
       "entry_price": 373.276,
-      "current_price": 375.7,
+      "current_price": 375.7482,
       "stop": 367.68,
       "initial_stop": 367.68,
-      "unrealized_pnl": 0.09,
-      "unrealized_r": 0.43,
+      "unrealized_pnl": 0.1,
+      "unrealized_r": 0.44,
       "entry_reason": "Tesla are un impuls puternic de +6.53% susținut de aprobarea mult așteptată a UE pentru sistemul de conducere asistată și de creșterea prețului la Model Y, indicând o putere de preț solidă. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: TSLA LONG -> BUY TSLA (miză ~14.55$, R:R 1:3.5)"
     }
   ],
@@ -86,142 +86,96 @@
     "opportunities": [
       {
         "action": "enter",
-        "symbol": "ORCL",
+        "symbol": "TSLA",
         "direction": "long",
-        "price": 106.29,
-        "prev_close": 98.56,
-        "gap_pct": 7.84,
-        "change_pct": 7.84,
+        "price": 375.78,
+        "prev_close": 362.41,
+        "gap_pct": 3.69,
+        "change_pct": 3.69,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 104.7,
-        "target_price": 111.87,
+        "stop_price": 370.14,
+        "target_price": 395.51,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
-        "headlines": [
-          "ORCL vs NET: balance sheet and valuation compared",
-          "S&P 500 Premarket Gainers: Oracle Leads With 5.49% Rise",
-          "Oracle Introduces Single-Contract Purchasing Model for Cloud and AI Services"
-        ],
-        "reason_ro": "Oracle înregistrează o creștere puternică de peste 7% susținută de noul model de achiziție cu un singur contract pentru servicii Cloud și AI, lider al câștigurilor din S&P 500. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-15T14:55:11.437746+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "ARM",
-        "direction": "long",
-        "price": 160.16,
-        "prev_close": 151.88,
-        "gap_pct": 5.45,
-        "change_pct": 5.45,
-        "stake_dollars": 15.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 157.76,
-        "target_price": 168.57,
-        "expected_profit_dollars": 0.79,
-        "max_loss_dollars": 0.22,
-        "headlines": [],
-        "reason_ro": "ARM înregistrează o mișcare tehnică puternică cu o creștere de 5.45% pe volum ridicat în prima parte a sesiunii active NYSE, oferind un momentum intraday favorabil pentru o poziție lungă. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-15T14:55:23.836793+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "TSLA",
-        "direction": "long",
-        "price": 377.45,
-        "prev_close": 362.41,
-        "gap_pct": 4.15,
-        "change_pct": 4.15,
-        "stake_dollars": 25.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 371.79,
-        "target_price": 397.27,
-        "expected_profit_dollars": 1.31,
-        "max_loss_dollars": 0.38,
         "headlines": [
           "Bill Ackman Holds Uber Through a 29% Slide—Why George Soros Just Bailed",
           "S&P 500 Premarket Gainers: Oracle Leads With 5.49% Rise",
           "Tesla Becomes First Carmaker To Win EU Approval For Self-Driving Software"
         ],
-        "reason_ro": "Tesla a devenit primul producător auto care a obținut aprobarea UE pentru software-ul de conducere autonomă în toate cele 27 de țări membre, un catalizator fundamental extrem de puternic. Intrare LONG cu miză 25 $, Risc:Reward 1:3.5 (risc -0.38 $ / țintă profit +1.31 $).",
+        "reason_ro": "Tesla a devenit primul producător auto care a obținut aprobarea în UE pentru software-ul de conducere autonomă în toate cele 27 de state membre, catalizator fundamental puternic susținut de o dinamică pozitivă intraday. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-15T14:55:29.523621+00:00"
+        "evaluated_at": "2026-12-15T15:06:36.317737+00:00"
       },
       {
         "action": "enter",
-        "symbol": "SHOP",
-        "direction": "long",
-        "price": 170.04,
-        "prev_close": 164.14,
-        "gap_pct": 3.6,
-        "change_pct": 3.6,
-        "stake_dollars": 20.0,
+        "symbol": "PFE",
+        "direction": "short",
+        "price": 26.91,
+        "prev_close": 27.94,
+        "gap_pct": -3.69,
+        "change_pct": -3.69,
+        "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 167.49,
-        "target_price": 178.97,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
+        "stop_price": 27.31,
+        "target_price": 25.5,
+        "expected_profit_dollars": 0.79,
+        "max_loss_dollars": 0.22,
         "headlines": [
-          "Investors Heavily Search Shopify Inc. (SHOP): Here is What You Need to Know",
-          "Agentic shopping gets another early victory at Costco",
-          "Cathie Wood’s ARK Invest Trims NVDA Stock For Second Week, Doubles Down On This Gene-Editing Company"
+          "Pfizer Inc. Reaffirms Full-Year 2026 Guidance and Provides Full-Year 2027 Guidance",
+          "Pfizer’s ELREXFIO Meets Primary Endpoint and Outperforms Standard of Care in Phase 3 Study",
+          "Novavax Announces that Pfizer has Exercised its Second Field Option Under Matrix-M® Adjuvant License Agreement"
         ],
-        "reason_ro": "Shopify a lansat 25 de storefront-uri internaționale pentru Shopify Plus și înregistrează o creștere solidă de +3.60% susținută de interesul ridicat al investitorilor și momentumul favorabil din e-commerce de după deschiderea pieței. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "PFE scade cu 3.69% pe fondul unor îngrijorări legate de expirarea unor patente în valoare de 5 miliarde de dolari, depășind știrile clinice pozitive și creând un impuls descendent intraday clar. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-15T14:55:54.217550+00:00"
+        "evaluated_at": "2026-12-15T15:06:42.920129+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "ORCL",
-        "price": 106.29,
+        "price": 107.66,
         "prev_close": 98.56,
-        "gap_pct": 7.84,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "ARM",
-        "price": 160.16,
-        "prev_close": 151.88,
-        "gap_pct": 5.45,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "TSLA",
-        "price": 377.45,
-        "prev_close": 362.41,
-        "gap_pct": 4.15,
+        "gap_pct": 9.23,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "NIO",
-        "price": 2.65,
+        "price": 2.63,
         "prev_close": 2.77,
-        "gap_pct": -4.15,
+        "gap_pct": -5.05,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "MRVL",
-        "price": 153.07,
-        "prev_close": 147.5,
-        "gap_pct": 3.78,
+        "symbol": "ARM",
+        "price": 158.89,
+        "prev_close": 151.88,
+        "gap_pct": 4.61,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "SHOP",
-        "price": 170.04,
-        "prev_close": 164.14,
-        "gap_pct": 3.6,
+        "symbol": "U",
+        "price": 47.62,
+        "prev_close": 49.63,
+        "gap_pct": -4.06,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "TSLA",
+        "price": 375.78,
+        "prev_close": 362.41,
+        "gap_pct": 3.69,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "PFE",
+        "price": 26.91,
+        "prev_close": 27.94,
+        "gap_pct": -3.69,
         "source": "watchlist_snapshot"
       },
       {
@@ -233,27 +187,27 @@
       },
       {
         "symbol": "AUUD",
-        "price": 2.87,
+        "price": 2.66,
         "prev_close": 1.27,
-        "gap_pct": 126.06,
+        "gap_pct": 109.45,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "CGTL",
+        "price": 4.37,
+        "prev_close": 2.13,
+        "gap_pct": 105.16,
         "source": "alpaca_movers"
       },
       {
         "symbol": "SPWH",
-        "price": 2.8,
+        "price": 2.79,
         "prev_close": 1.39,
-        "gap_pct": 101.44,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "MCA",
-        "price": 24.92,
-        "prev_close": 12.51,
-        "gap_pct": 99.2,
+        "gap_pct": 100.72,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-15T14:55:02.271852+00:00",
+    "last_scan_at": "2026-12-15T15:05:54.175384+00:00",
     "telegram_sent_date": "2026-12-15"
   },
   "spy_start_price": 767.64,
