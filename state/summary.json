@@ -9,7 +9,7 @@
   "today_pnl_pct": -0.37,
   "current_drawdown_pct": -1.56,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-15T15:12:22.761989-05:00",
+  "updated_at": "2026-12-15T15:13:27.690717-05:00",
   "positions": [],
   "premarket": {
     "updated_at": "2026-12-15T14:25:25.100219+00:00",
@@ -74,16 +74,16 @@
         "action": "enter",
         "symbol": "PFE",
         "direction": "short",
-        "price": 26.61,
+        "price": 26.57,
         "prev_close": 27.94,
-        "gap_pct": -4.78,
-        "change_pct": -4.78,
+        "gap_pct": -4.92,
+        "change_pct": -4.92,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 27.01,
-        "target_price": 25.21,
+        "stop_price": 26.97,
+        "target_price": 25.18,
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
         "headlines": [
@@ -91,59 +91,59 @@
           "Pfizer Warns of $5 Billion Revenue Hit From Patent Expirations",
           "Pfizer Just Warned of a $5 Billion Patent Hit in 2027. Is Its 6%+ Dividend Still Safe?"
         ],
-        "reason_ro": "PFE scade puternic cu 4.78% în urma avertismentelor legate de o scădere de 5 miliarde de dolari din cauza expirării brevetelor până în 2027, oferind o oportunitate clară de sell pe continuarea trendului intraday negativ. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "PFE înregistrează o scădere puternică de -4.92% și a atins un minim de 4 luni, fiind puternic presată de avertismentele privind o lovitură de 5 miliarde de dolari din expirarea brevetelor și un an dificil în 2027. Sentimentul fundamental negativ susține continuarea tendinței de scădere intraday. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-15T20:03:06.585665+00:00"
+        "evaluated_at": "2026-12-15T20:14:39.582886+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "ORCL",
-        "price": 109.66,
+        "price": 108.73,
         "prev_close": 98.56,
-        "gap_pct": 11.26,
+        "gap_pct": 10.32,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "NIO",
         "price": 2.6,
         "prev_close": 2.77,
-        "gap_pct": -5.96,
+        "gap_pct": -6.32,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "RDW",
         "price": 5.83,
         "prev_close": 6.18,
-        "gap_pct": -5.74,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "ARM",
-        "price": 159.66,
-        "prev_close": 151.88,
-        "gap_pct": 5.12,
+        "gap_pct": -5.82,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "IONQ",
-        "price": 29.84,
+        "price": 29.87,
         "prev_close": 28.41,
-        "gap_pct": 5.01,
+        "gap_pct": 5.12,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "ARM",
+        "price": 159.56,
+        "prev_close": 151.88,
+        "gap_pct": 5.05,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "PFE",
-        "price": 26.61,
+        "price": 26.57,
         "prev_close": 27.94,
-        "gap_pct": -4.78,
+        "gap_pct": -4.92,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "NWGL",
-        "price": 8.09,
+        "price": 8.31,
         "prev_close": 2.14,
-        "gap_pct": 278.04,
+        "gap_pct": 288.32,
         "source": "alpaca_movers"
       },
       {
@@ -164,11 +164,11 @@
         "symbol": "SPWH",
         "price": 2.71,
         "prev_close": 1.39,
-        "gap_pct": 94.96,
+        "gap_pct": 95.32,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-15T20:02:31.405142+00:00",
+    "last_scan_at": "2026-12-15T20:13:27.690720+00:00",
     "telegram_sent_date": "2026-12-15"
   },
   "spy_start_price": 767.64,
