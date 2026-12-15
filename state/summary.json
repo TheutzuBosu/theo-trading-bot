@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 509.71,
-  "total_pnl": 9.71,
-  "total_pnl_pct": 1.94,
-  "today_pnl": -1.74,
-  "today_pnl_pct": -0.34,
-  "current_drawdown_pct": -1.53,
+  "equity": 509.77,
+  "total_pnl": 9.77,
+  "total_pnl_pct": 1.95,
+  "today_pnl": -1.68,
+  "today_pnl_pct": -0.33,
+  "current_drawdown_pct": -1.51,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-15T12:11:52.084479-05:00",
+  "updated_at": "2026-12-15T12:12:59.189112-05:00",
   "positions": [
     {
       "symbol": "IONQ",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-15T11:30:41.761776-05:00",
       "qty": 0.6601,
       "entry_price": 30.256,
-      "current_price": 30.06,
+      "current_price": 30.15,
       "stop": 29.8,
       "initial_stop": 29.8,
-      "unrealized_pnl": -0.13,
-      "unrealized_r": -0.43,
+      "unrealized_pnl": -0.07,
+      "unrealized_r": -0.23,
       "entry_reason": "IONQ are un impuls pozitiv susținut de extinderea în cybersecurity și menținerea unui potențial de creștere ridicat de către analiști, în ciuda reducerii țintei de preț, cu o lichiditate bună după prima oră de tranzacționare. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: IONQ LONG -> BUY IONQ (miză ~20.00$, R:R 1:3.5)"
     }
   ],
@@ -86,36 +86,61 @@
     "opportunities": [
       {
         "action": "enter",
-        "symbol": "RKLB",
+        "symbol": "ORCL",
         "direction": "long",
-        "price": 59.63,
-        "prev_close": 56.89,
-        "gap_pct": 4.82,
-        "change_pct": 4.82,
+        "price": 108.77,
+        "prev_close": 98.56,
+        "gap_pct": 10.36,
+        "change_pct": 10.36,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 58.74,
-        "target_price": 62.76,
+        "stop_price": 107.14,
+        "target_price": 114.48,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
-          "Why Elon Musk’s Orbital Pace Could Push Rocket Lab to $111 in 2027",
-          "Rocket Lab (RKLB) Moderated in Q3 with Space Ecosystem Despite Record Backlog",
-          "Can Planet Labs Stock Jump 50%?"
+          "RedStone Tests Quantum-Resistant Data Feeds for BlackRock’s BUIDL Fund",
+          "OpenAI Is Reportedly Missing Its Q4 Targets. That’s a Bigger Problem for Cerebras Than for Nvidia",
+          "Cybersecurity Is Defying the Tech Sell-Off: 3 Ways to Play It in 2027"
         ],
-        "reason_ro": "RKLB înregistrează o creștere solidă de +4.82% susținută de analize favorabile privind potențialul de creștere pe termen lung și un portofoliu record de comenzi, menținând un momentum intraday pozitiv. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "Oracle (ORCL) crește cu peste 10% susținută de depășirea pragului de 10 miliarde de dolari în infrastructura cloud și extinderea capacității pentru centrele de date AI. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-15T17:03:25.926380+00:00"
+        "evaluated_at": "2026-12-15T17:13:06.886428+00:00"
+      },
+      {
+        "action": "enter",
+        "symbol": "IONQ",
+        "direction": "long",
+        "price": 30.16,
+        "prev_close": 28.41,
+        "gap_pct": 6.14,
+        "change_pct": 6.14,
+        "stake_dollars": 15.0,
+        "rr_ratio": 3.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0525,
+        "stop_price": 29.71,
+        "target_price": 31.74,
+        "expected_profit_dollars": 0.79,
+        "max_loss_dollars": 0.22,
+        "headlines": [
+          "Why Should IonQ Stock Holders Watch This One Number?",
+          "Bank of America Cut Its IonQ Target to $42 From $50. It Still Sees 45% Upside",
+          "Quantum Computing Stocks IonQ, Rigetti Computing, and D-Wave Quantum Are Sending Shockwaves Through Wall Street With This $900 Million Warning"
+        ],
+        "reason_ro": "IONQ înregistrează o creștere solidă susținută de extinderea în segmentul de securitate cibernetică și un target favorabil de la Bank of America, în ciuda reducerii recente a țintei de preț. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-15T17:13:19.032890+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "ORCL",
-        "price": 109.12,
+        "price": 108.77,
         "prev_close": 98.56,
-        "gap_pct": 10.72,
+        "gap_pct": 10.36,
         "source": "watchlist_snapshot"
       },
       {
@@ -134,30 +159,30 @@
       },
       {
         "symbol": "COIN",
-        "price": 89.53,
+        "price": 89.79,
         "prev_close": 94.66,
-        "gap_pct": -5.42,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "NIO",
-        "price": 2.63,
-        "prev_close": 2.77,
-        "gap_pct": -4.87,
+        "gap_pct": -5.14,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "RKLB",
-        "price": 59.63,
+        "price": 59.54,
         "prev_close": 56.89,
-        "gap_pct": 4.82,
+        "gap_pct": 4.66,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "NIO",
+        "price": 2.65,
+        "prev_close": 2.77,
+        "gap_pct": -4.51,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "PPCB",
-        "price": 5.06,
+        "price": 4.81,
         "prev_close": 1.87,
-        "gap_pct": 170.68,
+        "gap_pct": 157.32,
         "source": "alpaca_movers"
       },
       {
@@ -176,13 +201,13 @@
       },
       {
         "symbol": "SPWH",
-        "price": 2.69,
+        "price": 2.7,
         "prev_close": 1.39,
-        "gap_pct": 93.44,
+        "gap_pct": 94.24,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-15T17:02:35.288991+00:00",
+    "last_scan_at": "2026-12-15T17:12:59.189117+00:00",
     "telegram_sent_date": "2026-12-15"
   },
   "spy_start_price": 767.64,
