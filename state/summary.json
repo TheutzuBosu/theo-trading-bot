@@ -9,7 +9,7 @@
   "today_pnl_pct": -0.37,
   "current_drawdown_pct": -1.56,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-15T12:43:16.883426-05:00",
+  "updated_at": "2026-12-15T12:44:21.406338-05:00",
   "positions": [],
   "premarket": {
     "updated_at": "2026-12-15T14:25:25.100219+00:00",
@@ -74,16 +74,16 @@
         "action": "enter",
         "symbol": "ORCL",
         "direction": "long",
-        "price": 109.53,
+        "price": 108.66,
         "prev_close": 98.56,
-        "gap_pct": 11.13,
-        "change_pct": 11.13,
+        "gap_pct": 10.24,
+        "change_pct": 10.24,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 107.89,
-        "target_price": 115.28,
+        "stop_price": 107.03,
+        "target_price": 114.36,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -91,34 +91,55 @@
           "OpenAI Is Reportedly Missing Its Q4 Targets. That’s a Bigger Problem for Cerebras Than for Nvidia",
           "Cybersecurity Is Defying the Tech Sell-Off: 3 Ways to Play It in 2027"
         ],
-        "reason_ro": "Oracle înregistrează o creștere solidă de peste 11%, susținută de depășirea pragului de 10 miliarde de dolari în infrastructura cloud și de extinderea capacităților AI. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "Oracle înregistrează o creștere solidă de peste 10% după ce infrastructura cloud a depășit pragul de 10 miliarde de dolari, susținută de extinderea capacităților AI. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-15T17:34:17.614232+00:00"
+        "evaluated_at": "2026-12-15T17:44:22.567012+00:00"
       },
       {
         "action": "enter",
-        "symbol": "IONQ",
+        "symbol": "ARM",
         "direction": "long",
-        "price": 30.14,
-        "prev_close": 28.41,
-        "gap_pct": 6.07,
-        "change_pct": 6.07,
+        "price": 160.82,
+        "prev_close": 151.88,
+        "gap_pct": 5.88,
+        "change_pct": 5.88,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 29.69,
-        "target_price": 31.72,
+        "stop_price": 158.41,
+        "target_price": 169.26,
+        "expected_profit_dollars": 0.79,
+        "max_loss_dollars": 0.22,
+        "headlines": [],
+        "reason_ro": "ARM înregistrează o creștere intraday puternică de +5.88% pe volum ridicat, depășind faza de zgomot de la deschidere și menținând un impuls tehnic favorabil. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-15T17:44:28.149204+00:00"
+      },
+      {
+        "action": "enter",
+        "symbol": "COIN",
+        "direction": "short",
+        "price": 89.45,
+        "prev_close": 94.66,
+        "gap_pct": -5.5,
+        "change_pct": -5.5,
+        "stake_dollars": 15.0,
+        "rr_ratio": 3.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0525,
+        "stop_price": 90.79,
+        "target_price": 84.75,
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
         "headlines": [
-          "Why Should IonQ Stock Holders Watch This One Number?",
-          "Bank of America Cut Its IonQ Target to $42 From $50. It Still Sees 45% Upside",
-          "Quantum Computing Stocks IonQ, Rigetti Computing, and D-Wave Quantum Are Sending Shockwaves Through Wall Street With This $900 Million Warning"
+          "US Prediction Markets Face NYC Scrutiny as 24 States Sue CFTC Over Sports Contracts",
+          "Oracle, Tesla, Anthropic, Cloudflare, and More Stocks That Explain Today’s Market",
+          "Why Bitcoin and Crypto Stocks Are Missing Out on the Tech Rebound"
         ],
-        "reason_ro": "IONQ înregistrează o creștere solidă de peste 6%, susținută de extinderea strategică în domeniul securității cibernetice și de menținerea unui potențial ridicat de creștere (preț țintă de 42$ de la BofA), în ciuda reducerii recente a țintei. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "COIN scade puternic cu 5.50% pe fondul presiunii regulatorii asupra piețelor de predicție și al lipsei de interes pentru acțiunile crypto în timp ce alte sectoare își revin, confirmând un impuls negativ clar după deschiderea ședinței. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-15T17:34:34.221901+00:00"
+        "evaluated_at": "2026-12-15T17:44:42.894649+00:00"
       },
       {
         "action": "enter",
@@ -126,8 +147,8 @@
         "direction": "short",
         "price": 26.75,
         "prev_close": 27.94,
-        "gap_pct": -4.28,
-        "change_pct": -4.28,
+        "gap_pct": -4.24,
+        "change_pct": -4.24,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
@@ -141,38 +162,38 @@
           "Will Earlier Line Myeloma Win Change Pfizer Stock Narrative",
           "Pfizer Falls 4% on Soft 2027 Outlook: CEO Sees Growth “Toward the End of the Decade”"
         ],
-        "reason_ro": "Pfizer scade cu peste 4% pe fondul unor perspective slabe pentru 2027 și pierderi de exclusivitate a produselor, oferind un catalizator descendent clar pentru un short intraday. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "PFE scade cu peste 4% pe fondul unui ghid financiar slab pentru 2027 și pierderii exclusivității unor produse, oferind o oportunitate de sell pe trendul intraday descendent. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-15T17:34:51.508934+00:00"
+        "evaluated_at": "2026-12-15T17:44:57.891506+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "ORCL",
-        "price": 109.53,
+        "price": 108.66,
         "prev_close": 98.56,
-        "gap_pct": 11.13,
+        "gap_pct": 10.24,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ARM",
-        "price": 161.67,
+        "price": 160.82,
         "prev_close": 151.88,
-        "gap_pct": 6.44,
+        "gap_pct": 5.88,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "IONQ",
-        "price": 30.14,
+        "price": 29.98,
         "prev_close": 28.41,
-        "gap_pct": 6.07,
+        "gap_pct": 5.51,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "COIN",
-        "price": 89.36,
+        "price": 89.45,
         "prev_close": 94.66,
-        "gap_pct": -5.6,
+        "gap_pct": -5.5,
         "source": "watchlist_snapshot"
       },
       {
@@ -186,8 +207,15 @@
         "symbol": "PFE",
         "price": 26.75,
         "prev_close": 27.94,
-        "gap_pct": -4.28,
+        "gap_pct": -4.24,
         "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "PPCB",
+        "price": 5.01,
+        "prev_close": 1.87,
+        "gap_pct": 168.28,
+        "source": "alpaca_movers"
       },
       {
         "symbol": "FIV",
@@ -197,17 +225,10 @@
         "source": "alpaca_movers"
       },
       {
-        "symbol": "PPCB",
-        "price": 4.58,
-        "prev_close": 1.87,
-        "gap_pct": 145.01,
-        "source": "alpaca_movers"
-      },
-      {
         "symbol": "NEWTO",
-        "price": 54.09,
+        "price": 60.48,
         "prev_close": 25.03,
-        "gap_pct": 116.1,
+        "gap_pct": 141.63,
         "source": "alpaca_movers"
       },
       {
@@ -218,7 +239,7 @@
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-15T17:34:10.861829+00:00",
+    "last_scan_at": "2026-12-15T17:44:21.406342+00:00",
     "telegram_sent_date": "2026-12-15"
   },
   "spy_start_price": 767.64,
