@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 509.75,
-  "total_pnl": 9.75,
-  "total_pnl_pct": 1.95,
-  "today_pnl": -1.7,
-  "today_pnl_pct": -0.33,
-  "current_drawdown_pct": -1.52,
+  "equity": 509.71,
+  "total_pnl": 9.71,
+  "total_pnl_pct": 1.94,
+  "today_pnl": -1.74,
+  "today_pnl_pct": -0.34,
+  "current_drawdown_pct": -1.53,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-15T11:39:50.578410-05:00",
+  "updated_at": "2026-12-15T11:40:57.889645-05:00",
   "positions": [
     {
       "symbol": "IONQ",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-15T11:30:41.761776-05:00",
       "qty": 0.6601,
       "entry_price": 30.256,
-      "current_price": 30.12,
+      "current_price": 30.0514,
       "stop": 29.8,
       "initial_stop": 29.8,
-      "unrealized_pnl": -0.09,
-      "unrealized_r": -0.3,
+      "unrealized_pnl": -0.14,
+      "unrealized_r": -0.45,
       "entry_reason": "IONQ are un impuls pozitiv susținut de extinderea în cybersecurity și menținerea unui potențial de creștere ridicat de către analiști, în ciuda reducerii țintei de preț, cu o lichiditate bună după prima oră de tranzacționare. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: IONQ LONG -> BUY IONQ (miză ~20.00$, R:R 1:3.5)"
     }
   ],
@@ -86,68 +86,43 @@
     "opportunities": [
       {
         "action": "enter",
-        "symbol": "IONQ",
+        "symbol": "ORCL",
         "direction": "long",
-        "price": 30.38,
-        "prev_close": 28.41,
-        "gap_pct": 6.92,
-        "change_pct": 6.92,
+        "price": 108.01,
+        "prev_close": 98.56,
+        "gap_pct": 9.59,
+        "change_pct": 9.59,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 29.92,
-        "target_price": 31.97,
+        "stop_price": 106.39,
+        "target_price": 113.68,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
-          "Why Should IonQ Stock Holders Watch This One Number?",
-          "Bank of America Cut Its IonQ Target to $42 From $50. It Still Sees 45% Upside",
-          "Quantum Computing Stocks IonQ, Rigetti Computing, and D-Wave Quantum Are Sending Shockwaves Through Wall Street With This $900 Million Warning"
+          "RedStone Tests Quantum-Resistant Data Feeds for BlackRock’s BUIDL Fund",
+          "OpenAI Is Reportedly Missing Its Q4 Targets. That’s a Bigger Problem for Cerebras Than for Nvidia",
+          "Cybersecurity Is Defying the Tech Sell-Off: 3 Ways to Play It in 2027"
         ],
-        "reason_ro": "IONQ are un impuls pozitiv susținut de extinderea în cybersecurity și menținerea unui potențial de creștere ridicat de către analiști, în ciuda reducerii țintei de preț, cu o lichiditate bună după prima oră de tranzacționare. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "Oracle urcă pe fondul depășirii pragului de 10 miliarde de dolari în infrastructura cloud și a cererii puternice pentru centrele de date AI, oferind un catalizator fundamental solid pentru o poziție lungă. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-15T16:30:57.819666+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "RKLB",
-        "direction": "long",
-        "price": 59.94,
-        "prev_close": 56.89,
-        "gap_pct": 5.36,
-        "change_pct": 5.36,
-        "stake_dollars": 20.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 59.04,
-        "target_price": 63.09,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
-        "headlines": [
-          "Can Planet Labs Stock Jump 50%?",
-          "Viasat Deepens European Space Ties With New Satellite Connectivity Deal",
-          "Rocket Lab Just Landed a $591 Million Satellite Contract From Viasat. Here's What I Think of the Stock Now."
-        ],
-        "reason_ro": "Rocket Lab a obținut un contract major în valoare de 591 milioane de dolari pentru sateliți cu Viasat, oferind un impuls fundamental puternic și susținând o creștere intraday de peste 5%. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-15T16:31:14.472849+00:00"
+        "evaluated_at": "2026-12-15T16:41:04.865120+00:00"
       },
       {
         "action": "enter",
         "symbol": "COIN",
         "direction": "short",
-        "price": 90.39,
+        "price": 89.55,
         "prev_close": 94.66,
-        "gap_pct": -4.51,
-        "change_pct": -4.51,
+        "gap_pct": -5.4,
+        "change_pct": -5.4,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 91.75,
-        "target_price": 85.64,
+        "stop_price": 90.89,
+        "target_price": 84.85,
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
         "headlines": [
@@ -155,52 +130,52 @@
           "Oracle, Tesla, Anthropic, Cloudflare, and More Stocks That Explain Today’s Market",
           "Why Bitcoin and Crypto Stocks Are Missing Out on the Tech Rebound"
         ],
-        "reason_ro": "COIN scade puternic cu -4.51% pe fondul presiunilor de reglementare asupra piețelor de predicție din SUA și a dezinteresului investitorilor pentru ETF-urile crypto, sentiment accentuat de deciziile recente ale lui Cathie Wood. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "COIN scade puternic cu 5.40% pe fondul presiunilor de reglementare asupra piețelor de predicție și al vânzărilor de ETF-uri crypto raportate de Cathie Wood, lipsind din raliul sectorului tech. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-15T16:31:33.716289+00:00"
+        "evaluated_at": "2026-12-15T16:41:28.847399+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "ORCL",
-        "price": 108.6,
+        "price": 108.01,
         "prev_close": 98.56,
-        "gap_pct": 10.19,
+        "gap_pct": 9.59,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "IONQ",
-        "price": 30.38,
+        "price": 30.18,
         "prev_close": 28.41,
-        "gap_pct": 6.92,
+        "gap_pct": 6.21,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ARM",
-        "price": 162.16,
+        "price": 160.81,
         "prev_close": 151.88,
-        "gap_pct": 6.77,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "RKLB",
-        "price": 59.94,
-        "prev_close": 56.89,
-        "gap_pct": 5.36,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "MU",
-        "price": 773.36,
-        "prev_close": 739.78,
-        "gap_pct": 4.54,
+        "gap_pct": 5.88,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "COIN",
-        "price": 90.39,
+        "price": 89.55,
         "prev_close": 94.66,
-        "gap_pct": -4.51,
+        "gap_pct": -5.4,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "NIO",
+        "price": 2.63,
+        "prev_close": 2.77,
+        "gap_pct": -4.87,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "PFE",
+        "price": 26.63,
+        "prev_close": 27.94,
+        "gap_pct": -4.69,
         "source": "watchlist_snapshot"
       },
       {
@@ -219,20 +194,20 @@
       },
       {
         "symbol": "SPWH",
-        "price": 2.73,
+        "price": 2.72,
         "prev_close": 1.39,
-        "gap_pct": 96.04,
+        "gap_pct": 95.68,
         "source": "alpaca_movers"
       },
       {
         "symbol": "PPCB",
-        "price": 3.25,
+        "price": 3.44,
         "prev_close": 1.87,
-        "gap_pct": 73.86,
+        "gap_pct": 84.02,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-15T16:30:41.761783+00:00",
+    "last_scan_at": "2026-12-15T16:40:57.889651+00:00",
     "telegram_sent_date": "2026-12-15"
   },
   "spy_start_price": 767.64,
