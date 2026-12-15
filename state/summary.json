@@ -12,7 +12,7 @@
   "updated_at": "2026-12-14T15:30:06.209678-05:00",
   "positions": [],
   "premarket": {
-    "updated_at": "2026-12-15T13:44:05.021876+00:00",
+    "updated_at": "2026-12-15T14:25:25.100219+00:00",
     "risk_regime": "NORMAL",
     "quotes": {
       "SPY": {
@@ -26,14 +26,14 @@
         "gap_pct": 0.82
       }
     },
-    "explanation_ro": "Piața deschide pe verde în pre-market, cu QQQ conducând creșterea datorită randamentelor în scădere ale obligațiunilor care favorizează tehnologia, în timp ce aurul urcă și el cu 1%. Contextul macro este dominat de așteptarea datelor privind inflația, lipsind un impuls de sfârșit de an, iar raportările corporative de azi sunt minore. Având în vedere gap-ul pozitiv și optimismul moderat, direcția favorizată la deschidere pentru SPY și QQQ este Long, cu atenție la nivelurile de rezistență.",
+    "explanation_ro": "Piața deschide în creștere moderată pre-market (SPY +0.36%, QQQ +0.82%), susținută de scăderea randamentelor obligațiunilor americane și avansul aurului înaintea noilor date privind inflația. Investitorii analizează știrile corporative recente, inclusiv perspectivele financiare slabe anunțate de Pfizer și mutările strategice de la General Motors, dar sentimentul general rămâne pozitiv. Având în vedere impulsul ascendent de la deschidere și redresarea randamentelor, direcția favorizată pentru sesiunea de astăzi este Long pe ambele instrumente (SPY și QQQ).",
     "headlines": [
+      "Jim Cramer's top 10 things to watch in the stock market Tuesday",
+      "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
       "Gold gains 1% as US yields ease ahead of inflation data - Reuters",
       "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
       "Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations",
-      "Apple starts shipping first U.S.-made Mac minis from Houston",
-      "No contact with 50 miners trapped in India coal mine over 40 hours after blast - Reuters",
-      "PODCAST: Israel October 7 inquiry, G20, AI hacks hit US agencies (Updated) - Reuters"
+      "Apple starts shipping first U.S.-made Mac minis from Houston"
     ],
     "earnings_today": [
       {
@@ -72,6 +72,31 @@
     "opportunities": [
       {
         "action": "enter",
+        "symbol": "ORCL",
+        "direction": "long",
+        "price": 103.74,
+        "prev_close": 97.16,
+        "gap_pct": 6.77,
+        "change_pct": 6.77,
+        "stake_dollars": 20.0,
+        "rr_ratio": 4.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0675,
+        "stop_price": 102.18,
+        "target_price": 110.74,
+        "expected_profit_dollars": 1.35,
+        "max_loss_dollars": 0.3,
+        "headlines": [
+          "S&P 500 Premarket Gainers: Oracle Leads With 5.49% Rise",
+          "Oracle's Blockbuster Earnings Reveal One Troubling Detail",
+          "ORCL Stock Could More Than Double, Citi Says Citing Oracle's 'Execution Differentiation In A Difficult Backdrop' After Q2 Beat"
+        ],
+        "reason_ro": "ORCL a raportat rezultate financiare excelente peste așteptări și o explozie de 80% a veniturilor din Cloud, catalizator puternic susținut de un upgrade major de la Citi. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-15T14:25:06.081293+00:00"
+      },
+      {
+        "action": "enter",
         "symbol": "TSLA",
         "direction": "long",
         "price": 371.88,
@@ -87,36 +112,36 @@
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
         "headlines": [
+          "S&P 500 Premarket Gainers: Oracle Leads With 5.49% Rise",
           "Tesla Says ‘Software Is Ready To Go’ After Securing Much-Awaited EU Backing For Assisted Driving Rollout",
-          "Tesla Hikes Model Y L Price While Rivals Cut Theirs. Is Its Pricing Power Back?",
-          "Tesla vs. SpaceX: One 15% Drop Unmasks the Real Bet"
+          "Tesla Hikes Model Y L Price While Rivals Cut Theirs. Is Its Pricing Power Back?"
         ],
-        "reason_ro": "Tesla obține aprobarea UE pentru extinderea sistemului de conducere asistată și crește prețul Model Y, semnalând o revenire puternică a puterii de pricing și un catalizator fundamental solid susținut de o creștere de +6.53% pre-market. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "Tesla are un impuls puternic de +6.53% susținut de aprobarea mult așteptată a UE pentru sistemul de conducere asistată și de creșterea prețului la Model Y, indicând o putere de preț solidă. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-15T13:43:52.897949+00:00"
+        "evaluated_at": "2026-12-15T14:25:11.874412+00:00"
       },
       {
         "action": "enter",
         "symbol": "MARA",
         "direction": "short",
-        "price": 4.38,
+        "price": 4.35,
         "prev_close": 4.65,
-        "gap_pct": -5.81,
-        "change_pct": -5.81,
+        "gap_pct": -6.45,
+        "change_pct": -6.45,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 4.45,
-        "target_price": 4.15,
+        "stop_price": 4.42,
+        "target_price": 4.12,
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
         "headlines": [
           "KeyBanc Sees 32% Downside in MARA Holdings. Is It Time to Sell?"
         ],
-        "reason_ro": "KeyBanc a emis un downgrade major cu o țintă de scădere de 32%, iar prețul scade deja cu 5.81% în pre-market, oferind un catalizator clar pentru continuarea tendinței de urs. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "KeyBanc a emis un downgrade major cu o țintă de scădere de 32% pentru MARA Holdings, corelat cu o cădere pre-market de -6.45% și un sentiment puternic negativ în sectorul crypto. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-15T13:43:59.697144+00:00"
+        "evaluated_at": "2026-12-15T14:25:19.517285+00:00"
       }
     ],
     "top_movers": [
@@ -128,17 +153,17 @@
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "ORCL",
-        "price": 104.02,
-        "prev_close": 97.16,
-        "gap_pct": 7.06,
-        "source": "watchlist_snapshot"
-      },
-      {
         "symbol": "LCID",
         "price": 2.77,
         "prev_close": 2.97,
         "gap_pct": -6.9,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "ORCL",
+        "price": 103.74,
+        "prev_close": 97.16,
+        "gap_pct": 6.77,
         "source": "watchlist_snapshot"
       },
       {
@@ -150,9 +175,9 @@
       },
       {
         "symbol": "MARA",
-        "price": 4.38,
+        "price": 4.35,
         "prev_close": 4.65,
-        "gap_pct": -5.81,
+        "gap_pct": -6.45,
         "source": "watchlist_snapshot"
       },
       {
@@ -191,7 +216,7 @@
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-15T13:43:25.171335+00:00",
+    "last_scan_at": "2026-12-15T14:24:47.127762+00:00",
     "telegram_sent_date": "2026-12-15"
   },
   "spy_start_price": 767.64,
