@@ -9,7 +9,7 @@
   "today_pnl_pct": -0.37,
   "current_drawdown_pct": -1.56,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-15T13:48:16.358076-05:00",
+  "updated_at": "2026-12-15T13:49:22.190612-05:00",
   "positions": [],
   "premarket": {
     "updated_at": "2026-12-15T14:25:25.100219+00:00",
@@ -174,9 +174,9 @@
     "top_movers": [
       {
         "symbol": "ORCL",
-        "price": 109.94,
+        "price": 109.22,
         "prev_close": 98.56,
-        "gap_pct": 11.55,
+        "gap_pct": 10.82,
         "source": "watchlist_snapshot"
       },
       {
@@ -187,31 +187,31 @@
         "source": "watchlist_snapshot"
       },
       {
+        "symbol": "COIN",
+        "price": 89.93,
+        "prev_close": 94.66,
+        "gap_pct": -5.0,
+        "source": "watchlist_snapshot"
+      },
+      {
         "symbol": "ARM",
-        "price": 159.64,
+        "price": 158.78,
         "prev_close": 151.88,
-        "gap_pct": 5.11,
+        "gap_pct": 4.54,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "IONQ",
-        "price": 29.76,
+        "price": 29.66,
         "prev_close": 28.41,
-        "gap_pct": 4.73,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "COIN",
-        "price": 90.23,
-        "prev_close": 94.66,
-        "gap_pct": -4.68,
+        "gap_pct": 4.4,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "PFE",
-        "price": 26.82,
+        "price": 26.73,
         "prev_close": 27.94,
-        "gap_pct": -3.99,
+        "gap_pct": -4.35,
         "source": "watchlist_snapshot"
       },
       {
@@ -223,16 +223,16 @@
       },
       {
         "symbol": "PPCB",
-        "price": 4.72,
+        "price": 4.64,
         "prev_close": 1.87,
-        "gap_pct": 152.5,
+        "gap_pct": 148.28,
         "source": "alpaca_movers"
       },
       {
         "symbol": "NWGL",
-        "price": 4.75,
+        "price": 5.11,
         "prev_close": 2.14,
-        "gap_pct": 121.96,
+        "gap_pct": 138.77,
         "source": "alpaca_movers"
       },
       {
@@ -243,7 +243,7 @@
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-15T18:38:39.379151+00:00",
+    "last_scan_at": "2026-12-15T18:49:22.190619+00:00",
     "telegram_sent_date": "2026-12-15"
   },
   "spy_start_price": 767.64,
