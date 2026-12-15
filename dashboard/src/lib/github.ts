@@ -12,6 +12,11 @@ export const ACTIVE_RUN_STATUSES = new Set([
   "requested",
 ]);
 
+// Any intraday_paper.yml job has timeout-minutes: 25. If GitHub leaves a corrupted zombie run
+// stuck in "queued" for hours/days (as happened on 2026-12-07 with run #47899581152), ignore it
+// once it is older than 45 minutes so it can never block Vercel Cron or Dashboard Auto-Wake.
+const MAX_ACTIVE_RUN_AGE_MS = 45 * 60 * 1000;
+
 export function githubHeaders(token: string): Record<string, string> {
   return {
     Authorization: `Bearer ${token}`,
@@ -25,7 +30,7 @@ export function repoName(): string {
   return process.env.GITHUB_REPO || DEFAULT_REPO;
 }
 
-/** Id of an unfinished intraday_paper.yml run, or null. Throws nothing. */
+/** Id of a fresh unfinished intraday_paper.yml run, or null. Throws nothing. */
 export async function findActiveSessionRun(token: string): Promise<number | null> {
   try {
     const res = await fetch(
@@ -34,8 +39,16 @@ export async function findActiveSessionRun(token: string): Promise<number | null
     );
     if (!res.ok) return null;
     const data = await res.json();
-    const run = (data.workflow_runs || []).find((r: { status?: string }) =>
-      ACTIVE_RUN_STATUSES.has(String(r.status || ""))
+    const nowMs = Date.now();
+    const run = (data.workflow_runs || []).find(
+      (r: { status?: string; created_at?: string; updated_at?: string }) => {
+        if (!ACTIVE_RUN_STATUSES.has(String(r.status || ""))) return false;
+        const tsMs = Date.parse(r.updated_at || r.created_at || "");
+        if (!isNaN(tsMs) && nowMs - tsMs > MAX_ACTIVE_RUN_AGE_MS) {
+          return false;
+        }
+        return true;
+      }
     );
     return run ? Number(run.id) : null;
   } catch {
