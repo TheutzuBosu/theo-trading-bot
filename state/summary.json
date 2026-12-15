@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 509.7,
-  "total_pnl": 9.7,
-  "total_pnl_pct": 1.94,
-  "today_pnl": -1.75,
-  "today_pnl_pct": -0.34,
-  "current_drawdown_pct": -1.53,
+  "equity": 509.81,
+  "total_pnl": 9.81,
+  "total_pnl_pct": 1.96,
+  "today_pnl": -1.64,
+  "today_pnl_pct": -0.32,
+  "current_drawdown_pct": -1.51,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-15T12:22:56.353622-05:00",
+  "updated_at": "2026-12-15T12:24:03.645287-05:00",
   "positions": [
     {
       "symbol": "IONQ",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-15T11:30:41.761776-05:00",
       "qty": 0.6601,
       "entry_price": 30.256,
-      "current_price": 30.0399,
+      "current_price": 30.21,
       "stop": 29.8,
       "initial_stop": 29.8,
-      "unrealized_pnl": -0.14,
-      "unrealized_r": -0.47,
+      "unrealized_pnl": -0.03,
+      "unrealized_r": -0.1,
       "entry_reason": "IONQ are un impuls pozitiv susținut de extinderea în cybersecurity și menținerea unui potențial de creștere ridicat de către analiști, în ciuda reducerii țintei de preț, cu o lichiditate bună după prima oră de tranzacționare. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: IONQ LONG -> BUY IONQ (miză ~20.00$, R:R 1:3.5)"
     }
   ],
@@ -88,16 +88,16 @@
         "action": "enter",
         "symbol": "ORCL",
         "direction": "long",
-        "price": 108.77,
+        "price": 109.33,
         "prev_close": 98.56,
-        "gap_pct": 10.36,
-        "change_pct": 10.36,
+        "gap_pct": 10.93,
+        "change_pct": 10.93,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 107.14,
-        "target_price": 114.48,
+        "stop_price": 107.69,
+        "target_price": 115.07,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -105,91 +105,116 @@
           "OpenAI Is Reportedly Missing Its Q4 Targets. That’s a Bigger Problem for Cerebras Than for Nvidia",
           "Cybersecurity Is Defying the Tech Sell-Off: 3 Ways to Play It in 2027"
         ],
-        "reason_ro": "Oracle (ORCL) crește cu peste 10% susținută de depășirea pragului de 10 miliarde de dolari în infrastructura cloud și extinderea capacității pentru centrele de date AI. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "Oracle urcă susținut după ce veniturile din cloud infrastructure au depășit pragul de 10 miliarde, confirmând cererea puternică pentru centrele de date AI. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-15T17:13:06.886428+00:00"
+        "evaluated_at": "2026-12-15T17:24:11.170651+00:00"
       },
       {
         "action": "enter",
         "symbol": "IONQ",
         "direction": "long",
-        "price": 30.16,
+        "price": 30.09,
         "prev_close": 28.41,
-        "gap_pct": 6.14,
-        "change_pct": 6.14,
-        "stake_dollars": 15.0,
+        "gap_pct": 5.89,
+        "change_pct": 5.89,
+        "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 29.71,
-        "target_price": 31.74,
-        "expected_profit_dollars": 0.79,
-        "max_loss_dollars": 0.22,
+        "stop_price": 29.64,
+        "target_price": 31.67,
+        "expected_profit_dollars": 1.05,
+        "max_loss_dollars": 0.3,
         "headlines": [
           "Why Should IonQ Stock Holders Watch This One Number?",
           "Bank of America Cut Its IonQ Target to $42 From $50. It Still Sees 45% Upside",
           "Quantum Computing Stocks IonQ, Rigetti Computing, and D-Wave Quantum Are Sending Shockwaves Through Wall Street With This $900 Million Warning"
         ],
-        "reason_ro": "IONQ înregistrează o creștere solidă susținută de extinderea în segmentul de securitate cibernetică și un target favorabil de la Bank of America, în ciuda reducerii recente a țintei de preț. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "IONQ înregistrează o creștere solidă de aproape 6% susținută de extinderea strategică în domeniul securității cibernetice și menținerea unui potențial de creștere substanțial de către Bank of America, în ciuda reducerii țintei de preț. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-15T17:13:19.032890+00:00"
+        "evaluated_at": "2026-12-15T17:24:24.773770+00:00"
+      },
+      {
+        "action": "enter",
+        "symbol": "PFE",
+        "direction": "short",
+        "price": 26.73,
+        "prev_close": 27.94,
+        "gap_pct": -4.31,
+        "change_pct": -4.31,
+        "stake_dollars": 20.0,
+        "rr_ratio": 3.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0525,
+        "stop_price": 27.13,
+        "target_price": 25.33,
+        "expected_profit_dollars": 1.05,
+        "max_loss_dollars": 0.3,
+        "headlines": [
+          "Why Pfizer Stock Dropped Today",
+          "Will Earlier Line Myeloma Win Change Pfizer Stock Narrative",
+          "Pfizer Falls 4% on Soft 2027 Outlook: CEO Sees Growth “Toward the End of the Decade”"
+        ],
+        "reason_ro": "Pfizer scade cu peste 4% pe fondul unor perspective financiare pentru 2027 sub așteptări și pierderii exclusivității unor produse, oferind un catalizator clar de urs pentru o poziție de sell intraday. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-15T17:25:14.288384+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "ORCL",
-        "price": 108.77,
+        "price": 109.33,
         "prev_close": 98.56,
-        "gap_pct": 10.36,
+        "gap_pct": 10.93,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ARM",
-        "price": 161.93,
+        "price": 162.04,
         "prev_close": 151.88,
-        "gap_pct": 6.61,
+        "gap_pct": 6.69,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "IONQ",
-        "price": 30.16,
+        "price": 30.09,
         "prev_close": 28.41,
-        "gap_pct": 6.14,
+        "gap_pct": 5.89,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "COIN",
-        "price": 89.79,
+        "price": 89.38,
         "prev_close": 94.66,
-        "gap_pct": -5.14,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "RKLB",
-        "price": 59.54,
-        "prev_close": 56.89,
-        "gap_pct": 4.66,
+        "gap_pct": -5.58,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "NIO",
-        "price": 2.65,
+        "price": 2.63,
         "prev_close": 2.77,
-        "gap_pct": -4.51,
+        "gap_pct": -5.05,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "PPCB",
-        "price": 4.81,
-        "prev_close": 1.87,
-        "gap_pct": 157.32,
-        "source": "alpaca_movers"
+        "symbol": "PFE",
+        "price": 26.73,
+        "prev_close": 27.94,
+        "gap_pct": -4.31,
+        "source": "watchlist_snapshot"
       },
       {
         "symbol": "FIV",
         "price": 25.02,
         "prev_close": 9.73,
         "gap_pct": 157.14,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "PPCB",
+        "price": 4.6,
+        "prev_close": 1.87,
+        "gap_pct": 146.08,
         "source": "alpaca_movers"
       },
       {
@@ -203,11 +228,11 @@
         "symbol": "SPWH",
         "price": 2.7,
         "prev_close": 1.39,
-        "gap_pct": 94.24,
+        "gap_pct": 93.89,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-15T17:12:59.189117+00:00",
+    "last_scan_at": "2026-12-15T17:24:03.645294+00:00",
     "telegram_sent_date": "2026-12-15"
   },
   "spy_start_price": 767.64,
