@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 509.77,
-  "total_pnl": 9.77,
-  "total_pnl_pct": 1.95,
-  "today_pnl": -1.68,
-  "today_pnl_pct": -0.33,
+  "equity": 509.8,
+  "total_pnl": 9.8,
+  "total_pnl_pct": 1.96,
+  "today_pnl": -1.65,
+  "today_pnl_pct": -0.32,
   "current_drawdown_pct": -1.51,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-15T11:50:25.957508-05:00",
+  "updated_at": "2026-12-15T11:51:31.805961-05:00",
   "positions": [
     {
       "symbol": "IONQ",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-15T11:30:41.761776-05:00",
       "qty": 0.6601,
       "entry_price": 30.256,
-      "current_price": 30.145,
+      "current_price": 30.19,
       "stop": 29.8,
       "initial_stop": 29.8,
-      "unrealized_pnl": -0.07,
-      "unrealized_r": -0.24,
+      "unrealized_pnl": -0.04,
+      "unrealized_r": -0.14,
       "entry_reason": "IONQ are un impuls pozitiv susținut de extinderea în cybersecurity și menținerea unui potențial de creștere ridicat de către analiști, în ciuda reducerii țintei de preț, cu o lichiditate bună după prima oră de tranzacționare. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: IONQ LONG -> BUY IONQ (miză ~20.00$, R:R 1:3.5)"
     }
   ],
@@ -88,16 +88,16 @@
         "action": "enter",
         "symbol": "ORCL",
         "direction": "long",
-        "price": 108.01,
+        "price": 109.28,
         "prev_close": 98.56,
-        "gap_pct": 9.59,
-        "change_pct": 9.59,
+        "gap_pct": 10.88,
+        "change_pct": 10.88,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 106.39,
-        "target_price": 113.68,
+        "stop_price": 107.64,
+        "target_price": 115.02,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -105,63 +105,45 @@
           "OpenAI Is Reportedly Missing Its Q4 Targets. That’s a Bigger Problem for Cerebras Than for Nvidia",
           "Cybersecurity Is Defying the Tech Sell-Off: 3 Ways to Play It in 2027"
         ],
-        "reason_ro": "Oracle urcă pe fondul depășirii pragului de 10 miliarde de dolari în infrastructura cloud și a cererii puternice pentru centrele de date AI, oferind un catalizator fundamental solid pentru o poziție lungă. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "Oracle înregistrează o creștere solidă de +10.88% susținută de rezultatele puternice din Cloud Infrastructure, care au depășit pragul de 10 miliarde de dolari. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-15T16:41:04.865120+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "COIN",
-        "direction": "short",
-        "price": 89.55,
-        "prev_close": 94.66,
-        "gap_pct": -5.4,
-        "change_pct": -5.4,
-        "stake_dollars": 15.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 90.89,
-        "target_price": 84.85,
-        "expected_profit_dollars": 0.79,
-        "max_loss_dollars": 0.22,
-        "headlines": [
-          "US Prediction Markets Face NYC Scrutiny as 24 States Sue CFTC Over Sports Contracts",
-          "Oracle, Tesla, Anthropic, Cloudflare, and More Stocks That Explain Today’s Market",
-          "Why Bitcoin and Crypto Stocks Are Missing Out on the Tech Rebound"
-        ],
-        "reason_ro": "COIN scade puternic cu 5.40% pe fondul presiunilor de reglementare asupra piețelor de predicție și al vânzărilor de ETF-uri crypto raportate de Cathie Wood, lipsind din raliul sectorului tech. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-15T16:41:28.847399+00:00"
+        "evaluated_at": "2026-12-15T16:51:42.428453+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "ORCL",
-        "price": 108.01,
+        "price": 109.28,
         "prev_close": 98.56,
-        "gap_pct": 9.59,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "IONQ",
-        "price": 30.18,
-        "prev_close": 28.41,
-        "gap_pct": 6.21,
+        "gap_pct": 10.88,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ARM",
-        "price": 160.81,
+        "price": 162.1,
         "prev_close": 151.88,
-        "gap_pct": 5.88,
+        "gap_pct": 6.73,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "IONQ",
+        "price": 30.2,
+        "prev_close": 28.41,
+        "gap_pct": 6.28,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "COIN",
-        "price": 89.55,
+        "price": 89.45,
         "prev_close": 94.66,
-        "gap_pct": -5.4,
+        "gap_pct": -5.5,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "RKLB",
+        "price": 59.91,
+        "prev_close": 56.89,
+        "gap_pct": 5.31,
         "source": "watchlist_snapshot"
       },
       {
@@ -172,17 +154,17 @@
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "PFE",
-        "price": 26.63,
-        "prev_close": 27.94,
-        "gap_pct": -4.69,
-        "source": "watchlist_snapshot"
-      },
-      {
         "symbol": "FIV",
         "price": 25.02,
         "prev_close": 9.73,
         "gap_pct": 157.14,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "PPCB",
+        "price": 4.06,
+        "prev_close": 1.87,
+        "gap_pct": 117.19,
         "source": "alpaca_movers"
       },
       {
@@ -194,20 +176,13 @@
       },
       {
         "symbol": "SPWH",
-        "price": 2.72,
+        "price": 2.71,
         "prev_close": 1.39,
-        "gap_pct": 95.68,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "PPCB",
-        "price": 3.44,
-        "prev_close": 1.87,
-        "gap_pct": 84.02,
+        "gap_pct": 94.96,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-15T16:40:57.889651+00:00",
+    "last_scan_at": "2026-12-15T16:51:31.805966+00:00",
     "telegram_sent_date": "2026-12-15"
   },
   "spy_start_price": 767.64,
