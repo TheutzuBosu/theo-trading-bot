@@ -9,7 +9,7 @@
   "today_pnl_pct": -0.26,
   "current_drawdown_pct": -1.45,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-15T11:09:12.869726-05:00",
+  "updated_at": "2026-12-15T11:10:18.756642-05:00",
   "positions": [],
   "premarket": {
     "updated_at": "2026-12-15T14:25:25.100219+00:00",
@@ -95,44 +95,44 @@
     "top_movers": [
       {
         "symbol": "ORCL",
-        "price": 106.69,
+        "price": 108.33,
         "prev_close": 98.56,
-        "gap_pct": 8.25,
+        "gap_pct": 9.91,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ARM",
-        "price": 159.86,
+        "price": 162.56,
         "prev_close": 151.88,
-        "gap_pct": 5.25,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "RKLB",
-        "price": 59.78,
-        "prev_close": 56.89,
-        "gap_pct": 5.09,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "NIO",
-        "price": 2.63,
-        "prev_close": 2.77,
-        "gap_pct": -5.05,
+        "gap_pct": 7.03,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "IONQ",
-        "price": 29.72,
+        "price": 30.39,
         "prev_close": 28.41,
-        "gap_pct": 4.59,
+        "gap_pct": 6.97,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "PFE",
-        "price": 26.76,
-        "prev_close": 27.94,
-        "gap_pct": -4.22,
+        "symbol": "RKLB",
+        "price": 60.62,
+        "prev_close": 56.89,
+        "gap_pct": 6.56,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "MU",
+        "price": 774.89,
+        "prev_close": 739.78,
+        "gap_pct": 4.75,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "NIO",
+        "price": 2.65,
+        "prev_close": 2.77,
+        "gap_pct": -4.51,
         "source": "watchlist_snapshot"
       },
       {
@@ -151,20 +151,20 @@
       },
       {
         "symbol": "SPWH",
-        "price": 2.73,
+        "price": 2.72,
         "prev_close": 1.39,
-        "gap_pct": 96.04,
+        "gap_pct": 95.68,
         "source": "alpaca_movers"
       },
       {
         "symbol": "PPCB",
-        "price": 3.58,
+        "price": 3.44,
         "prev_close": 1.87,
-        "gap_pct": 91.52,
+        "gap_pct": 84.03,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-15T15:59:46.990438+00:00",
+    "last_scan_at": "2026-12-15T16:10:18.756648+00:00",
     "telegram_sent_date": "2026-12-15"
   },
   "spy_start_price": 767.64,
