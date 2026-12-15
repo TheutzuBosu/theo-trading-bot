@@ -1,10 +1,10 @@
 {
   "meta_samples": 32,
   "meta_active": false,
-  "updated_at": "2026-12-14T15:30:06.209678-05:00",
-  "total_trades_analyzed": 173,
+  "updated_at": "2026-12-15T15:30:08.925971-05:00",
+  "total_trades_analyzed": 180,
   "hourly_multipliers": {
-    "09:00": 0.969,
+    "09:00": 0.893,
     "10:00": 0.932,
     "11:00": 1.0,
     "12:00": 1.0,
@@ -14,10 +14,10 @@
   },
   "retrained_today": false,
   "last_lessons": [
-    "Botul a cumpărat SNOW pe creşterea din AI, dar preţul a scăzut direct în stop-loss fără nicio ezitare pozitivă, aşa că reţinem să fim mai atenţi la volatilitatea intraday a acțiunilor tehnologice.",
-    "Botul a cumpărat inversul pieței (SDS) pe baza unui semnal de scădere, dar prețul a crescut și a lovit stop-loss-ul, generând o mică pierdere; reținem că pariurile contra tendinței principale cer prudență maximă.",
-    "Botul a închis prematur poziția pe MRVL din cauza limitei de timp înainte ca prețul să se miște, obținând totuși un profit mic de 1,1$ (5,11R) datorită unui risc inițial foarte controlat; reținem că trebuie să ajustăm timpii de ieșire pentru a lăsa tranzacțiile câștigătoare să se dezvolte.",
-    "Deși vestea bună de la Keybanc trebuia să urce acțiunea RIOT, botul a închis tranzacția pe timpul expirat cu un profit mic de 0,26$, reținând că momentele favorabile fundamentale au nevoie și de volum rapid pentru a nu bloca capitalul.",
-    "Tranzacția pe TSLA s-a încheiat aproape la zero din cauza expirării timpului alocat, reținând că lipsa volatilității imediate a anulat potențialul optimist al știrilor fundamentale."
+    "Prețul a lovit direct stop-ul fără nicio mișcare favorabilă, așa că reținem să fim mai atenți la momentele de intrare în acțiuni cu volatilitate mare la deschidere.",
+    "Botul a cumpărat pe creștere, dar prețul a lovit direct stop-ul fără nicio ezitare, așa că reținem să fim mai atenți la momentele de intrare după un *gap up* puternic.",
+    "Botul a cumpărat TSLA pe baza veștilor bune, dar prețul a scăzut direct la stop-loss, pierzând 0,22 $; reținem că entuziasmul știrilor nu garantează o creștere imediată și trebuie să acceptăm riscul calculat.",
+    "Deși vestea contractului a fost excelentă, prețul a lovit direct stop-ul fără nicio mișcare în favoarea noastră, așa că reținem să fim mai atenți la momentele de intrare după știri majore.",
+    "Prețul a lovit direct stop-loss-ul fără nicio mișcare în favoarea noastră, așa că reținem să fim mai atenți la momentele de intrare în impulsurile susținute de știri."
   ]
 }
