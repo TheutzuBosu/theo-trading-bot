@@ -9,7 +9,7 @@
   "today_pnl_pct": -0.37,
   "current_drawdown_pct": -1.56,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-15T13:15:40.293639-05:00",
+  "updated_at": "2026-12-15T13:16:44.490759-05:00",
   "positions": [],
   "premarket": {
     "updated_at": "2026-12-15T14:25:25.100219+00:00",
@@ -74,16 +74,16 @@
         "action": "enter",
         "symbol": "ORCL",
         "direction": "long",
-        "price": 109.49,
+        "price": 109.72,
         "prev_close": 98.56,
-        "gap_pct": 11.09,
-        "change_pct": 11.09,
+        "gap_pct": 11.32,
+        "change_pct": 11.32,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 107.85,
-        "target_price": 115.24,
+        "stop_price": 108.07,
+        "target_price": 115.48,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -91,24 +91,24 @@
           "OpenAI Is Reportedly Missing Its Q4 Targets. That’s a Bigger Problem for Cerebras Than for Nvidia",
           "Cybersecurity Is Defying the Tech Sell-Off: 3 Ways to Play It in 2027"
         ],
-        "reason_ro": "Oracle crește cu peste 11% după ce veniturile din infrastructura cloud au depășit pragul de 10 miliarde de dolari, susținută și de extinderea capacității pentru inteligența artificială. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "Oracle urcă cu 11.32% susținut de știrea că infrastructura cloud a depășit 10 miliarde de dolari și expansiunea centrelor de date pentru AI. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-15T18:05:42.657445+00:00"
+        "evaluated_at": "2026-12-15T18:16:53.702714+00:00"
       },
       {
         "action": "enter",
         "symbol": "IONQ",
         "direction": "long",
-        "price": 30.31,
+        "price": 29.94,
         "prev_close": 28.41,
-        "gap_pct": 6.67,
-        "change_pct": 6.67,
+        "gap_pct": 5.37,
+        "change_pct": 5.37,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 29.86,
-        "target_price": 31.9,
+        "stop_price": 29.49,
+        "target_price": 31.51,
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
         "headlines": [
@@ -116,84 +116,109 @@
           "Bank of America Cut Its IonQ Target to $42 From $50. It Still Sees 45% Upside",
           "Quantum Computing Stocks IonQ, Rigetti Computing, and D-Wave Quantum Are Sending Shockwaves Through Wall Street With This $900 Million Warning"
         ],
-        "reason_ro": "IONQ înregistrează o creștere solidă de peste 6%, susținută de extinderea în sectorul de securitate cibernetică și un potențial de creștere estimat la 45% de către Bank of America, în ciuda ajustării țintei de preț. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "IONQ înregistrează o creștere solidă de peste 5% susținută de extinderea în zona de securitate cibernetică și interesul major al pieței pentru acțiunile de computație cuantică, în ciuda ajustării recente a prețului țintă de către BofA. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-15T18:05:54.537539+00:00"
+        "evaluated_at": "2026-12-15T18:17:28.733448+00:00"
+      },
+      {
+        "action": "enter",
+        "symbol": "COIN",
+        "direction": "short",
+        "price": 90.4,
+        "prev_close": 94.66,
+        "gap_pct": -4.5,
+        "change_pct": -4.5,
+        "stake_dollars": 15.0,
+        "rr_ratio": 3.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0525,
+        "stop_price": 91.76,
+        "target_price": 85.65,
+        "expected_profit_dollars": 0.79,
+        "max_loss_dollars": 0.22,
+        "headlines": [
+          "Coinbase’s 25% Collapse Over 1 Month: Goldman Sachs Expects 65% Returns For Buyers at Today’s Price",
+          "CFTC Faces Multistate Lawsuit Over Prediction Market Authority",
+          "Circle Sinks 7%, Coinbase Down 6% as Bitcoin Slides on Rate-Rise Expectations"
+        ],
+        "reason_ro": "Coinbase înregistrează o scădere puternică de -4.50%, alimentată de corecția Bitcoin și presiunea macroeconomică privind ratele dobânzilor, fiind susținută și de sentimentul negativ din știrile recente. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-15T18:17:38.587436+00:00"
       },
       {
         "action": "enter",
         "symbol": "RKLB",
         "direction": "long",
-        "price": 59.51,
+        "price": 59.27,
         "prev_close": 56.89,
-        "gap_pct": 4.61,
-        "change_pct": 4.61,
-        "stake_dollars": 20.0,
+        "gap_pct": 4.18,
+        "change_pct": 4.18,
+        "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 58.62,
-        "target_price": 62.63,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
+        "stop_price": 58.38,
+        "target_price": 62.38,
+        "expected_profit_dollars": 0.79,
+        "max_loss_dollars": 0.22,
         "headlines": [
           "Why Elon Musk’s Orbital Pace Could Push Rocket Lab to $111 in 2027",
           "Rocket Lab (RKLB) Moderated in Q3 with Space Ecosystem Despite Record Backlog",
           "Can Planet Labs Stock Jump 50%?"
         ],
-        "reason_ro": "RKLB înregistrează o creștere solidă de +4.61% susținută de analize favorabile privind potențialul pe termen lung și un portofoliu record de comenzi. Intrare confirmată după trecerea primelor 15 minute ale sesiunii NYSE, cu un risk-reward atractiv. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "RKLB beneficiază de sentiment bullish puternic generat de articole macro despre spațiu și comparații de preț țintă optimiste, menținând un impuls intraday pozitiv de peste 4%. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-15T18:06:21.834203+00:00"
+        "evaluated_at": "2026-12-15T18:17:44.745400+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "ORCL",
-        "price": 109.49,
+        "price": 109.72,
         "prev_close": 98.56,
-        "gap_pct": 11.09,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "IONQ",
-        "price": 30.31,
-        "prev_close": 28.41,
-        "gap_pct": 6.67,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "ARM",
-        "price": 160.98,
-        "prev_close": 151.88,
-        "gap_pct": 5.99,
+        "gap_pct": 11.32,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "NIO",
-        "price": 2.62,
+        "price": 2.6,
         "prev_close": 2.77,
-        "gap_pct": -5.6,
+        "gap_pct": -5.96,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "ARM",
+        "price": 160.47,
+        "prev_close": 151.88,
+        "gap_pct": 5.66,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "IONQ",
+        "price": 29.94,
+        "prev_close": 28.41,
+        "gap_pct": 5.37,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "COIN",
-        "price": 90.09,
+        "price": 90.4,
         "prev_close": 94.66,
-        "gap_pct": -4.83,
+        "gap_pct": -4.5,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "RKLB",
-        "price": 59.51,
+        "price": 59.27,
         "prev_close": 56.89,
-        "gap_pct": 4.61,
+        "gap_pct": 4.18,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "PPCB",
-        "price": 4.97,
+        "price": 4.91,
         "prev_close": 1.87,
-        "gap_pct": 165.87,
+        "gap_pct": 162.67,
         "source": "alpaca_movers"
       },
       {
@@ -204,21 +229,21 @@
         "source": "alpaca_movers"
       },
       {
-        "symbol": "NEWTO",
-        "price": 60.48,
-        "prev_close": 25.03,
-        "gap_pct": 141.63,
-        "source": "alpaca_movers"
-      },
-      {
         "symbol": "MCA",
         "price": 24.92,
         "prev_close": 12.51,
         "gap_pct": 99.2,
         "source": "alpaca_movers"
+      },
+      {
+        "symbol": "SPWH",
+        "price": 2.71,
+        "prev_close": 1.39,
+        "gap_pct": 94.6,
+        "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-15T18:05:40.675121+00:00",
+    "last_scan_at": "2026-12-15T18:16:44.490765+00:00",
     "telegram_sent_date": "2026-12-15"
   },
   "spy_start_price": 767.64,
