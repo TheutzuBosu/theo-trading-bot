@@ -35,7 +35,7 @@
       "initial_risk_dollars": 0.2177,
       "equity_at_entry": 511.45,
       "partial_done": false,
-      "last_price": 375.96,
+      "last_price": 375.965,
       "entry_reason": "Tesla are un impuls puternic de +6.53% susținut de aprobarea mult așteptată a UE pentru sistemul de conducere asistată și de creșterea prețului la Model Y, indicând o putere de preț solidă. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: TSLA LONG -> BUY TSLA (miză ~14.55$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 1.0,
@@ -75,7 +75,7 @@
       "initial_risk_dollars": 0.2312,
       "equity_at_entry": 511.16,
       "partial_done": false,
-      "last_price": 152.37,
+      "last_price": 151.51,
       "entry_reason": "MRVL înregistrează o creștere solidă de +4.15% la deschidere, susținută de sentimentul optimist din sectorul semiconductorilor și de un istoric recent favorabil pe această acțiune, având deja confirmarea prețului peste nivelul de închidere anterioară. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.24 $ / țintă profit +1.08 $). · D33 Scanner: MRVL LONG -> BUY MRVL (miză ~19.39$, R:R 1:4.5)",
       "features": {
         "minute_of_day": 4.0,
