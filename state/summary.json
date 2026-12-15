@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 510.69,
-  "total_pnl": 10.69,
-  "total_pnl_pct": 2.14,
-  "today_pnl": -0.76,
-  "today_pnl_pct": -0.15,
-  "current_drawdown_pct": -1.34,
+  "equity": 510.9,
+  "total_pnl": 10.9,
+  "total_pnl_pct": 2.18,
+  "today_pnl": -0.55,
+  "today_pnl_pct": -0.11,
+  "current_drawdown_pct": -1.3,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-15T09:43:45.775113-05:00",
+  "updated_at": "2026-12-15T09:44:54.354807-05:00",
   "positions": [
     {
       "symbol": "ARM",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-15T09:34:47.905997-05:00",
       "qty": 0.1198,
       "entry_price": 162.182,
-      "current_price": 160.17,
+      "current_price": 161.07,
       "stop": 159.76,
       "initial_stop": 159.76,
-      "unrealized_pnl": -0.24,
-      "unrealized_r": -0.83,
+      "unrealized_pnl": -0.13,
+      "unrealized_r": -0.46,
       "entry_reason": "ARM înregistrează o mișcare tehnică puternică de volum pe un preț de 161.58$ (+6.38%), depășind perioada inițială de zgomot de după deschidere și confirmând un impuls intraday favorabil pentru o poziție lungă. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: ARM LONG -> BUY ARM (miză ~19.38$, R:R 1:3.5)"
     },
     {
@@ -30,11 +30,11 @@
       "entry_time": "2026-12-15T09:34:47.905997-05:00",
       "qty": 0.1259,
       "entry_price": 153.266,
-      "current_price": 152.4,
+      "current_price": 153.1,
       "stop": 151.43,
       "initial_stop": 151.43,
-      "unrealized_pnl": -0.11,
-      "unrealized_r": -0.47,
+      "unrealized_pnl": -0.02,
+      "unrealized_r": -0.09,
       "entry_reason": "MRVL înregistrează o creștere solidă de +4.15% la deschidere, susținută de sentimentul optimist din sectorul semiconductorilor și de un istoric recent favorabil pe această acțiune, având deja confirmarea prețului peste nivelul de închidere anterioară. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.24 $ / țintă profit +1.08 $). · D33 Scanner: MRVL LONG -> BUY MRVL (miză ~19.39$, R:R 1:4.5)"
     },
     {
@@ -43,11 +43,11 @@
       "entry_time": "2026-12-15T09:31:07.812338-05:00",
       "qty": 0.0389,
       "entry_price": 373.276,
-      "current_price": 376.89,
+      "current_price": 377.4495,
       "stop": 367.68,
       "initial_stop": 367.68,
-      "unrealized_pnl": 0.14,
-      "unrealized_r": 0.65,
+      "unrealized_pnl": 0.16,
+      "unrealized_r": 0.75,
       "entry_reason": "Tesla are un impuls puternic de +6.53% susținut de aprobarea mult așteptată a UE pentru sistemul de conducere asistată și de creșterea prețului la Model Y, indicând o putere de preț solidă. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: TSLA LONG -> BUY TSLA (miză ~14.55$, R:R 1:3.5)"
     }
   ],
@@ -112,156 +112,106 @@
     "opportunities": [
       {
         "action": "enter",
-        "symbol": "ORCL",
-        "direction": "long",
-        "price": 108.31,
-        "prev_close": 98.56,
-        "gap_pct": 9.89,
-        "change_pct": 9.89,
-        "stake_dollars": 20.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 106.69,
-        "target_price": 114.0,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
-        "headlines": [
-          "ORCL vs NET: balance sheet and valuation compared",
-          "S&P 500 Premarket Gainers: Oracle Leads With 5.49% Rise",
-          "Oracle Introduces Single-Contract Purchasing Model for Cloud and AI Services"
-        ],
-        "reason_ro": "Oracle conduce creșterile pre-market din S&P 500 (+9.89%) susținută de noul model de contracte pentru Cloud și AI, oferind un impuls intraday puternic. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-15T14:34:49.286258+00:00"
-      },
-      {
-        "action": "enter",
         "symbol": "ARM",
         "direction": "long",
-        "price": 161.58,
+        "price": 160.81,
         "prev_close": 151.88,
-        "gap_pct": 6.38,
-        "change_pct": 6.38,
+        "gap_pct": 5.88,
+        "change_pct": 5.88,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 159.16,
-        "target_price": 170.06,
+        "stop_price": 158.4,
+        "target_price": 169.25,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [],
-        "reason_ro": "ARM înregistrează o mișcare tehnică puternică de volum pe un preț de 161.58$ (+6.38%), depășind perioada inițială de zgomot de după deschidere și confirmând un impuls intraday favorabil pentru o poziție lungă. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "ARM înregistrează o mișcare tehnică puternică pe volum ridicat (+5.88%) în sesiunea activă, depășind zgomotul de la deschidere și confirmând un momentum intraday favorabil pentru o poziție long. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-15T14:34:54.992523+00:00"
+        "evaluated_at": "2026-12-15T14:45:05.405079+00:00"
       },
       {
         "action": "enter",
-        "symbol": "MRVL",
+        "symbol": "TSLA",
         "direction": "long",
-        "price": 153.62,
-        "prev_close": 147.5,
-        "gap_pct": 4.15,
-        "change_pct": 4.15,
+        "price": 377.72,
+        "prev_close": 362.41,
+        "gap_pct": 4.22,
+        "change_pct": 4.22,
         "stake_dollars": 20.0,
-        "rr_ratio": 4.5,
-        "stop_pct": 0.012,
-        "target_pct": 0.054,
-        "stop_price": 151.78,
-        "target_price": 161.92,
-        "expected_profit_dollars": 1.08,
-        "max_loss_dollars": 0.24,
+        "rr_ratio": 3.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0525,
+        "stop_price": 372.05,
+        "target_price": 397.55,
+        "expected_profit_dollars": 1.05,
+        "max_loss_dollars": 0.3,
         "headlines": [
+          "Bill Ackman Holds Uber Through a 29% Slide—Why George Soros Just Bailed",
           "S&P 500 Premarket Gainers: Oracle Leads With 5.49% Rise",
-          "5 Stocks Where Analyst Downgrades May Have Created Buying Opportunities",
-          "8 Stocks' Growth Is About To Boom For The Next Five Years"
+          "Tesla Becomes First Carmaker To Win EU Approval For Self-Driving Software"
         ],
-        "reason_ro": "MRVL înregistrează o creștere solidă de +4.15% la deschidere, susținută de sentimentul optimist din sectorul semiconductorilor și de un istoric recent favorabil pe această acțiune, având deja confirmarea prețului peste nivelul de închidere anterioară. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.24 $ / țintă profit +1.08 $).",
+        "reason_ro": "Tesla a devenit primul producător auto care a obținut aprobarea oficială în UE pentru software-ul de conducere autonomă în toate cele 27 de țări membre, un catalizator fundamental uriaș susținut de o creștere intraday de +4.22%. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-15T14:35:16.367606+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "MU",
-        "direction": "long",
-        "price": 769.75,
-        "prev_close": 739.78,
-        "gap_pct": 4.05,
-        "change_pct": 4.05,
-        "stake_dollars": 20.0,
-        "rr_ratio": 4.5,
-        "stop_pct": 0.012,
-        "target_pct": 0.054,
-        "stop_price": 760.51,
-        "target_price": 811.32,
-        "expected_profit_dollars": 1.08,
-        "max_loss_dollars": 0.24,
-        "headlines": [
-          "S&P 500 Premarket Gainers: Oracle Leads With 5.49% Rise",
-          "Micron Broke Through Its ‘Ceiling.’ Buy, Sell or Hold the Memory Stock Now?",
-          "Jim Cramer: Semis’ Only Edge May Be “How Hated They Are.” Time to Buy Micron Before Thursday?"
-        ],
-        "reason_ro": "Micron înregistrează o creștere solidă de 4.05% susținută de știri pozitive privind reziliența și perspectivele favorabile din sectorul semiconductorilor, depășind nivelurile de rezistență anterioare. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.24 $ / țintă profit +1.08 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-15T14:35:22.441533+00:00"
+        "evaluated_at": "2026-12-15T14:45:19.205413+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "ORCL",
-        "price": 108.31,
+        "price": 107.3,
         "prev_close": 98.56,
-        "gap_pct": 9.89,
+        "gap_pct": 8.87,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ARM",
-        "price": 161.58,
+        "price": 160.81,
         "prev_close": 151.88,
-        "gap_pct": 6.38,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "U",
-        "price": 47.0,
-        "prev_close": 49.63,
-        "gap_pct": -5.3,
+        "gap_pct": 5.88,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "NIO",
-        "price": 2.64,
+        "price": 2.65,
         "prev_close": 2.77,
-        "gap_pct": -4.69,
+        "gap_pct": -4.51,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "TSLA",
+        "price": 377.72,
+        "prev_close": 362.41,
+        "gap_pct": 4.22,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "MRVL",
-        "price": 153.62,
+        "price": 152.84,
         "prev_close": 147.5,
-        "gap_pct": 4.15,
+        "gap_pct": 3.62,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "MU",
-        "price": 769.75,
+        "price": 765.17,
         "prev_close": 739.78,
-        "gap_pct": 4.05,
+        "gap_pct": 3.43,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "AUUD",
-        "price": 3.14,
+        "price": 3.13,
         "prev_close": 1.27,
-        "gap_pct": 147.62,
+        "gap_pct": 146.45,
         "source": "alpaca_movers"
       },
       {
         "symbol": "SPWH",
-        "price": 2.85,
+        "price": 2.83,
         "prev_close": 1.39,
-        "gap_pct": 104.68,
+        "gap_pct": 103.6,
         "source": "alpaca_movers"
       },
       {
@@ -272,14 +222,14 @@
         "source": "alpaca_movers"
       },
       {
-        "symbol": "PPCB",
-        "price": 2.52,
-        "prev_close": 1.87,
-        "gap_pct": 34.54,
+        "symbol": "BDRX",
+        "price": 2.05,
+        "prev_close": 3.16,
+        "gap_pct": -35.15,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-15T14:34:47.906001+00:00",
+    "last_scan_at": "2026-12-15T14:44:54.354811+00:00",
     "telegram_sent_date": "2026-12-15"
   },
   "spy_start_price": 767.64,
