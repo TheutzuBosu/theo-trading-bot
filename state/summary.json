@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 509.77,
-  "total_pnl": 9.77,
+  "equity": 509.74,
+  "total_pnl": 9.74,
   "total_pnl_pct": 1.95,
-  "today_pnl": -1.68,
+  "today_pnl": -1.71,
   "today_pnl_pct": -0.33,
-  "current_drawdown_pct": -1.51,
+  "current_drawdown_pct": -1.52,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-15T12:01:27.313869-05:00",
+  "updated_at": "2026-12-15T12:02:35.288987-05:00",
   "positions": [
     {
       "symbol": "IONQ",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-15T11:30:41.761776-05:00",
       "qty": 0.6601,
       "entry_price": 30.256,
-      "current_price": 30.145,
+      "current_price": 30.1,
       "stop": 29.8,
       "initial_stop": 29.8,
-      "unrealized_pnl": -0.07,
-      "unrealized_r": -0.24,
+      "unrealized_pnl": -0.1,
+      "unrealized_r": -0.34,
       "entry_reason": "IONQ are un impuls pozitiv susținut de extinderea în cybersecurity și menținerea unui potențial de creștere ridicat de către analiști, în ciuda reducerii țintei de preț, cu o lichiditate bună după prima oră de tranzacționare. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: IONQ LONG -> BUY IONQ (miză ~20.00$, R:R 1:3.5)"
     }
   ],
@@ -86,64 +86,57 @@
     "opportunities": [
       {
         "action": "enter",
-        "symbol": "ORCL",
+        "symbol": "RKLB",
         "direction": "long",
-        "price": 109.28,
-        "prev_close": 98.56,
-        "gap_pct": 10.88,
-        "change_pct": 10.88,
+        "price": 59.63,
+        "prev_close": 56.89,
+        "gap_pct": 4.82,
+        "change_pct": 4.82,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 107.64,
-        "target_price": 115.02,
+        "stop_price": 58.74,
+        "target_price": 62.76,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
-          "RedStone Tests Quantum-Resistant Data Feeds for BlackRock’s BUIDL Fund",
-          "OpenAI Is Reportedly Missing Its Q4 Targets. That’s a Bigger Problem for Cerebras Than for Nvidia",
-          "Cybersecurity Is Defying the Tech Sell-Off: 3 Ways to Play It in 2027"
+          "Why Elon Musk’s Orbital Pace Could Push Rocket Lab to $111 in 2027",
+          "Rocket Lab (RKLB) Moderated in Q3 with Space Ecosystem Despite Record Backlog",
+          "Can Planet Labs Stock Jump 50%?"
         ],
-        "reason_ro": "Oracle înregistrează o creștere solidă de +10.88% susținută de rezultatele puternice din Cloud Infrastructure, care au depășit pragul de 10 miliarde de dolari. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "RKLB înregistrează o creștere solidă de +4.82% susținută de analize favorabile privind potențialul de creștere pe termen lung și un portofoliu record de comenzi, menținând un momentum intraday pozitiv. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-15T16:51:42.428453+00:00"
+        "evaluated_at": "2026-12-15T17:03:25.926380+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "ORCL",
-        "price": 109.28,
+        "price": 109.12,
         "prev_close": 98.56,
-        "gap_pct": 10.88,
+        "gap_pct": 10.72,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ARM",
-        "price": 162.1,
+        "price": 161.93,
         "prev_close": 151.88,
-        "gap_pct": 6.73,
+        "gap_pct": 6.61,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "IONQ",
-        "price": 30.2,
+        "price": 30.16,
         "prev_close": 28.41,
-        "gap_pct": 6.28,
+        "gap_pct": 6.14,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "COIN",
-        "price": 89.45,
+        "price": 89.53,
         "prev_close": 94.66,
-        "gap_pct": -5.5,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "RKLB",
-        "price": 59.91,
-        "prev_close": 56.89,
-        "gap_pct": 5.31,
+        "gap_pct": -5.42,
         "source": "watchlist_snapshot"
       },
       {
@@ -154,17 +147,24 @@
         "source": "watchlist_snapshot"
       },
       {
+        "symbol": "RKLB",
+        "price": 59.63,
+        "prev_close": 56.89,
+        "gap_pct": 4.82,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "PPCB",
+        "price": 5.06,
+        "prev_close": 1.87,
+        "gap_pct": 170.68,
+        "source": "alpaca_movers"
+      },
+      {
         "symbol": "FIV",
         "price": 25.02,
         "prev_close": 9.73,
         "gap_pct": 157.14,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "PPCB",
-        "price": 4.06,
-        "prev_close": 1.87,
-        "gap_pct": 117.19,
         "source": "alpaca_movers"
       },
       {
@@ -176,13 +176,13 @@
       },
       {
         "symbol": "SPWH",
-        "price": 2.71,
+        "price": 2.69,
         "prev_close": 1.39,
-        "gap_pct": 94.96,
+        "gap_pct": 93.44,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-15T16:51:31.805966+00:00",
+    "last_scan_at": "2026-12-15T17:02:35.288991+00:00",
     "telegram_sent_date": "2026-12-15"
   },
   "spy_start_price": 767.64,
