@@ -1,17 +1,5 @@
 {
-  "processed_signals": [
-    "MOVER|ARM|2026-12-15|long",
-    "MOVER|IONQ|2026-12-15|long",
-    "MOVER|MRVL|2026-12-15|long",
-    "MOVER|MU|2026-12-15|long",
-    "MOVER|ORCL|2026-12-15|long",
-    "MOVER|RKLB|2026-12-15|long",
-    "MOVER|SHOP|2026-12-15|long",
-    "MOVER|TSLA|2026-12-15|long",
-    "QQQ|2026-12-14T10:11:00-05:00|long",
-    "SPY|2026-12-14T10:11:00-05:00|long",
-    "SPY|2026-12-14T12:29:00-05:00|short"
-  ],
+  "processed_signals": [],
   "open_trades": {},
-  "last_eod_date": "2026-12-14"
+  "last_eod_date": "2026-12-15"
 }
