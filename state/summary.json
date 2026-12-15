@@ -9,7 +9,7 @@
   "today_pnl_pct": -0.37,
   "current_drawdown_pct": -1.56,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-15T14:30:26.433769-05:00",
+  "updated_at": "2026-12-15T14:31:31.095267-05:00",
   "positions": [],
   "premarket": {
     "updated_at": "2026-12-15T14:25:25.100219+00:00",
@@ -72,18 +72,93 @@
     "opportunities": [
       {
         "action": "enter",
-        "symbol": "PFE",
-        "direction": "short",
-        "price": 26.67,
-        "prev_close": 27.94,
-        "gap_pct": -4.55,
-        "change_pct": -4.55,
+        "symbol": "ORCL",
+        "direction": "long",
+        "price": 108.94,
+        "prev_close": 98.56,
+        "gap_pct": 10.54,
+        "change_pct": 10.54,
+        "stake_dollars": 20.0,
+        "rr_ratio": 3.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0525,
+        "stop_price": 107.31,
+        "target_price": 114.66,
+        "expected_profit_dollars": 1.05,
+        "max_loss_dollars": 0.3,
+        "headlines": [
+          "Why Arm Holdings Stock Was Moving Higher Today",
+          "Stock Market Today: Dow Sinks 500 Points On Hot Inflation; Biotech Name Vaults Higher (Live Coverage)",
+          "CoreWeave Rises 5% as Oracle Beat and New Street Buy Ease Funding Fears"
+        ],
+        "reason_ro": "ORCL înregistrează o creștere solidă de peste 10% susținută de rezultate financiare peste așteptări și sentiment pozitiv în sectorul cloud/AI (CoreWeave). Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-15T19:31:36.935379+00:00"
+      },
+      {
+        "action": "enter",
+        "symbol": "IONQ",
+        "direction": "long",
+        "price": 29.93,
+        "prev_close": 28.41,
+        "gap_pct": 5.35,
+        "change_pct": 5.35,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 27.07,
-        "target_price": 25.27,
+        "stop_price": 29.48,
+        "target_price": 31.5,
+        "expected_profit_dollars": 0.79,
+        "max_loss_dollars": 0.22,
+        "headlines": [
+          "Why Should IonQ Stock Holders Watch This One Number?",
+          "Bank of America Cut Its IonQ Target to $42 From $50. It Still Sees 45% Upside",
+          "Quantum Computing Stocks IonQ, Rigetti Computing, and D-Wave Quantum Are Sending Shockwaves Through Wall Street With This $900 Million Warning"
+        ],
+        "reason_ro": "IonQ beneficiază de atenție majoră pe Wall Street datorită expansiunii în securitate cibernetică și menținerii unui potențial de creștere ridicat, în ciuda ajustării recente a prețului țintă de către Bank of America. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-15T19:31:56.427733+00:00"
+      },
+      {
+        "action": "enter",
+        "symbol": "ARM",
+        "direction": "long",
+        "price": 159.58,
+        "prev_close": 151.88,
+        "gap_pct": 5.07,
+        "change_pct": 5.07,
+        "stake_dollars": 20.0,
+        "rr_ratio": 3.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0525,
+        "stop_price": 157.19,
+        "target_price": 167.96,
+        "expected_profit_dollars": 1.05,
+        "max_loss_dollars": 0.3,
+        "headlines": [
+          "Why Arm Holdings Stock Was Moving Higher Today",
+          "Stock Market Today: Dow Sinks 500 Points On Hot Inflation; Biotech Name Vaults Higher (Live Coverage)",
+          "Arm Soars 6% as Oracle Beats and Says Its AI Build-Out Is “Fully Funded”"
+        ],
+        "reason_ro": "ARM crește cu peste 5% susținută de știri pozitive privind expansiunea infrastructurii AI și rezultatele puternice ale Oracle. Sesiunea NYSE fiind în desfășurare, profităm de momentumul favorabil al sectorului tehnologic cu o intrare controlată. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-15T19:32:18.859835+00:00"
+      },
+      {
+        "action": "enter",
+        "symbol": "PFE",
+        "direction": "short",
+        "price": 26.7,
+        "prev_close": 27.94,
+        "gap_pct": -4.46,
+        "change_pct": -4.46,
+        "stake_dollars": 15.0,
+        "rr_ratio": 3.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0525,
+        "stop_price": 27.1,
+        "target_price": 25.3,
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
         "headlines": [
@@ -91,59 +166,59 @@
           "Pfizer Warns of $5 Billion Revenue Hit From Patent Expirations",
           "Pfizer Just Warned of a $5 Billion Patent Hit in 2027. Is Its 6%+ Dividend Still Safe?"
         ],
-        "reason_ro": "PFE înregistrează o scădere puternică de -4.55% și a atins un minim pe 4 luni, fiind presată de avertismentele privind pierderi de 5 miliarde $ din expirarea brevetelor și un an dificil în viitor. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "PFE scade cu 4.46% pe fondul avertismentelor legate de o pierdere de 5 miliarde de dolari din expirarea brevetelor până în 2027, creând un impuls descendent puternic confirmat. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-15T19:21:34.146841+00:00"
+        "evaluated_at": "2026-12-15T19:32:24.543388+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "ORCL",
-        "price": 109.42,
+        "price": 108.94,
         "prev_close": 98.56,
-        "gap_pct": 11.02,
+        "gap_pct": 10.54,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "NIO",
-        "price": 2.6,
+        "price": 2.58,
         "prev_close": 2.77,
-        "gap_pct": -6.32,
+        "gap_pct": -6.68,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "RDW",
-        "price": 5.87,
+        "price": 5.84,
         "prev_close": 6.18,
-        "gap_pct": -5.09,
+        "gap_pct": -5.5,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "IONQ",
-        "price": 29.84,
+        "price": 29.93,
         "prev_close": 28.41,
-        "gap_pct": 5.0,
+        "gap_pct": 5.35,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ARM",
-        "price": 159.41,
+        "price": 159.58,
         "prev_close": 151.88,
-        "gap_pct": 4.96,
+        "gap_pct": 5.07,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "PFE",
-        "price": 26.67,
+        "price": 26.7,
         "prev_close": 27.94,
-        "gap_pct": -4.55,
+        "gap_pct": -4.46,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "NWGL",
-        "price": 8.02,
+        "price": 5.81,
         "prev_close": 2.14,
-        "gap_pct": 274.78,
+        "gap_pct": 171.5,
         "source": "alpaca_movers"
       },
       {
@@ -155,9 +230,9 @@
       },
       {
         "symbol": "PPCB",
-        "price": 4.12,
+        "price": 3.84,
         "prev_close": 1.87,
-        "gap_pct": 120.67,
+        "gap_pct": 105.22,
         "source": "alpaca_movers"
       },
       {
@@ -168,7 +243,7 @@
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-15T19:21:02.459606+00:00",
+    "last_scan_at": "2026-12-15T19:31:31.095271+00:00",
     "telegram_sent_date": "2026-12-15"
   },
   "spy_start_price": 767.64,
