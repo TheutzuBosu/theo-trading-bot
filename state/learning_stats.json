@@ -1,23 +1,23 @@
 {
   "meta_samples": 32,
   "meta_active": false,
-  "updated_at": "2026-12-15T15:30:08.925971-05:00",
-  "total_trades_analyzed": 180,
+  "updated_at": "2026-12-16T15:30:14.335907-05:00",
+  "total_trades_analyzed": 188,
   "hourly_multipliers": {
     "09:00": 0.893,
-    "10:00": 0.932,
+    "10:00": 1.0,
     "11:00": 1.0,
     "12:00": 1.0,
-    "13:00": 0.734,
+    "13:00": 0.927,
     "14:00": 1.0,
     "15:00": 1.0
   },
   "retrained_today": false,
   "last_lessons": [
-    "Prețul a lovit direct stop-ul fără nicio mișcare favorabilă, așa că reținem să fim mai atenți la momentele de intrare în acțiuni cu volatilitate mare la deschidere.",
-    "Botul a cumpărat pe creștere, dar prețul a lovit direct stop-ul fără nicio ezitare, așa că reținem să fim mai atenți la momentele de intrare după un *gap up* puternic.",
-    "Botul a cumpărat TSLA pe baza veștilor bune, dar prețul a scăzut direct la stop-loss, pierzând 0,22 $; reținem că entuziasmul știrilor nu garantează o creștere imediată și trebuie să acceptăm riscul calculat.",
-    "Deși vestea contractului a fost excelentă, prețul a lovit direct stop-ul fără nicio mișcare în favoarea noastră, așa că reținem să fim mai atenți la momentele de intrare după știri majore.",
-    "Prețul a lovit direct stop-loss-ul fără nicio mișcare în favoarea noastră, așa că reținem să fim mai atenți la momentele de intrare în impulsurile susținute de știri."
+    "Botul a închis tranzacția pe COIN la limită de timp cu un profit mic de 0,4 $, reținând că vestea bună n-a generat impulsul așteptat în piață.",
+    "Botul a închis tranzacția pe MRVL la timp (fără mișcare de preț), obținând un profit microscopic de 0,29 $, și reținem că lipsa de volatilitate ne-a blocat capitalul inutil.",
+    "Botul a închis tranzacția pe MU cu un mic profit de 0,45 $ din cauza expirării timpului, reținând că trebuie să evităm ieșirile premature bazate strict pe ceas când impulsul macro este favorabil.",
+    "Am închis tranzacția pe QCOM după expirarea timpului, obținând un profit modest de 0,50 $, și reținem că trebuie să optimizăm ieșirile bazate pe timp pentru a lăsa momentumul să atingă ținta completă.",
+    "Tranzacția a fost închisă prematur din cauza timpului, generând un profit mic de 0,48 $ (2,11R), deși analiza inițială pe știri AI a fost corectă; pe viitor, trebuie să permitem pozițiilor câștigătoare să ruleze în loc să le tăiem devreme."
   ]
 }
