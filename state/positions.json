@@ -5,11 +5,11 @@
     "entry_time": "2026-12-16T10:42:49.656075-05:00",
     "qty": 0.0425,
     "entry_price": 438.644,
-    "current_price": 433.125,
+    "current_price": 433.29,
     "stop": 432.06,
     "initial_stop": 432.06,
     "unrealized_pnl": -0.23,
-    "unrealized_r": -0.84,
+    "unrealized_r": -0.81,
     "entry_reason": "AMD înregistrează o creștere puternică de +5.63%, susținută de optimismul generat în sectorul semiconductorilor după discuțiile dintre SUA și China privind cooperarea în domeniu. Având în vedere că sesiunea a trecut de primele 15 minute și există un impuls pozitiv susținut în piață, oportunitatea este favorabilă pentru un trade long. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: AMD LONG -> BUY AMD (miză ~18.64$, R:R 1:3.5)"
   },
   {
@@ -18,11 +18,11 @@
     "entry_time": "2026-12-16T11:04:17.091146-05:00",
     "qty": 0.0192,
     "entry_price": 781.428,
-    "current_price": 778.7892,
+    "current_price": 779.665,
     "stop": 769.7,
     "initial_stop": 769.7,
-    "unrealized_pnl": -0.05,
-    "unrealized_r": -0.22,
+    "unrealized_pnl": -0.03,
+    "unrealized_r": -0.15,
     "entry_reason": "Micron (MU) beneficiază de un impuls puternic susținut de știri macroeconomice și sectoriale pozitive privind cooperarea SUA-China și perspective excepționale pentru piața memoriilor AI. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MU LONG -> BUY MU (miză ~15.00$, R:R 1:3.5)"
   },
   {
@@ -31,11 +31,11 @@
     "entry_time": "2026-12-16T10:32:15.772356-05:00",
     "qty": 0.1217,
     "entry_price": 153.192,
-    "current_price": 152.3601,
+    "current_price": 152.45,
     "stop": 150.89,
     "initial_stop": 150.89,
-    "unrealized_pnl": -0.1,
-    "unrealized_r": -0.36,
+    "unrealized_pnl": -0.09,
+    "unrealized_r": -0.32,
     "entry_reason": "QCOM înregistrează o creștere solidă de 5.06% susținută de achiziția aiMotive și optimismul generat de discuțiile geopolitice favorabile exportului de cipuri. Având în vedere că am trecut de primele 15 minute ale sesiunii, momentumul este favorabil unei poziții long. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: QCOM LONG -> BUY QCOM (miză ~18.64$, R:R 1:3.5)"
   }
 ]
