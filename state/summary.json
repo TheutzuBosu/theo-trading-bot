@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 509.19,
-  "total_pnl": 9.19,
-  "total_pnl_pct": 1.84,
-  "today_pnl": -0.33,
-  "today_pnl_pct": -0.06,
-  "current_drawdown_pct": -1.63,
+  "equity": 508.94,
+  "total_pnl": 8.94,
+  "total_pnl_pct": 1.79,
+  "today_pnl": -0.58,
+  "today_pnl_pct": -0.11,
+  "current_drawdown_pct": -1.68,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-16T11:24:20.671697-05:00",
+  "updated_at": "2026-12-16T11:25:33.680405-05:00",
   "positions": [
     {
       "symbol": "AMD",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-16T10:42:49.656075-05:00",
       "qty": 0.0425,
       "entry_price": 438.644,
-      "current_price": 435.42,
+      "current_price": 433.5425,
       "stop": 432.06,
       "initial_stop": 432.06,
-      "unrealized_pnl": -0.14,
-      "unrealized_r": -0.49,
+      "unrealized_pnl": -0.22,
+      "unrealized_r": -0.77,
       "entry_reason": "AMD înregistrează o creștere puternică de +5.63%, susținută de optimismul generat în sectorul semiconductorilor după discuțiile dintre SUA și China privind cooperarea în domeniu. Având în vedere că sesiunea a trecut de primele 15 minute și există un impuls pozitiv susținut în piață, oportunitatea este favorabilă pentru un trade long. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: AMD LONG -> BUY AMD (miză ~18.64$, R:R 1:3.5)"
     },
     {
@@ -30,11 +30,11 @@
       "entry_time": "2026-12-16T11:15:01.926489-05:00",
       "qty": 0.1769,
       "entry_price": 84.79,
-      "current_price": 85.31,
+      "current_price": 85.13,
       "stop": 83.51,
       "initial_stop": 83.51,
-      "unrealized_pnl": 0.09,
-      "unrealized_r": 0.41,
+      "unrealized_pnl": 0.06,
+      "unrealized_r": 0.27,
       "entry_reason": "Coinbase a adăugat ETF-urile BlackRock pe platforma sa Base, iar Cathie Wood a achiziționat acțiuni pe fondul atingerii minimului de 52 de săptămâni, oferind un catalizator fundamental solid pentru o recuperare intraday. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: COIN LONG -> BUY COIN (miză ~15.00$, R:R 1:3.5)"
     },
     {
@@ -43,11 +43,11 @@
       "entry_time": "2026-12-16T11:04:17.091146-05:00",
       "qty": 0.0192,
       "entry_price": 781.428,
-      "current_price": 782.55,
+      "current_price": 779.485,
       "stop": 769.7,
       "initial_stop": 769.7,
-      "unrealized_pnl": 0.02,
-      "unrealized_r": 0.1,
+      "unrealized_pnl": -0.04,
+      "unrealized_r": -0.17,
       "entry_reason": "Micron (MU) beneficiază de un impuls puternic susținut de știri macroeconomice și sectoriale pozitive privind cooperarea SUA-China și perspective excepționale pentru piața memoriilor AI. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MU LONG -> BUY MU (miză ~15.00$, R:R 1:3.5)"
     },
     {
@@ -56,11 +56,11 @@
       "entry_time": "2026-12-16T10:32:15.772356-05:00",
       "qty": 0.1217,
       "entry_price": 153.192,
-      "current_price": 152.43,
+      "current_price": 151.78,
       "stop": 150.89,
       "initial_stop": 150.89,
-      "unrealized_pnl": -0.09,
-      "unrealized_r": -0.33,
+      "unrealized_pnl": -0.17,
+      "unrealized_r": -0.61,
       "entry_reason": "QCOM înregistrează o creștere solidă de 5.06% susținută de achiziția aiMotive și optimismul generat de discuțiile geopolitice favorabile exportului de cipuri. Având în vedere că am trecut de primele 15 minute ale sesiunii, momentumul este favorabil unei poziții long. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: QCOM LONG -> BUY QCOM (miză ~18.64$, R:R 1:3.5)"
     }
   ],
@@ -177,23 +177,9 @@
     "top_movers": [
       {
         "symbol": "RKLB",
-        "price": 51.25,
+        "price": 51.46,
         "prev_close": 57.03,
-        "gap_pct": -10.14,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "ARM",
-        "price": 166.61,
-        "prev_close": 156.35,
-        "gap_pct": 6.56,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "LUNR",
-        "price": 8.14,
-        "prev_close": 8.7,
-        "gap_pct": -6.44,
+        "gap_pct": -9.77,
         "source": "watchlist_snapshot"
       },
       {
@@ -204,49 +190,63 @@
         "source": "watchlist_snapshot"
       },
       {
+        "symbol": "ARM",
+        "price": 165.85,
+        "prev_close": 156.35,
+        "gap_pct": 6.07,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "LUNR",
+        "price": 8.19,
+        "prev_close": 8.7,
+        "gap_pct": -5.92,
+        "source": "watchlist_snapshot"
+      },
+      {
         "symbol": "COIN",
-        "price": 85.1,
+        "price": 85.2,
         "prev_close": 90.25,
-        "gap_pct": -5.71,
+        "gap_pct": -5.6,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "MU",
-        "price": 784.22,
+        "price": 782.36,
         "prev_close": 743.51,
-        "gap_pct": 5.48,
+        "gap_pct": 5.23,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "MB",
-        "price": 4.71,
-        "prev_close": 3.06,
-        "gap_pct": 54.08,
-        "source": "alpaca_movers"
-      },
-      {
         "symbol": "TRIB",
-        "price": 2.62,
-        "prev_close": 5.48,
-        "gap_pct": -52.15,
+        "price": 2.45,
+        "prev_close": 5.47,
+        "gap_pct": -55.25,
         "source": "alpaca_movers"
       },
       {
         "symbol": "SKIL",
-        "price": 2.62,
+        "price": 2.72,
         "prev_close": 1.78,
-        "gap_pct": 47.19,
+        "gap_pct": 52.81,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "MB",
+        "price": 4.6,
+        "prev_close": 3.06,
+        "gap_pct": 50.33,
         "source": "alpaca_movers"
       },
       {
         "symbol": "HCAI",
-        "price": 3.4,
+        "price": 3.49,
         "prev_close": 2.47,
-        "gap_pct": 37.65,
+        "gap_pct": 41.3,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-16T16:15:01.926494+00:00",
+    "last_scan_at": "2026-12-16T16:25:33.680408+00:00",
     "telegram_sent_date": "2026-12-15"
   },
   "spy_start_price": 767.64,
