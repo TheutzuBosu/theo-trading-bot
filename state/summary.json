@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 511.65,
-  "total_pnl": 11.65,
-  "total_pnl_pct": 2.33,
-  "today_pnl": 2.13,
-  "today_pnl_pct": 0.42,
-  "current_drawdown_pct": -1.15,
+  "equity": 511.89,
+  "total_pnl": 11.89,
+  "total_pnl_pct": 2.38,
+  "today_pnl": 2.37,
+  "today_pnl_pct": 0.47,
+  "current_drawdown_pct": -1.11,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-16T14:58:11.551387-05:00",
+  "updated_at": "2026-12-16T14:59:17.861599-05:00",
   "positions": [
     {
       "symbol": "AMD",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-16T10:42:49.656075-05:00",
       "qty": 0.0425,
       "entry_price": 438.644,
-      "current_price": 451.7794,
+      "current_price": 452.985,
       "stop": 432.06,
       "initial_stop": 432.06,
-      "unrealized_pnl": 0.56,
-      "unrealized_r": 2.0,
+      "unrealized_pnl": 0.61,
+      "unrealized_r": 2.18,
       "entry_reason": "AMD înregistrează o creștere puternică de +5.63%, susținută de optimismul generat în sectorul semiconductorilor după discuțiile dintre SUA și China privind cooperarea în domeniu. Având în vedere că sesiunea a trecut de primele 15 minute și există un impuls pozitiv susținut în piață, oportunitatea este favorabilă pentru un trade long. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: AMD LONG -> BUY AMD (miză ~18.64$, R:R 1:3.5)"
     },
     {
@@ -30,11 +30,11 @@
       "entry_time": "2026-12-16T13:33:35.766198-05:00",
       "qty": 0.0881,
       "entry_price": 166.688,
-      "current_price": 170.99,
+      "current_price": 171.34,
       "stop": 164.19,
       "initial_stop": 164.19,
-      "unrealized_pnl": 0.38,
-      "unrealized_r": 1.72,
+      "unrealized_pnl": 0.41,
+      "unrealized_r": 1.86,
       "entry_reason": "Acțiunea ARM înregistrează o creștere puternică de +6.43%, susținută de un catalizator pozitiv de interes general în presă, în ciuda scăderilor recente din ultimele 30 de zile. Având în psia sesiunii principale bine stabilită după ora 13:34 ET, mișcarea oferă un impuls intraday favorabil pentru o poziție lungă, respectând managementul riscului. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: ARM LONG -> BUY ARM (miză ~14.68$, R:R 1:3.5)"
     },
     {
@@ -43,11 +43,11 @@
       "entry_time": "2026-12-16T11:15:01.926489-05:00",
       "qty": 0.1769,
       "entry_price": 84.79,
-      "current_price": 86.47,
+      "current_price": 86.6459,
       "stop": 83.51,
       "initial_stop": 83.51,
-      "unrealized_pnl": 0.3,
-      "unrealized_r": 1.31,
+      "unrealized_pnl": 0.33,
+      "unrealized_r": 1.45,
       "entry_reason": "Coinbase a adăugat ETF-urile BlackRock pe platforma sa Base, iar Cathie Wood a achiziționat acțiuni pe fondul atingerii minimului de 52 de săptămâni, oferind un catalizator fundamental solid pentru o recuperare intraday. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: COIN LONG -> BUY COIN (miză ~15.00$, R:R 1:3.5)"
     },
     {
@@ -56,11 +56,11 @@
       "entry_time": "2026-12-16T14:26:12.403681-05:00",
       "qty": 0.1263,
       "entry_price": 158.314,
-      "current_price": 158.54,
+      "current_price": 158.8002,
       "stop": 155.93,
       "initial_stop": 155.93,
-      "unrealized_pnl": 0.03,
-      "unrealized_r": 0.09,
+      "unrealized_pnl": 0.06,
+      "unrealized_r": 0.2,
       "entry_reason": "Marvell înregistrează o creștere solidă de peste 6% pe fondul relansării sectorului de semiconductori și al optimismului generat de posibilele exporturi avantajoase către China, catalizator susținut și de listarea în preferințele BofA. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: MRVL LONG -> BUY MRVL (miză ~20.00$, R:R 1:3.5)"
     },
     {
@@ -69,11 +69,11 @@
       "entry_time": "2026-12-16T11:04:17.091146-05:00",
       "qty": 0.0192,
       "entry_price": 781.428,
-      "current_price": 801.79,
+      "current_price": 802.22,
       "stop": 769.7,
       "initial_stop": 769.7,
-      "unrealized_pnl": 0.39,
-      "unrealized_r": 1.74,
+      "unrealized_pnl": 0.4,
+      "unrealized_r": 1.77,
       "entry_reason": "Micron (MU) beneficiază de un impuls puternic susținut de știri macroeconomice și sectoriale pozitive privind cooperarea SUA-China și perspective excepționale pentru piața memoriilor AI. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MU LONG -> BUY MU (miză ~15.00$, R:R 1:3.5)"
     },
     {
@@ -82,11 +82,11 @@
       "entry_time": "2026-12-16T10:32:15.772356-05:00",
       "qty": 0.1217,
       "entry_price": 153.192,
-      "current_price": 155.755,
+      "current_price": 156.15,
       "stop": 150.89,
       "initial_stop": 150.89,
-      "unrealized_pnl": 0.31,
-      "unrealized_r": 1.11,
+      "unrealized_pnl": 0.36,
+      "unrealized_r": 1.28,
       "entry_reason": "QCOM înregistrează o creștere solidă de 5.06% susținută de achiziția aiMotive și optimismul generat de discuțiile geopolitice favorabile exportului de cipuri. Având în vedere că am trecut de primele 15 minute ale sesiunii, momentumul este favorabil unei poziții long. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: QCOM LONG -> BUY QCOM (miză ~18.64$, R:R 1:3.5)"
     },
     {
@@ -95,11 +95,11 @@
       "entry_time": "2026-12-16T11:47:01.877904-05:00",
       "qty": 0.6696,
       "entry_price": 22.398,
-      "current_price": 22.985,
+      "current_price": 23.02,
       "stop": 22.06,
       "initial_stop": 22.06,
-      "unrealized_pnl": 0.39,
-      "unrealized_r": 1.74,
+      "unrealized_pnl": 0.42,
+      "unrealized_r": 1.84,
       "entry_reason": "SMCI înregistrează o creștere solidă de peste 6% susținută de știri pozitive privind sectorul AI (creșterea veniturilor Jabil și lansarea unui nou server de stocare AI de mare densitate), depășind perioada de volatilitate inițială de la deschidere. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: SMCI LONG -> BUY SMCI (miză ~15.00$, R:R 1:3.5)"
     }
   ],
@@ -166,16 +166,16 @@
         "action": "enter",
         "symbol": "SMCI",
         "direction": "long",
-        "price": 22.91,
+        "price": 23.0,
         "prev_close": 21.08,
-        "gap_pct": 8.66,
-        "change_pct": 8.66,
+        "gap_pct": 9.08,
+        "change_pct": 9.08,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 22.57,
-        "target_price": 24.11,
+        "stop_price": 22.66,
+        "target_price": 24.21,
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
         "headlines": [
@@ -183,24 +183,24 @@
           "Super Micro Computer (SMCI) Unveils High Density All Flash AI Storage Server",
           "Nvidia CEO Jensen Huang admitted to additional affairs during House Intelligence hearing: Report"
         ],
-        "reason_ro": "SMCI urcă susținut de sentimentul pozitiv din sectorul AI generat de rezultatele Jabil și noul server de stocare AI, având un impuls intraday puternic de +8.66% după trecerea de primele 15 minute. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "SMCI beneficiază de sentimentul pozitiv din sectorul AI generat de rezultatele puternice ale Jabil și de lansarea noului server de stocare AI de înaltă densitate. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-16T19:48:34.561054+00:00"
+        "evaluated_at": "2026-12-16T19:59:25.088575+00:00"
       },
       {
         "action": "enter",
         "symbol": "AMD",
         "direction": "long",
-        "price": 450.96,
+        "price": 451.95,
         "prev_close": 415.79,
-        "gap_pct": 8.46,
-        "change_pct": 8.46,
+        "gap_pct": 8.7,
+        "change_pct": 8.7,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 444.2,
-        "target_price": 474.64,
+        "stop_price": 445.17,
+        "target_price": 475.68,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -208,24 +208,24 @@
           "Intel Stocks Climb 3.52% With Chip Rally Though Export Readout Changes Little for It",
           "AMD Stocks Climb 4.99% as China Readout Lifts Hopes for Wider Chip Exports"
         ],
-        "reason_ro": "AMD urcă susținută de știrile pozitive privind reluarea discuțiilor SUA-China și speranțele pentru exporturi de cipuri. Sesiunea este deja avansată, oferind o confirmare a impulsului de preț după deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "AMD urcă cu 8.70% susținută de știrile pozitive privind reluarea exporturilor de cipuri în China în urma discuțiilor Trump-Xi, menținând un impuls intraday puternic. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-16T19:48:40.195632+00:00"
+        "evaluated_at": "2026-12-16T19:59:38.789491+00:00"
       },
       {
         "action": "enter",
         "symbol": "MU",
         "direction": "long",
-        "price": 800.98,
+        "price": 801.35,
         "prev_close": 743.51,
-        "gap_pct": 7.73,
-        "change_pct": 7.73,
+        "gap_pct": 7.78,
+        "change_pct": 7.78,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 788.97,
-        "target_price": 843.03,
+        "stop_price": 789.33,
+        "target_price": 843.42,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -233,24 +233,24 @@
           "Stock Market Midday, Dec. 16: Markets Muted, Micron Gains 6%",
           "Micron Soars 12% in a Week Before Earnings as RBC Sees the DRAM Upcycle Running “Another 4-5 Quarters”"
         ],
-        "reason_ro": "Micron înregistrează o creștere solidă de peste 7.7%, susținută de optimismul privind ciclul DRAM și cererea puternică pentru infrastructura AI (inclusiv acordul cu Apple și perspectivele pozitive de la RBC). Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "Micron înregistrează o creștere puternică susținută de optimismul privind infrastructura AI, un ciclu DRAM extins estimat de RBC și un acord semnificativ cu Apple. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-16T19:48:45.895804+00:00"
+        "evaluated_at": "2026-12-16T19:59:44.704493+00:00"
       },
       {
         "action": "enter",
         "symbol": "QCOM",
         "direction": "long",
-        "price": 155.85,
+        "price": 155.83,
         "prev_close": 145.95,
-        "gap_pct": 6.78,
-        "change_pct": 6.78,
+        "gap_pct": 6.77,
+        "change_pct": 6.77,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 153.51,
-        "target_price": 164.03,
+        "stop_price": 153.49,
+        "target_price": 164.01,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -258,24 +258,24 @@
           "Apple Is Up 18% in a Year. Citi Sees Another 22%",
           "QUALCOMM Incorporated (QCOM) Is a Trending Stock: Facts to Know Before Betting on It"
         ],
-        "reason_ro": "QCOM înregistrează o creștere solidă de +6.78% susținută de finalizarea achiziției aiMotive și interesul ridicat al investitorilor pentru divizia sa de conducere autonomă. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "QCOM înregistrează o creștere solidă de +6.77% susținută de finalizarea achiziției aiMotive de la Stellantis, consolidându-și poziția în segmentul de conducere autonomă. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-16T19:49:01.548724+00:00"
+        "evaluated_at": "2026-12-16T19:59:56.946328+00:00"
       },
       {
         "action": "enter",
         "symbol": "MRVL",
         "direction": "long",
-        "price": 157.76,
+        "price": 158.5,
         "prev_close": 149.28,
-        "gap_pct": 5.68,
-        "change_pct": 5.68,
+        "gap_pct": 6.18,
+        "change_pct": 6.18,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 155.39,
-        "target_price": 166.04,
+        "stop_price": 156.12,
+        "target_price": 166.82,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -283,84 +283,84 @@
           "Micron, Nvidia, GE Vernova, Caterpillar, Jabil, and More Stocks That Explain Today’s Market",
           "Marvell Rises 5% as Chip Stocks Rally on Report of Trump’s Willingness to Export More Chips to China"
         ],
-        "reason_ro": "Marvell înregistrează o creștere solidă de peste 5%, susținută de raliul sectorului de semiconductori generat de perspectivele favorabile ale BofA și de relaxarea potențială a exporturilor către China. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "Marvell înregistrează o creștere solidă susținută de optimismul sectorului de semiconductori, alimentat de relpo-urile pozitive privind exporturile către China și recomandările favorabile ale analiștilor, confirmate de acțiunea prețului după deschiderea sesiunii. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-16T19:49:07.308800+00:00"
+        "evaluated_at": "2026-12-16T20:00:09.835997+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "ARM",
-        "price": 170.29,
+        "price": 171.07,
         "prev_close": 156.35,
-        "gap_pct": 8.91,
+        "gap_pct": 9.41,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "SMCI",
-        "price": 22.91,
+        "price": 23.0,
         "prev_close": 21.08,
-        "gap_pct": 8.66,
+        "gap_pct": 9.08,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "AMD",
-        "price": 450.96,
+        "price": 451.95,
         "prev_close": 415.79,
-        "gap_pct": 8.46,
+        "gap_pct": 8.7,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "MU",
-        "price": 800.98,
+        "price": 801.35,
         "prev_close": 743.51,
-        "gap_pct": 7.73,
+        "gap_pct": 7.78,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "QCOM",
-        "price": 155.85,
+        "price": 155.83,
         "prev_close": 145.95,
-        "gap_pct": 6.78,
+        "gap_pct": 6.77,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "MRVL",
-        "price": 157.76,
+        "price": 158.5,
         "prev_close": 149.28,
-        "gap_pct": 5.68,
+        "gap_pct": 6.18,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "SKIL",
-        "price": 3.39,
+        "price": 3.46,
         "prev_close": 1.78,
-        "gap_pct": 90.44,
+        "gap_pct": 94.38,
         "source": "alpaca_movers"
       },
       {
         "symbol": "MB",
-        "price": 5.05,
+        "price": 5.34,
         "prev_close": 3.06,
-        "gap_pct": 64.94,
+        "gap_pct": 74.67,
         "source": "alpaca_movers"
       },
       {
         "symbol": "TRIB",
-        "price": 2.23,
+        "price": 2.2,
         "prev_close": 5.47,
-        "gap_pct": -59.36,
+        "gap_pct": -59.84,
         "source": "alpaca_movers"
       },
       {
         "symbol": "HCAI",
-        "price": 3.65,
+        "price": 3.61,
         "prev_close": 2.47,
-        "gap_pct": 47.74,
+        "gap_pct": 46.15,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-16T19:48:21.686530+00:00",
+    "last_scan_at": "2026-12-16T19:59:17.861608+00:00",
     "telegram_sent_date": "2026-12-15"
   },
   "spy_start_price": 767.64,
