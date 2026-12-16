@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "symbol": "RKLB",
+    "direction": "long",
+    "entry_time": "2026-12-16T10:22:14.300537-05:00",
+    "qty": 0.2621,
+    "entry_price": 53.402,
+    "current_price": 53.365,
+    "stop": 52.6,
+    "initial_stop": 52.6,
+    "unrealized_pnl": -0.01,
+    "unrealized_r": -0.05,
+    "entry_reason": "Rocket Lab beneficiază de confirmarea a 16 lansări contractate pentru racheta Neutron, consolidându-și poziția competitivă pe piață, în ciuda corecției generale de -6.51% de la deschidere. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: RKLB LONG -> BUY RKLB (miză ~13.98$, R:R 1:3.5)"
+  }
+]
