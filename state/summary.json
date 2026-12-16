@@ -9,7 +9,7 @@
   "today_pnl_pct": 0.0,
   "current_drawdown_pct": -1.56,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-16T09:49:56.990474-05:00",
+  "updated_at": "2026-12-16T09:51:01.383471-05:00",
   "positions": [],
   "premarket": {
     "updated_at": "2026-12-15T14:25:25.100219+00:00",
@@ -98,59 +98,66 @@
     ],
     "top_movers": [
       {
-        "symbol": "ARM",
-        "price": 169.74,
-        "prev_close": 156.35,
-        "gap_pct": 8.56,
+        "symbol": "RKLB",
+        "price": 53.02,
+        "prev_close": 57.03,
+        "gap_pct": -7.03,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "MU",
-        "price": 793.28,
-        "prev_close": 743.51,
-        "gap_pct": 6.69,
+        "symbol": "ARM",
+        "price": 166.46,
+        "prev_close": 156.35,
+        "gap_pct": 6.46,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "SMCI",
-        "price": 22.49,
+        "price": 22.41,
         "prev_close": 21.08,
-        "gap_pct": 6.69,
+        "gap_pct": 6.31,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "MU",
+        "price": 784.42,
+        "prev_close": 743.51,
+        "gap_pct": 5.5,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "ASML",
+        "price": 1330.09,
+        "prev_close": 1272.27,
+        "gap_pct": 4.55,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "AMD",
-        "price": 438.89,
+        "price": 434.1,
         "prev_close": 415.79,
-        "gap_pct": 5.56,
+        "gap_pct": 4.4,
         "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "INTC",
-        "price": 54.1,
-        "prev_close": 51.32,
-        "gap_pct": 5.42,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "MRVL",
-        "price": 157.13,
-        "prev_close": 149.28,
-        "gap_pct": 5.26,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "SKIL",
-        "price": 2.87,
-        "prev_close": 1.78,
-        "gap_pct": 61.23,
-        "source": "alpaca_movers"
       },
       {
         "symbol": "HCAI",
-        "price": 3.67,
+        "price": 3.75,
         "prev_close": 2.47,
-        "gap_pct": 48.58,
+        "gap_pct": 51.82,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "SKIL",
+        "price": 2.68,
+        "prev_close": 1.78,
+        "gap_pct": 50.55,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "NEWTO",
+        "price": 37.9,
+        "prev_close": 26.0,
+        "gap_pct": 45.77,
         "source": "alpaca_movers"
       },
       {
@@ -159,16 +166,9 @@
         "prev_close": 3.06,
         "gap_pct": 38.24,
         "source": "alpaca_movers"
-      },
-      {
-        "symbol": "CUVL",
-        "price": 3.34,
-        "prev_close": 5.16,
-        "gap_pct": -35.27,
-        "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-16T14:40:42.285254+00:00",
+    "last_scan_at": "2026-12-16T14:51:01.383478+00:00",
     "telegram_sent_date": "2026-12-15"
   },
   "spy_start_price": 767.64,
