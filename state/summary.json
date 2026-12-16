@@ -2,15 +2,29 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 509.3,
-  "total_pnl": 9.3,
+  "equity": 509.29,
+  "total_pnl": 9.29,
   "total_pnl_pct": 1.86,
-  "today_pnl": -0.22,
-  "today_pnl_pct": -0.04,
+  "today_pnl": -0.23,
+  "today_pnl_pct": -0.05,
   "current_drawdown_pct": -1.61,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-16T10:31:44.243383-05:00",
-  "positions": [],
+  "updated_at": "2026-12-16T10:32:15.772356-05:00",
+  "positions": [
+    {
+      "symbol": "QCOM",
+      "direction": "long",
+      "entry_time": "2026-12-16T10:32:15.772356-05:00",
+      "qty": 0.1217,
+      "entry_price": 153.192,
+      "current_price": 153.09,
+      "stop": 150.89,
+      "initial_stop": 150.89,
+      "unrealized_pnl": -0.01,
+      "unrealized_r": -0.04,
+      "entry_reason": "QCOM înregistrează o creștere solidă de 5.06% susținută de achiziția aiMotive și optimismul generat de discuțiile geopolitice favorabile exportului de cipuri. Având în vedere că am trecut de primele 15 minute ale sesiunii, momentumul este favorabil unei poziții long. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: QCOM LONG -> BUY QCOM (miză ~18.64$, R:R 1:3.5)"
+    }
+  ],
   "premarket": {
     "updated_at": "2026-12-15T14:25:25.100219+00:00",
     "risk_regime": "NORMAL",
@@ -74,16 +88,16 @@
         "action": "enter",
         "symbol": "RKLB",
         "direction": "long",
-        "price": 53.32,
+        "price": 51.66,
         "prev_close": 57.03,
-        "gap_pct": -6.51,
-        "change_pct": -6.51,
+        "gap_pct": -9.42,
+        "change_pct": -9.42,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 52.52,
-        "target_price": 56.12,
+        "stop_price": 50.89,
+        "target_price": 54.37,
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
         "headlines": [
@@ -91,84 +105,109 @@
           "Amazon Books 28 Firm Launches on Relativity’s Rocket. Rocket Lab’s Neutron Has 16 in All",
           "Own Rocket Lab Stock? Should You Be Worried?"
         ],
-        "reason_ro": "Rocket Lab beneficiază de confirmarea a 16 lansări contractate pentru racheta Neutron, consolidându-și poziția competitivă pe piață, în ciuda corecției generale de -6.51% de la deschidere. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "RKLB înregistrează o corecție de -9.42% până la 51.66$, deși compania are un catalizator fundamental puternic prin contractul pentru racheta Neutron (16 lansări confirmate) și perspective pe termen lung. Având în vedere că am trecut de primele 15 minute ale sesiunii și prețul este puternic redus pe fondul unui zgomot de piață, căutăm un punct de intrare long cu confirmare de price action pentru un rebound intraday controlat. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-16T15:22:33.416508+00:00"
+        "evaluated_at": "2026-12-16T15:32:17.666044+00:00"
+      },
+      {
+        "action": "enter",
+        "symbol": "QCOM",
+        "direction": "long",
+        "price": 153.33,
+        "prev_close": 145.95,
+        "gap_pct": 5.06,
+        "change_pct": 5.06,
+        "stake_dollars": 20.0,
+        "rr_ratio": 3.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0525,
+        "stop_price": 151.03,
+        "target_price": 161.38,
+        "expected_profit_dollars": 1.05,
+        "max_loss_dollars": 0.3,
+        "headlines": [
+          "Qualcomm wraps up acquisition of aiMotive from Stellantis",
+          "Is Qualcomm Stock As Undervalued As It Looks?",
+          "Meta vs. Qualcomm: Brad Gerstner’s Full Exit Reveals Where AI Margins Live"
+        ],
+        "reason_ro": "QCOM înregistrează o creștere solidă de 5.06% susținută de achiziția aiMotive și optimismul generat de discuțiile geopolitice favorabile exportului de cipuri. Având în vedere că am trecut de primele 15 minute ale sesiunii, momentumul este favorabil unei poziții long. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-16T15:32:46.693033+00:00"
       }
     ],
     "top_movers": [
       {
+        "symbol": "RKLB",
+        "price": 51.66,
+        "prev_close": 57.03,
+        "gap_pct": -9.42,
+        "source": "watchlist_snapshot"
+      },
+      {
         "symbol": "ARM",
-        "price": 168.04,
+        "price": 168.03,
         "prev_close": 156.35,
         "gap_pct": 7.47,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "MU",
-        "price": 792.76,
-        "prev_close": 743.51,
-        "gap_pct": 6.62,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "RKLB",
-        "price": 53.32,
-        "prev_close": 57.03,
-        "gap_pct": -6.51,
-        "source": "watchlist_snapshot"
-      },
-      {
         "symbol": "AMD",
-        "price": 441.61,
+        "price": 442.28,
         "prev_close": 415.79,
-        "gap_pct": 6.21,
+        "gap_pct": 6.37,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "MU",
+        "price": 787.78,
+        "prev_close": 743.51,
+        "gap_pct": 5.95,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "SMCI",
-        "price": 22.34,
+        "price": 22.3,
         "prev_close": 21.08,
-        "gap_pct": 5.98,
+        "gap_pct": 5.79,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "ASML",
-        "price": 1335.39,
-        "prev_close": 1272.27,
-        "gap_pct": 4.96,
+        "symbol": "QCOM",
+        "price": 153.33,
+        "prev_close": 145.95,
+        "gap_pct": 5.06,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "MB",
-        "price": 6.38,
+        "price": 5.6,
         "prev_close": 3.06,
-        "gap_pct": 108.5,
+        "gap_pct": 83.01,
         "source": "alpaca_movers"
       },
       {
         "symbol": "SKIL",
-        "price": 2.7,
+        "price": 2.82,
         "prev_close": 1.78,
-        "gap_pct": 51.69,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "TRIB",
-        "price": 2.89,
-        "prev_close": 5.47,
-        "gap_pct": -47.21,
+        "gap_pct": 58.31,
         "source": "alpaca_movers"
       },
       {
         "symbol": "HCAI",
-        "price": 3.57,
+        "price": 3.73,
         "prev_close": 2.47,
-        "gap_pct": 44.53,
+        "gap_pct": 51.01,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "TRIB",
+        "price": 2.92,
+        "prev_close": 5.48,
+        "gap_pct": -46.76,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-16T15:22:14.300542+00:00",
+    "last_scan_at": "2026-12-16T15:32:15.772361+00:00",
     "telegram_sent_date": "2026-12-15"
   },
   "spy_start_price": 767.64,
