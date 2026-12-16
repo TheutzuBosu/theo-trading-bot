@@ -9,7 +9,7 @@
   "today_pnl_pct": 0.0,
   "current_drawdown_pct": -1.56,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-16T10:00:31.882316-05:00",
+  "updated_at": "2026-12-16T10:01:13.704147-05:00",
   "positions": [],
   "premarket": {
     "updated_at": "2026-12-15T14:25:25.100219+00:00",
@@ -99,76 +99,76 @@
     "top_movers": [
       {
         "symbol": "RKLB",
-        "price": 53.02,
+        "price": 52.45,
         "prev_close": 57.03,
-        "gap_pct": -7.03,
+        "gap_pct": -8.04,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ARM",
-        "price": 166.46,
+        "price": 167.63,
         "prev_close": 156.35,
-        "gap_pct": 6.46,
+        "gap_pct": 7.21,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "SMCI",
-        "price": 22.41,
+        "price": 22.3,
         "prev_close": 21.08,
-        "gap_pct": 6.31,
+        "gap_pct": 5.76,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "MU",
-        "price": 784.42,
+        "price": 785.2,
         "prev_close": 743.51,
-        "gap_pct": 5.5,
+        "gap_pct": 5.61,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "LUNR",
+        "price": 8.28,
+        "prev_close": 8.7,
+        "gap_pct": -4.89,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ASML",
-        "price": 1330.09,
+        "price": 1328.94,
         "prev_close": 1272.27,
-        "gap_pct": 4.55,
+        "gap_pct": 4.45,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "AMD",
-        "price": 434.1,
-        "prev_close": 415.79,
-        "gap_pct": 4.4,
-        "source": "watchlist_snapshot"
+        "symbol": "MB",
+        "price": 5.95,
+        "prev_close": 3.06,
+        "gap_pct": 94.44,
+        "source": "alpaca_movers"
       },
       {
         "symbol": "HCAI",
-        "price": 3.75,
+        "price": 3.69,
         "prev_close": 2.47,
-        "gap_pct": 51.82,
+        "gap_pct": 49.23,
         "source": "alpaca_movers"
       },
       {
         "symbol": "SKIL",
-        "price": 2.68,
+        "price": 2.65,
         "prev_close": 1.78,
-        "gap_pct": 50.55,
+        "gap_pct": 48.95,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "NEWTO",
-        "price": 37.9,
-        "prev_close": 26.0,
-        "gap_pct": 45.77,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "MB",
-        "price": 4.23,
-        "prev_close": 3.06,
-        "gap_pct": 38.24,
+        "symbol": "TRIB",
+        "price": 3.28,
+        "prev_close": 5.47,
+        "gap_pct": -40.09,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-16T14:51:01.383478+00:00",
+    "last_scan_at": "2026-12-16T15:01:13.704153+00:00",
     "telegram_sent_date": "2026-12-15"
   },
   "spy_start_price": 767.64,
