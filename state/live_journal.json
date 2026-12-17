@@ -1,20 +1,9 @@
 {
   "processed_signals": [
-    "MOVER|AMD|2026-12-17|long",
-    "MOVER|ARM|2026-12-17|long",
-    "MOVER|ASTS|2026-12-17|long",
-    "MOVER|HOOD|2026-12-17|long",
-    "MOVER|IONQ|2026-12-17|long",
-    "MOVER|MARA|2026-12-17|long",
-    "MOVER|MRNA|2026-12-17|long",
-    "MOVER|MU|2026-12-17|long",
-    "MOVER|NVDA|2026-12-17|long",
-    "MOVER|RIOT|2026-12-17|long",
-    "MOVER|SMCI|2026-12-17|long",
     "QQQ|2026-12-17T10:11:00-05:00|long",
     "QQQ|2026-12-17T10:57:00-05:00|long",
     "SPY|2026-12-17T10:11:00-05:00|long"
   ],
   "open_trades": {},
-  "last_eod_date": "2026-12-16"
+  "last_eod_date": "2026-12-17"
 }
