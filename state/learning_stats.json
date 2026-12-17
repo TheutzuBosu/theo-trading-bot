@@ -1,10 +1,10 @@
 {
-  "meta_samples": 32,
+  "meta_samples": 35,
   "meta_active": false,
-  "updated_at": "2026-12-16T15:30:14.335907-05:00",
-  "total_trades_analyzed": 188,
+  "updated_at": "2026-12-17T15:31:28.399846-05:00",
+  "total_trades_analyzed": 202,
   "hourly_multipliers": {
-    "09:00": 0.893,
+    "09:00": 0.972,
     "10:00": 1.0,
     "11:00": 1.0,
     "12:00": 1.0,
@@ -14,10 +14,10 @@
   },
   "retrained_today": false,
   "last_lessons": [
-    "Botul a închis tranzacția pe COIN la limită de timp cu un profit mic de 0,4 $, reținând că vestea bună n-a generat impulsul așteptat în piață.",
-    "Botul a închis tranzacția pe MRVL la timp (fără mișcare de preț), obținând un profit microscopic de 0,29 $, și reținem că lipsa de volatilitate ne-a blocat capitalul inutil.",
-    "Botul a închis tranzacția pe MU cu un mic profit de 0,45 $ din cauza expirării timpului, reținând că trebuie să evităm ieșirile premature bazate strict pe ceas când impulsul macro este favorabil.",
-    "Am închis tranzacția pe QCOM după expirarea timpului, obținând un profit modest de 0,50 $, și reținem că trebuie să optimizăm ieșirile bazate pe timp pentru a lăsa momentumul să atingă ținta completă.",
-    "Tranzacția a fost închisă prematur din cauza timpului, generând un profit mic de 0,48 $ (2,11R), deși analiza inițială pe știri AI a fost corectă; pe viitor, trebuie să permitem pozițiilor câștigătoare să ruleze în loc să le tăiem devreme."
+    "Botul a închis tranzacția pe HOOD la limită de timp cu un profit minor de 0,30 $, reținând că lipsa momentumului imediat (MFE 0.0R) cere ajustarea pragului de timp pentru ieșire.",
+    "Am închis poziția pe NVDA la limită de timp cu un profit mic de 0,92 $, învățând că trebuie să evităm intrările întârziate când piața nu are suficient impuls.",
+    "Botul a obținut un profit mic, dar cu un risc excelent, ieșind la limită de timp după ce a urcat aproape perfect, fără să sufere pierderi majore.",
+    "Botul a închis tranzacția pe SMCI în profit mic ($0.77) din cauza expirării timpului alocat, reținând că lipsa mișcării inițiale (MFE 0.0R) impune închiderea la termen pentru a elibera capitalul.",
+    "Botul a închis tranzacția pe SSO la limită de timp cu un profit mic de 3.91$ (3.0R), deși putea încasa mai mult la un MFE de 3.875R, învățând pe viitor să ajusteze ținta sau timpul de ieșire."
   ]
 }
