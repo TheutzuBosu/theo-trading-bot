@@ -6,46 +6,6 @@
     "MOVER|SMCI|2026-12-17|long"
   ],
   "open_trades": {
-    "MRNA": {
-      "trade_id": "theo-MRNA-L-202612170930",
-      "signal_symbol": "MRNA",
-      "signal_direction": "long",
-      "exec_symbol": "MRNA",
-      "exec_direction": "long",
-      "leverage": 1,
-      "signal_time": "2026-12-17T09:30:59.856085-05:00",
-      "entry_time": "2026-12-17T09:30:59.856085-05:00",
-      "entry_price": 251.574,
-      "qty": 0.0887,
-      "qty0": 0.0887,
-      "signal_entry_price": 251.57,
-      "signal_stop": 247.8,
-      "signal_initial_stop": 247.8,
-      "signal_target": 268.55,
-      "signal_stop_after_target": 253.46,
-      "exec_stop": 247.8,
-      "exec_initial_stop": 247.8,
-      "exec_target": 268.62,
-      "stop_order_id": "21c04b17-be50-4836-b37c-6f98e42db914",
-      "stop_seq": 0,
-      "initial_risk_dollars": 0.3348,
-      "equity_at_entry": 512.74,
-      "partial_done": false,
-      "last_price": 253.62,
-      "entry_reason": "Moderna înregistrează o creștere spectaculoasă de peste 20% susținută de rezultatele pozitive preliminare ale vaccinului împotriva cancerului de vezică urinară în colaborare cu Merck. Având în vedere impulsul masiv și știrea fundamentală solidă, vom lăsa poziția să ruleze conform lecțiilor anterioare. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $). · D33 Scanner: MRNA LONG -> BUY MRNA (miză ~22.32$, R:R 1:4.5)",
-      "features": {
-        "minute_of_day": 0.0,
-        "dist_from_band_bps": 1008.0,
-        "dist_from_vwap_bps": 604.8,
-        "rv_30m": 0.0075,
-        "sigma_14d": 0.015,
-        "overnight_gap_bps": 2016.0,
-        "ret_since_open_bps": 2016.0,
-        "vol_ratio_14d": 1.5,
-        "day_of_week": 3.0,
-        "cost_to_risk": 0.008
-      }
-    },
     "AMD": {
       "trade_id": "theo-AMD-L-202612170930",
       "signal_symbol": "AMD",
@@ -71,7 +31,7 @@
       "initial_risk_dollars": 0.335,
       "equity_at_entry": 512.74,
       "partial_done": false,
-      "last_price": 477.89,
+      "last_price": 481.405,
       "entry_reason": "AMD înregistrează o creștere puternică de +13.76% susținută de sentimentul pozitiv din sectorul de semiconductori și nominalizarea ca top pick pentru 2027 din partea unei bănci majore. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $). · D33 Scanner: AMD LONG -> BUY AMD (miză ~22.31$, R:R 1:4.5)",
       "features": {
         "minute_of_day": 0.0,
@@ -111,7 +71,7 @@
       "initial_risk_dollars": 0.2703,
       "equity_at_entry": 512.74,
       "partial_done": false,
-      "last_price": 23.98,
+      "last_price": 24.115,
       "entry_reason": "SMCI beneficiază de un impuls puternic pe fondul știrilor pozitive legate de noile servere de stocare pentru centrele de date AI și poziționarea favorabilă în valul de investiții în inteligență artificială. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $). · D33 Scanner: SMCI LONG -> BUY SMCI (miză ~17.86$, R:R 1:4.5)",
       "features": {
         "minute_of_day": 0.0,
@@ -151,7 +111,7 @@
       "initial_risk_dollars": 0.334,
       "equity_at_entry": 512.74,
       "partial_done": false,
-      "last_price": 826.44,
+      "last_price": 821.405,
       "entry_reason": "Micron (MU) înregistrează o creștere puternică de peste 10% susținută de așteptările ridicate pentru viitorul raport financiar și sentimentul pozitiv general din sectorul semiconductorilor. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $). · D33 Scanner: MU LONG -> BUY MU (miză ~22.32$, R:R 1:4.5)",
       "features": {
         "minute_of_day": 0.0,
