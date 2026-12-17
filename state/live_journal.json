@@ -41,7 +41,7 @@
       "initial_risk_dollars": 0.335,
       "equity_at_entry": 512.74,
       "partial_done": false,
-      "last_price": 494.94,
+      "last_price": 494.28,
       "entry_reason": "AMD înregistrează o creștere puternică de +13.76% susținută de sentimentul pozitiv din sectorul de semiconductori și nominalizarea ca top pick pentru 2027 din partea unei bănci majore. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $). · D33 Scanner: AMD LONG -> BUY AMD (miză ~22.31$, R:R 1:4.5)",
       "features": {
         "minute_of_day": 0.0,
@@ -81,7 +81,7 @@
       "initial_risk_dollars": 0.2703,
       "equity_at_entry": 512.74,
       "partial_done": false,
-      "last_price": 24.68,
+      "last_price": 24.645,
       "entry_reason": "SMCI beneficiază de un impuls puternic pe fondul știrilor pozitive legate de noile servere de stocare pentru centrele de date AI și poziționarea favorabilă în valul de investiții în inteligență artificială. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $). · D33 Scanner: SMCI LONG -> BUY SMCI (miză ~17.86$, R:R 1:4.5)",
       "features": {
         "minute_of_day": 0.0,
@@ -121,7 +121,7 @@
       "initial_risk_dollars": 0.268,
       "equity_at_entry": 512.29,
       "partial_done": false,
-      "last_price": 190.19,
+      "last_price": 189.685,
       "entry_reason": "ARM înregistrează o creștere puternică de peste 11% susținută de interes ridicat și momentum pozitiv în piață, depășind perioada inițială de volatilitate de la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: ARM LONG -> BUY ARM (miză ~17.86$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 10.0,
@@ -161,7 +161,7 @@
       "initial_risk_dollars": 0.3361,
       "equity_at_entry": 512.29,
       "partial_done": false,
-      "last_price": 135.75,
+      "last_price": 135.46,
       "entry_reason": "NVDA înregistrează un raliu puternic de peste 8% susținut de sentimentul pozitiv din sectorul semiconductorilor și audierea lui Lutnick, depășind perioada de zgomot de la deschidere. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $). · D33 Scanner: NVDA LONG -> BUY NVDA (miză ~22.32$, R:R 1:4.5)",
       "features": {
         "minute_of_day": 10.0,
@@ -201,7 +201,7 @@
       "initial_risk_dollars": 0.2653,
       "equity_at_entry": 512.8,
       "partial_done": false,
-      "last_price": 18.2,
+      "last_price": 18.18,
       "entry_reason": "RIOT inregistreaza o miscare tehnica puternica de volum cu o crestere de +7.86% in sesiunea activa, depasind momentul deschiderii si confirmand momentumul bullish. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: RIOT LONG -> BUY RIOT (miză ~17.86$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 21.0,
@@ -229,7 +229,7 @@
       "qty": 4.3426,
       "qty0": 4.3426,
       "signal_entry_price": 712.34,
-      "signal_stop": 711.0044861664729,
+      "signal_stop": 711.0632691845085,
       "signal_initial_stop": 710.7350002500001,
       "signal_target": 720.0291450000001,
       "signal_stop_after_target": 711.197927,
@@ -281,7 +281,7 @@
       "initial_risk_dollars": 0.1731,
       "equity_at_entry": 511.83,
       "partial_done": false,
-      "last_price": 70.5,
+      "last_price": 70.49,
       "entry_reason": "HOOD înregistrează o creștere puternică de +9.11% susținută de știri fundamentale favorabile privind cererea pentru licența bancară, depășind zgomotul de la deschidere și confirmând un momentum intraday valid. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: HOOD LONG -> BUY HOOD (miză ~11.52$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 53.0,
@@ -309,7 +309,7 @@
       "qty": 1.914,
       "qty0": 1.914,
       "signal_entry_price": 659.605,
-      "signal_stop": 658.0837740717535,
+      "signal_stop": 658.0903905969154,
       "signal_initial_stop": 657.5243541261318,
       "signal_target": 666.11757,
       "signal_stop_after_target": 657.947582,
