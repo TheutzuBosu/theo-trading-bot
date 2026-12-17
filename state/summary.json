@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 518.52,
-  "total_pnl": 18.52,
-  "total_pnl_pct": 3.7,
-  "today_pnl": 5.78,
-  "today_pnl_pct": 1.13,
-  "current_drawdown_pct": -0.02,
+  "equity": 518.77,
+  "total_pnl": 18.77,
+  "total_pnl_pct": 3.75,
+  "today_pnl": 6.03,
+  "today_pnl_pct": 1.18,
+  "current_drawdown_pct": 0.0,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-17T13:21:17.080755-05:00",
+  "updated_at": "2026-12-17T13:22:25.936645-05:00",
   "positions": [
     {
       "symbol": "AMD",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-17T09:30:59.856085-05:00",
       "qty": 0.0468,
       "entry_price": 477.188,
-      "current_price": 499.41,
+      "current_price": 500.515,
       "stop": 470.03,
       "initial_stop": 470.03,
-      "unrealized_pnl": 1.04,
-      "unrealized_r": 3.1,
+      "unrealized_pnl": 1.09,
+      "unrealized_r": 3.26,
       "entry_reason": "AMD înregistrează o creștere puternică de +13.76% susținută de sentimentul pozitiv din sectorul de semiconductori și nominalizarea ca top pick pentru 2027 din partea unei bănci majore. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $). · D33 Scanner: AMD LONG -> BUY AMD (miză ~22.31$, R:R 1:4.5)"
     },
     {
@@ -30,11 +30,11 @@
       "entry_time": "2026-12-17T09:40:14.130269-05:00",
       "qty": 0.0951,
       "entry_price": 187.848,
-      "current_price": 189.52,
+      "current_price": 189.66,
       "stop": 185.03,
       "initial_stop": 185.03,
-      "unrealized_pnl": 0.16,
-      "unrealized_r": 0.59,
+      "unrealized_pnl": 0.17,
+      "unrealized_r": 0.64,
       "entry_reason": "ARM înregistrează o creștere puternică de peste 11% susținută de interes ridicat și momentum pozitiv în piață, depășind perioada inițială de volatilitate de la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: ARM LONG -> BUY ARM (miză ~17.86$, R:R 1:3.5)"
     },
     {
@@ -43,11 +43,11 @@
       "entry_time": "2026-12-17T10:23:00.779721-05:00",
       "qty": 0.1652,
       "entry_price": 69.648,
-      "current_price": 70.91,
+      "current_price": 70.9,
       "stop": 68.6,
       "initial_stop": 68.6,
       "unrealized_pnl": 0.21,
-      "unrealized_r": 1.2,
+      "unrealized_r": 1.19,
       "entry_reason": "HOOD înregistrează o creștere puternică de +9.11% susținută de știri fundamentale favorabile privind cererea pentru licența bancară, depășind zgomotul de la deschidere și confirmând un momentum intraday valid. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: HOOD LONG -> BUY HOOD (miză ~11.52$, R:R 1:3.5)"
     },
     {
@@ -56,11 +56,11 @@
       "entry_time": "2026-12-17T09:40:14.130269-05:00",
       "qty": 0.1682,
       "entry_price": 132.658,
-      "current_price": 137.615,
+      "current_price": 137.75,
       "stop": 130.66,
       "initial_stop": 130.66,
-      "unrealized_pnl": 0.83,
-      "unrealized_r": 2.48,
+      "unrealized_pnl": 0.86,
+      "unrealized_r": 2.55,
       "entry_reason": "NVDA înregistrează un raliu puternic de peste 8% susținut de sentimentul pozitiv din sectorul semiconductorilor și audierea lui Lutnick, depășind perioada de zgomot de la deschidere. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $). · D33 Scanner: NVDA LONG -> BUY NVDA (miză ~22.32$, R:R 1:4.5)"
     },
     {
@@ -69,11 +69,11 @@
       "entry_time": "2026-12-17T11:06:27.500160-05:00",
       "qty": 1.914,
       "entry_price": 73.16,
-      "current_price": 74.215,
+      "current_price": 74.27,
       "stop": 73.2,
       "initial_stop": 72.7,
-      "unrealized_pnl": 2.02,
-      "unrealized_r": 2.29,
+      "unrealized_pnl": 2.12,
+      "unrealized_r": 2.41,
       "entry_reason": "D1b long: Close=658.87, band=657.31, VWAP=657.52, tp0=666.12 · D31: QQQ LONG -> BUY QLD (2x) · AI p=0.60 · mult_oră=1.00"
     },
     {
@@ -82,11 +82,11 @@
       "entry_time": "2026-12-17T09:30:59.856085-05:00",
       "qty": 0.7386,
       "entry_price": 24.176,
-      "current_price": 24.8001,
+      "current_price": 24.785,
       "stop": 23.81,
       "initial_stop": 23.81,
-      "unrealized_pnl": 0.46,
-      "unrealized_r": 1.71,
+      "unrealized_pnl": 0.45,
+      "unrealized_r": 1.66,
       "entry_reason": "SMCI beneficiază de un impuls puternic pe fondul știrilor pozitive legate de noile servere de stocare pentru centrele de date AI și poziționarea favorabilă în valul de investiții în inteligență artificială. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $). · D33 Scanner: SMCI LONG -> BUY SMCI (miză ~17.86$, R:R 1:4.5)"
     },
     {
@@ -95,11 +95,11 @@
       "entry_time": "2026-12-17T10:13:01.354319-05:00",
       "qty": 4.3426,
       "entry_price": 59.1,
-      "current_price": 59.87,
+      "current_price": 59.885,
       "stop": 59.13,
       "initial_stop": 58.8,
-      "unrealized_pnl": 3.34,
-      "unrealized_r": 2.57,
+      "unrealized_pnl": 3.41,
+      "unrealized_r": 2.62,
       "entry_reason": "D1b long: Close=712.20, band=707.71, VWAP=709.31, tp0=720.03 · D31: SPY LONG -> BUY SSO (2x) · AI p=0.60 · mult_oră=1.00"
     }
   ],
@@ -174,175 +174,176 @@
         "action": "enter",
         "symbol": "MRNA",
         "direction": "long",
-        "price": 267.8,
+        "price": 266.03,
         "prev_close": 220.9,
-        "gap_pct": 21.23,
-        "change_pct": 21.23,
+        "gap_pct": 20.43,
+        "change_pct": 20.43,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 263.78,
-        "target_price": 281.86,
+        "stop_price": 262.04,
+        "target_price": 280.0,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
-          "Moderna Rockets on a Win Against Bladder Cancer",
-          "Moderna and Merck cancer vaccine clears early test in bladder cancer",
-          "Moderna, Merck Cancer Vaccine Meets Interim Efficacy Target in Trial"
+          "Stock Market Midday, Dec. 17: Markets Rally as Tech Megacaps Rebound on Chip Optimism",
+          "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
+          "Moderna's Personalized Cancer Vaccine Showed Promise in Bladder Cancer Trial. Its Shares Are Soaring."
         ],
-        "reason_ro": "Moderna și Merck au anunțat rezultate pozitive pentru vaccinul împotriva cancerului de vezică urinară în studiile clinice de faza II, generând o creștere puternică de peste 21% și interes masiv de cumpărare în piață. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "Moderna a raportat rezultate clinice promițătoare pentru vaccinul său personalizat împotriva cancerului de vezică urinară, generând o creștere de peste 20% pe un volum ridicat și susținut în timpul sesiunii principale. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-17T18:12:25.561056+00:00"
+        "evaluated_at": "2026-12-17T18:22:28.786463+00:00"
       },
       {
         "action": "enter",
-        "symbol": "ARM",
+        "symbol": "NVDA",
         "direction": "long",
-        "price": 190.25,
-        "prev_close": 170.6,
-        "gap_pct": 11.52,
-        "change_pct": 11.52,
+        "price": 137.55,
+        "prev_close": 123.06,
+        "gap_pct": 11.77,
+        "change_pct": 11.77,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 187.4,
-        "target_price": 200.24,
+        "stop_price": 135.49,
+        "target_price": 144.77,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
-          "Will Synopsys' IP Portfolio Benefit From the Rise of Physical AI?",
-          "Nvidia Eyes Best Day Since Huang's Return Ahead of Micron Earnings"
+          "Attorney General Blanche unaware of immediate Alice Huang charges",
+          "Warren Buffett's Berkshire Once Owned AbbVie, Bristol Myers Squibb, and UnitedHealth. Here's the One Most Worth Buying Today.",
+          "Accenture plc Q1 2027 Earnings Call Summary"
         ],
-        "reason_ro": "ARM înregistrează o creștere puternică de +11.52% susținută de optimismul din sectorul AI fizic și cel al semiconductorilor (Nvidia/Micron), depășind cu mult faza de deschidere a pieței. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "NVDA crește puternic cu +11.77% susținută de știrea pozitivă privind licențele SUA pentru vânzarea a 127K cipuri H200 în China. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-17T18:12:31.058163+00:00"
+        "evaluated_at": "2026-12-17T18:22:39.034401+00:00"
       },
       {
         "action": "enter",
         "symbol": "AMD",
         "direction": "long",
-        "price": 499.37,
+        "price": 499.16,
         "prev_close": 453.93,
-        "gap_pct": 10.01,
-        "change_pct": 10.01,
-        "stake_dollars": 20.0,
+        "gap_pct": 9.96,
+        "change_pct": 9.96,
+        "stake_dollars": 25.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 491.88,
-        "target_price": 525.59,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
+        "stop_price": 491.67,
+        "target_price": 525.37,
+        "expected_profit_dollars": 1.31,
+        "max_loss_dollars": 0.38,
         "headlines": [
-          "Oracle Promises Free Cash Flow of “$30 Billion Plus” in Fiscal 2029. Can It Get There?",
-          "AMD Is the Quiet Winner as Oracle Says Its AI Build Is “Fully Funded”",
-          "Is Meta's $875 Billion Off-Balance-Sheet Bill Alarming?"
+          "Lutnick: Nvidia and AMD can't be let 'off the hook' over chip exports",
+          "5 Unstoppable AI and Chip Stocks with Massive Upside According to Goldman Sachs",
+          "Why Advanced Micro Devices Just Jumped Again"
         ],
-        "reason_ro": "AMD beneficiază de un impuls puternic de +10.01% susținut de știri pozitive privind expansiunea infrastructurii AI și confirmarea că Oracle are o finanțare completă pentru centrele de date, poziționând compania ca un câștigător clar în piață. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "AMD înregistrează o creștere puternică de aproape 10%, susținută de cererea masivă pentru AI, upgrade-uri majore de la analiști (Stifel, Goldman Sachs) și un parteneriat strategic recent cu Darkbloom. Intrare LONG cu miză 25 $, Risc:Reward 1:3.5 (risc -0.38 $ / țintă profit +1.31 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-17T18:12:59.589707+00:00"
+        "evaluated_at": "2026-12-17T18:22:57.666781+00:00"
       },
       {
         "action": "enter",
         "symbol": "HOOD",
         "direction": "long",
-        "price": 70.98,
+        "price": 70.92,
         "prev_close": 64.6,
-        "gap_pct": 9.88,
-        "change_pct": 9.88,
+        "gap_pct": 9.78,
+        "change_pct": 9.78,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 69.92,
-        "target_price": 74.71,
+        "stop_price": 69.86,
+        "target_price": 74.64,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
+          "Exchanges move coins off exposed keys, \nEthereum's Drake warns of a worse attack",
           "S&P 500 Premarket Movers: Moderna Leads Gainers, Lennar Leads Losers",
-          "Robinhood Seeks Bank Charter: Can It Gain an Edge Over COIN & IBKR?",
-          "The One Number Robinhood Stock Investors Should Watch"
+          "Robinhood Seeks Bank Charter: Can It Gain an Edge Over COIN & IBKR?"
         ],
-        "reason_ro": "Robinhood are un catalizator pozitiv puternic legat de intenția de obținere a unei licențe bancare și o creștere intraday solidă de aproape 10%, depășind faza de zgomot de la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "HOOD înregistrează o creștere puternică de +9.78% susținută de știrea strategică privind solicitarea licenței bancare pentru a obține un avantaj competitiv pe piață. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-17T18:13:10.082309+00:00"
+        "evaluated_at": "2026-12-17T18:23:04.088802+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "MRNA",
-        "price": 267.8,
+        "price": 266.03,
         "prev_close": 220.9,
-        "gap_pct": 21.23,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "ARM",
-        "price": 190.25,
-        "prev_close": 170.6,
-        "gap_pct": 11.52,
+        "gap_pct": 20.43,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "NVDA",
-        "price": 137.05,
+        "price": 137.55,
         "prev_close": 123.06,
-        "gap_pct": 11.37,
+        "gap_pct": 11.77,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ASTS",
-        "price": 25.59,
+        "price": 25.64,
         "prev_close": 23.0,
-        "gap_pct": 11.24,
+        "gap_pct": 11.48,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "ARM",
+        "price": 189.54,
+        "prev_close": 170.6,
+        "gap_pct": 11.1,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "AMD",
-        "price": 499.37,
+        "price": 499.16,
         "prev_close": 453.93,
-        "gap_pct": 10.01,
+        "gap_pct": 9.96,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "HOOD",
-        "price": 70.98,
+        "price": 70.92,
         "prev_close": 64.6,
-        "gap_pct": 9.88,
+        "gap_pct": 9.78,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "OCC",
-        "price": 13.11,
+        "price": 13.36,
         "prev_close": 8.05,
-        "gap_pct": 62.8,
+        "gap_pct": 65.9,
         "source": "alpaca_movers"
       },
       {
         "symbol": "UNX",
-        "price": 12.0,
+        "price": 11.83,
         "prev_close": 25.41,
-        "gap_pct": -52.78,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "AIIO",
-        "price": 10.77,
-        "prev_close": 7.47,
-        "gap_pct": 44.18,
+        "gap_pct": -53.45,
         "source": "alpaca_movers"
       },
       {
         "symbol": "MEI",
-        "price": 8.15,
+        "price": 8.12,
         "prev_close": 5.67,
-        "gap_pct": 43.83,
+        "gap_pct": 43.14,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "AIIO",
+        "price": 10.63,
+        "prev_close": 7.47,
+        "gap_pct": 42.3,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-17T18:12:20.798816+00:00",
+    "last_scan_at": "2026-12-17T18:22:25.936650+00:00",
     "telegram_sent_date": "2026-12-17"
   },
   "spy_start_price": 767.64,
