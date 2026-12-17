@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 511.67,
-  "total_pnl": 11.67,
-  "total_pnl_pct": 2.33,
-  "today_pnl": -1.07,
-  "today_pnl_pct": -0.21,
-  "current_drawdown_pct": -1.15,
+  "equity": 512.12,
+  "total_pnl": 12.12,
+  "total_pnl_pct": 2.42,
+  "today_pnl": -0.62,
+  "today_pnl_pct": -0.12,
+  "current_drawdown_pct": -1.06,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-17T10:44:45.019506-05:00",
+  "updated_at": "2026-12-17T10:45:52.095474-05:00",
   "positions": [
     {
       "symbol": "AMD",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-17T09:30:59.856085-05:00",
       "qty": 0.0468,
       "entry_price": 477.188,
-      "current_price": 486.76,
+      "current_price": 488.7013,
       "stop": 470.03,
       "initial_stop": 470.03,
-      "unrealized_pnl": 0.45,
-      "unrealized_r": 1.34,
+      "unrealized_pnl": 0.54,
+      "unrealized_r": 1.61,
       "entry_reason": "AMD înregistrează o creștere puternică de +13.76% susținută de sentimentul pozitiv din sectorul de semiconductori și nominalizarea ca top pick pentru 2027 din partea unei bănci majore. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $). · D33 Scanner: AMD LONG -> BUY AMD (miză ~22.31$, R:R 1:4.5)"
     },
     {
@@ -30,11 +30,11 @@
       "entry_time": "2026-12-17T09:40:14.130269-05:00",
       "qty": 0.0951,
       "entry_price": 187.848,
-      "current_price": 188.51,
+      "current_price": 189.065,
       "stop": 185.03,
       "initial_stop": 185.03,
-      "unrealized_pnl": 0.06,
-      "unrealized_r": 0.23,
+      "unrealized_pnl": 0.12,
+      "unrealized_r": 0.43,
       "entry_reason": "ARM înregistrează o creștere puternică de peste 11% susținută de interes ridicat și momentum pozitiv în piață, depășind perioada inițială de volatilitate de la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: ARM LONG -> BUY ARM (miză ~17.86$, R:R 1:3.5)"
     },
     {
@@ -43,11 +43,11 @@
       "entry_time": "2026-12-17T10:23:00.779721-05:00",
       "qty": 0.1652,
       "entry_price": 69.648,
-      "current_price": 69.775,
+      "current_price": 70.055,
       "stop": 68.6,
       "initial_stop": 68.6,
-      "unrealized_pnl": 0.02,
-      "unrealized_r": 0.12,
+      "unrealized_pnl": 0.07,
+      "unrealized_r": 0.39,
       "entry_reason": "HOOD înregistrează o creștere puternică de +9.11% susținută de știri fundamentale favorabile privind cererea pentru licența bancară, depășind zgomotul de la deschidere și confirmând un momentum intraday valid. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: HOOD LONG -> BUY HOOD (miză ~11.52$, R:R 1:3.5)"
     },
     {
@@ -56,11 +56,11 @@
       "entry_time": "2026-12-17T09:40:14.130269-05:00",
       "qty": 0.1682,
       "entry_price": 132.658,
-      "current_price": 133.57,
+      "current_price": 133.99,
       "stop": 130.66,
       "initial_stop": 130.66,
-      "unrealized_pnl": 0.15,
-      "unrealized_r": 0.46,
+      "unrealized_pnl": 0.22,
+      "unrealized_r": 0.67,
       "entry_reason": "NVDA înregistrează un raliu puternic de peste 8% susținut de sentimentul pozitiv din sectorul semiconductorilor și audierea lui Lutnick, depășind perioada de zgomot de la deschidere. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $). · D33 Scanner: NVDA LONG -> BUY NVDA (miză ~22.32$, R:R 1:4.5)"
     },
     {
@@ -69,11 +69,11 @@
       "entry_time": "2026-12-17T09:51:09.814505-05:00",
       "qty": 0.99,
       "entry_price": 18.028,
-      "current_price": 18.245,
+      "current_price": 18.26,
       "stop": 17.76,
       "initial_stop": 17.76,
-      "unrealized_pnl": 0.21,
-      "unrealized_r": 0.81,
+      "unrealized_pnl": 0.23,
+      "unrealized_r": 0.87,
       "entry_reason": "RIOT inregistreaza o miscare tehnica puternica de volum cu o crestere de +7.86% in sesiunea activa, depasind momentul deschiderii si confirmand momentumul bullish. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: RIOT LONG -> BUY RIOT (miză ~17.86$, R:R 1:3.5)"
     },
     {
@@ -82,11 +82,11 @@
       "entry_time": "2026-12-17T09:30:59.856085-05:00",
       "qty": 0.7386,
       "entry_price": 24.176,
-      "current_price": 24.64,
+      "current_price": 24.688,
       "stop": 23.81,
       "initial_stop": 23.81,
-      "unrealized_pnl": 0.34,
-      "unrealized_r": 1.27,
+      "unrealized_pnl": 0.38,
+      "unrealized_r": 1.4,
       "entry_reason": "SMCI beneficiază de un impuls puternic pe fondul știrilor pozitive legate de noile servere de stocare pentru centrele de date AI și poziționarea favorabilă în valul de investiții în inteligență artificială. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $). · D33 Scanner: SMCI LONG -> BUY SMCI (miză ~17.86$, R:R 1:4.5)"
     },
     {
@@ -95,11 +95,11 @@
       "entry_time": "2026-12-17T10:13:01.354319-05:00",
       "qty": 4.3426,
       "entry_price": 59.1,
-      "current_price": 59.03,
+      "current_price": 59.0639,
       "stop": 58.8,
       "initial_stop": 58.8,
-      "unrealized_pnl": -0.3,
-      "unrealized_r": -0.23,
+      "unrealized_pnl": -0.16,
+      "unrealized_r": -0.12,
       "entry_reason": "D1b long: Close=712.20, band=707.71, VWAP=709.31, tp0=720.03 · D31: SPY LONG -> BUY SSO (2x) · AI p=0.60 · mult_oră=1.00"
     }
   ],
@@ -172,57 +172,36 @@
     "opportunities": [
       {
         "action": "enter",
-        "symbol": "ARM",
+        "symbol": "NVDA",
         "direction": "long",
-        "price": 188.68,
-        "prev_close": 170.6,
-        "gap_pct": 10.59,
-        "change_pct": 10.59,
+        "price": 133.78,
+        "prev_close": 123.06,
+        "gap_pct": 8.71,
+        "change_pct": 8.71,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 185.85,
-        "target_price": 198.59,
+        "stop_price": 131.77,
+        "target_price": 140.8,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
-        "headlines": [],
-        "reason_ro": "ARM înregistrează o mișcare tehnică puternică de volum și preț în prima oră a sesiunii active, cu o creștere de peste 10% fără rezistență imediată în pre-market, confirmând un momentum intraday solid. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-17T15:24:30.070563+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "NVDA",
-        "direction": "long",
-        "price": 132.89,
-        "prev_close": 123.06,
-        "gap_pct": 7.99,
-        "change_pct": 7.99,
-        "stake_dollars": 25.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 130.9,
-        "target_price": 139.87,
-        "expected_profit_dollars": 1.31,
-        "max_loss_dollars": 0.38,
         "headlines": [
           "Hitachi Vantara Named a Leader in 2026 GigaOm Radar for Storage for AI Workloads, Marking Second Consecutive Year",
           "NVDA Rallies Ahead Of Lutnick Testimony — Yardeni Research Flags Unresolved Risks Around China, Chip Rentals",
           "Nvidia and other chipmaker stocks gain as investors eye Lutnick hearing, Micron earnings"
         ],
-        "reason_ro": "NVDA înregistrează o creștere puternică de +7.99% susținută de optimismul general din sectorul semiconductorilor și audierea lui Lutnick, menținând un impuls intraday solid după deschiderea ședinței. Intrare LONG cu miză 25 $, Risc:Reward 1:3.5 (risc -0.38 $ / țintă profit +1.31 $).",
+        "reason_ro": "NVDA înregistrează o creștere solidă de +8.71% susținută de optimismul investitorilor înaintea audierii lui Lutnick și a rapoartelor din sector, menținând un momentum intraday puternic. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-17T15:24:59.814551+00:00"
+        "evaluated_at": "2026-12-17T15:46:50.495403+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "MRNA",
-        "price": 274.79,
+        "price": 276.54,
         "prev_close": 220.9,
-        "gap_pct": 24.4,
+        "gap_pct": 25.19,
         "source": "watchlist_snapshot"
       },
       {
@@ -241,55 +220,55 @@
       },
       {
         "symbol": "ARM",
-        "price": 189.06,
+        "price": 189.03,
         "prev_close": 170.6,
-        "gap_pct": 10.82,
+        "gap_pct": 10.8,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "RIOT",
-        "price": 18.2,
+        "price": 18.26,
         "prev_close": 16.73,
-        "gap_pct": 8.75,
+        "gap_pct": 9.11,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "NVDA",
-        "price": 132.96,
+        "price": 133.78,
         "prev_close": 123.06,
-        "gap_pct": 8.04,
+        "gap_pct": 8.71,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "OCC",
-        "price": 12.84,
+        "price": 12.97,
         "prev_close": 8.05,
-        "gap_pct": 59.5,
+        "gap_pct": 61.13,
         "source": "alpaca_movers"
       },
       {
         "symbol": "UNX",
-        "price": 11.46,
+        "price": 11.83,
         "prev_close": 25.42,
-        "gap_pct": -54.91,
+        "gap_pct": -53.44,
         "source": "alpaca_movers"
       },
       {
         "symbol": "MRNX",
-        "price": 217.28,
+        "price": 218.64,
         "prev_close": 145.8,
-        "gap_pct": 49.03,
+        "gap_pct": 49.96,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "PPCB",
-        "price": 5.18,
-        "prev_close": 3.63,
-        "gap_pct": 42.7,
+        "symbol": "AIIO",
+        "price": 10.45,
+        "prev_close": 7.47,
+        "gap_pct": 39.89,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-17T15:35:11.910900+00:00",
+    "last_scan_at": "2026-12-17T15:45:52.095479+00:00",
     "telegram_sent_date": "2026-12-17"
   },
   "spy_start_price": 767.64,
