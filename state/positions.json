@@ -5,11 +5,11 @@
     "entry_time": "2026-12-17T09:30:59.856085-05:00",
     "qty": 0.0468,
     "entry_price": 477.188,
-    "current_price": 481.69,
+    "current_price": 484.1242,
     "stop": 470.03,
     "initial_stop": 470.03,
-    "unrealized_pnl": 0.21,
-    "unrealized_r": 0.63,
+    "unrealized_pnl": 0.32,
+    "unrealized_r": 0.97,
     "entry_reason": "AMD înregistrează o creștere puternică de +13.76% susținută de sentimentul pozitiv din sectorul de semiconductori și nominalizarea ca top pick pentru 2027 din partea unei bănci majore. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $). · D33 Scanner: AMD LONG -> BUY AMD (miză ~22.31$, R:R 1:4.5)"
   },
   {
@@ -18,11 +18,11 @@
     "entry_time": "2026-12-17T09:30:59.856085-05:00",
     "qty": 0.027,
     "entry_price": 824.802,
-    "current_price": 817.72,
+    "current_price": 822.2551,
     "stop": 812.43,
     "initial_stop": 812.43,
-    "unrealized_pnl": -0.19,
-    "unrealized_r": -0.57,
+    "unrealized_pnl": -0.07,
+    "unrealized_r": -0.21,
     "entry_reason": "Micron (MU) înregistrează o creștere puternică de peste 10% susținută de așteptările ridicate pentru viitorul raport financiar și sentimentul pozitiv general din sectorul semiconductorilor. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $). · D33 Scanner: MU LONG -> BUY MU (miză ~22.32$, R:R 1:4.5)"
   },
   {
@@ -31,11 +31,11 @@
     "entry_time": "2026-12-17T09:30:59.856085-05:00",
     "qty": 0.7386,
     "entry_price": 24.176,
-    "current_price": 23.9736,
+    "current_price": 24.145,
     "stop": 23.81,
     "initial_stop": 23.81,
-    "unrealized_pnl": -0.15,
-    "unrealized_r": -0.55,
+    "unrealized_pnl": -0.02,
+    "unrealized_r": -0.08,
     "entry_reason": "SMCI beneficiază de un impuls puternic pe fondul știrilor pozitive legate de noile servere de stocare pentru centrele de date AI și poziționarea favorabilă în valul de investiții în inteligență artificială. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $). · D33 Scanner: SMCI LONG -> BUY SMCI (miză ~17.86$, R:R 1:4.5)"
   }
 ]
