@@ -5,11 +5,11 @@
     "entry_time": "2026-12-17T09:30:59.856085-05:00",
     "qty": 0.0468,
     "entry_price": 477.188,
-    "current_price": 488.3,
+    "current_price": 486.76,
     "stop": 470.03,
     "initial_stop": 470.03,
-    "unrealized_pnl": 0.52,
-    "unrealized_r": 1.55,
+    "unrealized_pnl": 0.45,
+    "unrealized_r": 1.34,
     "entry_reason": "AMD înregistrează o creștere puternică de +13.76% susținută de sentimentul pozitiv din sectorul de semiconductori și nominalizarea ca top pick pentru 2027 din partea unei bănci majore. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $). · D33 Scanner: AMD LONG -> BUY AMD (miză ~22.31$, R:R 1:4.5)"
   },
   {
@@ -18,11 +18,11 @@
     "entry_time": "2026-12-17T09:40:14.130269-05:00",
     "qty": 0.0951,
     "entry_price": 187.848,
-    "current_price": 189.58,
+    "current_price": 188.965,
     "stop": 185.03,
     "initial_stop": 185.03,
-    "unrealized_pnl": 0.16,
-    "unrealized_r": 0.61,
+    "unrealized_pnl": 0.11,
+    "unrealized_r": 0.4,
     "entry_reason": "ARM înregistrează o creștere puternică de peste 11% susținută de interes ridicat și momentum pozitiv în piață, depășind perioada inițială de volatilitate de la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: ARM LONG -> BUY ARM (miză ~17.86$, R:R 1:3.5)"
   },
   {
@@ -31,11 +31,11 @@
     "entry_time": "2026-12-17T10:23:00.779721-05:00",
     "qty": 0.1652,
     "entry_price": 69.648,
-    "current_price": 69.56,
+    "current_price": 69.41,
     "stop": 68.6,
     "initial_stop": 68.6,
-    "unrealized_pnl": -0.01,
-    "unrealized_r": -0.08,
+    "unrealized_pnl": -0.04,
+    "unrealized_r": -0.23,
     "entry_reason": "HOOD înregistrează o creștere puternică de +9.11% susținută de știri fundamentale favorabile privind cererea pentru licența bancară, depășind zgomotul de la deschidere și confirmând un momentum intraday valid. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: HOOD LONG -> BUY HOOD (miză ~11.52$, R:R 1:3.5)"
   },
   {
@@ -44,11 +44,11 @@
     "entry_time": "2026-12-17T09:40:14.130269-05:00",
     "qty": 0.1682,
     "entry_price": 132.658,
-    "current_price": 133.0424,
+    "current_price": 132.9,
     "stop": 130.66,
     "initial_stop": 130.66,
-    "unrealized_pnl": 0.06,
-    "unrealized_r": 0.19,
+    "unrealized_pnl": 0.04,
+    "unrealized_r": 0.12,
     "entry_reason": "NVDA înregistrează un raliu puternic de peste 8% susținut de sentimentul pozitiv din sectorul semiconductorilor și audierea lui Lutnick, depășind perioada de zgomot de la deschidere. Intrare LONG cu miză 25 $, Risc:Reward 1:4.5 (risc -0.38 $ / țintă profit +1.69 $). · D33 Scanner: NVDA LONG -> BUY NVDA (miză ~22.32$, R:R 1:4.5)"
   },
   {
@@ -57,11 +57,11 @@
     "entry_time": "2026-12-17T10:13:01.354319-05:00",
     "qty": 1.797,
     "entry_price": 73.19,
-    "current_price": 73.0672,
+    "current_price": 72.88,
     "stop": 72.81,
     "initial_stop": 72.81,
-    "unrealized_pnl": -0.22,
-    "unrealized_r": -0.32,
+    "unrealized_pnl": -0.56,
+    "unrealized_r": -0.82,
     "entry_reason": "D1b long: Close=659.08, band=655.07, VWAP=656.10, tp0=666.33 · D31: QQQ LONG -> BUY QLD (2x) · AI p=0.60 · mult_oră=1.00"
   },
   {
@@ -70,11 +70,11 @@
     "entry_time": "2026-12-17T09:51:09.814505-05:00",
     "qty": 0.99,
     "entry_price": 18.028,
-    "current_price": 18.16,
+    "current_price": 18.1,
     "stop": 17.76,
     "initial_stop": 17.76,
-    "unrealized_pnl": 0.13,
-    "unrealized_r": 0.49,
+    "unrealized_pnl": 0.07,
+    "unrealized_r": 0.27,
     "entry_reason": "RIOT inregistreaza o miscare tehnica puternica de volum cu o crestere de +7.86% in sesiunea activa, depasind momentul deschiderii si confirmand momentumul bullish. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: RIOT LONG -> BUY RIOT (miză ~17.86$, R:R 1:3.5)"
   },
   {
@@ -83,11 +83,11 @@
     "entry_time": "2026-12-17T09:30:59.856085-05:00",
     "qty": 0.7386,
     "entry_price": 24.176,
-    "current_price": 24.595,
+    "current_price": 24.535,
     "stop": 23.81,
     "initial_stop": 23.81,
-    "unrealized_pnl": 0.31,
-    "unrealized_r": 1.14,
+    "unrealized_pnl": 0.27,
+    "unrealized_r": 0.98,
     "entry_reason": "SMCI beneficiază de un impuls puternic pe fondul știrilor pozitive legate de noile servere de stocare pentru centrele de date AI și poziționarea favorabilă în valul de investiții în inteligență artificială. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $). · D33 Scanner: SMCI LONG -> BUY SMCI (miză ~17.86$, R:R 1:4.5)"
   },
   {
@@ -96,11 +96,11 @@
     "entry_time": "2026-12-17T10:13:01.354319-05:00",
     "qty": 4.3426,
     "entry_price": 59.1,
-    "current_price": 59.04,
+    "current_price": 58.99,
     "stop": 58.8,
     "initial_stop": 58.8,
-    "unrealized_pnl": -0.26,
-    "unrealized_r": -0.2,
+    "unrealized_pnl": -0.48,
+    "unrealized_r": -0.37,
     "entry_reason": "D1b long: Close=712.20, band=707.71, VWAP=709.31, tp0=720.03 · D31: SPY LONG -> BUY SSO (2x) · AI p=0.60 · mult_oră=1.00"
   }
 ]
