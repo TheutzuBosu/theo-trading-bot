@@ -9,7 +9,7 @@
   "today_pnl_pct": 0.04,
   "current_drawdown_pct": 0.0,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-18T09:38:12.224597-05:00",
+  "updated_at": "2026-12-18T09:39:19.450603-05:00",
   "positions": [
     {
       "symbol": "ARM",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-18T09:31:14.423713-05:00",
       "qty": 0.13,
       "entry_price": 186.892,
-      "current_price": 190.79,
+      "current_price": 190.76,
       "stop": 184.09,
       "initial_stop": 184.09,
-      "unrealized_pnl": 0.51,
-      "unrealized_r": 1.39,
+      "unrealized_pnl": 0.5,
+      "unrealized_r": 1.38,
       "entry_reason": "Arm Holdings susține un standard hardware AI open-source pentru robotică, alimentat de raliul masiv din sectorul semiconductorilor și creșterea de aproape 12% a Nvidia. Intrare LONG cu miză 25 $, Risc:Reward 1:3.5 (risc -0.38 $ / țintă profit +1.31 $). · D33 Scanner: ARM LONG -> BUY ARM (miză ~24.29$, R:R 1:3.5)"
     }
   ],
