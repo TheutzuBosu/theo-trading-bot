@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 520.53,
-  "total_pnl": 20.53,
-  "total_pnl_pct": 4.11,
-  "today_pnl": 0.16,
-  "today_pnl_pct": 0.03,
-  "current_drawdown_pct": 0.0,
+  "equity": 520.29,
+  "total_pnl": 20.29,
+  "total_pnl_pct": 4.06,
+  "today_pnl": -0.08,
+  "today_pnl_pct": -0.02,
+  "current_drawdown_pct": -0.05,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-18T09:49:45.635333-05:00",
+  "updated_at": "2026-12-18T09:50:52.133570-05:00",
   "positions": [
     {
       "symbol": "ARM",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-18T09:31:14.423713-05:00",
       "qty": 0.13,
       "entry_price": 186.892,
-      "current_price": 189.8,
+      "current_price": 189.95,
       "stop": 184.09,
       "initial_stop": 184.09,
-      "unrealized_pnl": 0.38,
-      "unrealized_r": 1.04,
+      "unrealized_pnl": 0.4,
+      "unrealized_r": 1.09,
       "entry_reason": "Arm Holdings susține un standard hardware AI open-source pentru robotică, alimentat de raliul masiv din sectorul semiconductorilor și creșterea de aproape 12% a Nvidia. Intrare LONG cu miză 25 $, Risc:Reward 1:3.5 (risc -0.38 $ / țintă profit +1.31 $). · D33 Scanner: ARM LONG -> BUY ARM (miză ~24.29$, R:R 1:3.5)"
     },
     {
@@ -30,11 +30,11 @@
       "entry_time": "2026-12-18T09:40:25.659227-05:00",
       "qty": 0.0761,
       "entry_price": 255.688,
-      "current_price": 255.29,
+      "current_price": 253.04,
       "stop": 251.85,
       "initial_stop": 251.85,
-      "unrealized_pnl": -0.03,
-      "unrealized_r": -0.1,
+      "unrealized_pnl": -0.2,
+      "unrealized_r": -0.69,
       "entry_reason": "CRWD beneficiază de un upgrade de preț din partea Wells Fargo și de sentimentul pozitiv generat de știrile recente din sectorul de securitate cibernetică și AI, înregistrand o creștere intraday solidă de peste 5%. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: CRWD LONG -> BUY CRWD (miză ~19.45$, R:R 1:3.5)"
     },
     {
@@ -43,11 +43,11 @@
       "entry_time": "2026-12-18T09:40:25.659227-05:00",
       "qty": 0.0641,
       "entry_price": 227.356,
-      "current_price": 229.765,
+      "current_price": 229.84,
       "stop": 223.95,
       "initial_stop": 223.95,
-      "unrealized_pnl": 0.15,
-      "unrealized_r": 0.71,
+      "unrealized_pnl": 0.16,
+      "unrealized_r": 0.73,
       "entry_reason": "Moderna înregistrează o creștere semnificativă după ce vaccinul împotriva cancerului a depășit un obstacol major în trialul pentru cancerul de vezică urinară. Deși există opinii împărțite de la analiști, impulsul pe știri medicale majore oferă o oportunitate de tip long cu confirmare pe price action. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MRNA LONG -> BUY MRNA (miză ~14.59$, R:R 1:3.5)"
     },
     {
@@ -56,11 +56,11 @@
       "entry_time": "2026-12-18T09:40:25.659227-05:00",
       "qty": 0.0393,
       "entry_price": 494.294,
-      "current_price": 493.28,
+      "current_price": 491.15,
       "stop": 486.88,
       "initial_stop": 486.88,
-      "unrealized_pnl": -0.04,
-      "unrealized_r": -0.14,
+      "unrealized_pnl": -0.12,
+      "unrealized_r": -0.42,
       "entry_reason": "Palo Alto Networks crește cu peste 6% susținută de un upgrade de la Wells Fargo, menționarea ca beneficiar în 2027 pe segmentul de securitate cibernetică și anunțul de achiziție a Clutch Security. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: PANW LONG -> BUY PANW (miză ~19.44$, R:R 1:3.5)"
     }
   ],
@@ -119,41 +119,41 @@
         "action": "enter",
         "symbol": "MU",
         "direction": "short",
-        "price": 788.73,
+        "price": 783.7,
         "prev_close": 862.03,
-        "gap_pct": -8.5,
-        "change_pct": -8.5,
-        "stake_dollars": 20.0,
+        "gap_pct": -9.09,
+        "change_pct": -9.09,
+        "stake_dollars": 25.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 800.56,
-        "target_price": 747.32,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
+        "stop_price": 795.46,
+        "target_price": 742.56,
+        "expected_profit_dollars": 1.31,
+        "max_loss_dollars": 0.38,
         "headlines": [
           "Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks",
           "Micron stock slides as weak sales outlook overshadows Q1 earnings beat",
           "SanDisk Trades at $97 With an 80% Gross Margin So I Keep Buying Before Memory’s Next Pricing Reset"
         ],
-        "reason_ro": "Micron scade puternic cu 8.50% în pre-market după ce ghidajul slab pentru vânzări a eclipsat rezultatele trimestriale și trage în jos întregul sector de cipuri, oferind un catalizator clar de tip short. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "Micron înregistrează o scădere de peste 9% în urma unui ghidaj slab și a unei perspective de vânzări slabe pentru Q1, care afectează negativ întregul sector de cipuri. Presiunea la vânzare este puternică și susținută în prima parte a sesiunii deschise. Intrare SHORT cu miză 25 $, Risc:Reward 1:3.5 (risc -0.38 $ / țintă profit +1.31 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-18T14:40:29.220184+00:00"
+        "evaluated_at": "2026-12-18T14:50:58.662920+00:00"
       },
       {
         "action": "enter",
         "symbol": "PANW",
         "direction": "long",
-        "price": 493.81,
+        "price": 492.03,
         "prev_close": 465.83,
-        "gap_pct": 6.01,
-        "change_pct": 6.01,
+        "gap_pct": 5.62,
+        "change_pct": 5.62,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 486.4,
-        "target_price": 519.74,
+        "stop_price": 484.65,
+        "target_price": 517.86,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -161,49 +161,24 @@
           "Rezolve AI Is Buying Time, But Can Its Stock Shake Off the Short Sellers?",
           "Cybersecurity, AI Natives And Vertical Software Could Emerge As 2027 Winners, Says Wells Fargo — CRWD, PANW, ZS Targets Raised"
         ],
-        "reason_ro": "Palo Alto Networks crește cu peste 6% susținută de un upgrade de la Wells Fargo, menționarea ca beneficiar în 2027 pe segmentul de securitate cibernetică și anunțul de achiziție a Clutch Security. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "Palo Alto Networks beneficiază de un impuls puternic susținut de știrea privind achiziția Clutch Security și un upgrade de preț din partea Wells Fargo pe fondul tendințelor pozitive în securitate cibernetică și AI. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-18T14:40:34.595763+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "NKE",
-        "direction": "short",
-        "price": 32.14,
-        "prev_close": 34.05,
-        "gap_pct": -5.61,
-        "change_pct": -5.61,
-        "stake_dollars": 15.0,
-        "rr_ratio": 4.0,
-        "stop_pct": 0.015,
-        "target_pct": 0.06,
-        "stop_price": 32.62,
-        "target_price": 30.21,
-        "expected_profit_dollars": 0.9,
-        "max_loss_dollars": 0.22,
-        "headlines": [
-          "Nike stock faces a brutal earnings test with one huge catch",
-          "XLY Vs. Staples: 40% Ahead Over 10 Years",
-          "S&P 500 Premarket Losers Led by Micron, Sandisk and Coinbase"
-        ],
-        "reason_ro": "Nike înregistrează o scădere de peste 5.5% în urma unui raport financiar slab și a unui declin șocant al vânzărilor, atingând minime anuale. Presiunea la vânzare este ridicată, oferind o oportunitate clară de short. Intrare SHORT cu miză 15 $, Risc:Reward 1:4.0 (risc -0.22 $ / țintă profit +0.90 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-18T14:40:45.560719+00:00"
+        "evaluated_at": "2026-12-18T14:51:15.176246+00:00"
       },
       {
         "action": "enter",
         "symbol": "CRWD",
         "direction": "long",
-        "price": 254.49,
+        "price": 254.24,
         "prev_close": 241.13,
-        "gap_pct": 5.54,
-        "change_pct": 5.54,
+        "gap_pct": 5.44,
+        "change_pct": 5.44,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 250.67,
-        "target_price": 267.85,
+        "stop_price": 250.43,
+        "target_price": 267.59,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -211,109 +186,109 @@
           "Microsoft, Palo Alto, and More Stocks That Can Survive the Next Wave of AI Selling",
           "3 Cybersecurity Stocks Investors May Be Searching After The Binance Hack"
         ],
-        "reason_ro": "CRWD beneficiază de un upgrade de preț din partea Wells Fargo și de sentimentul pozitiv generat de știrile recente din sectorul de securitate cibernetică și AI, înregistrand o creștere intraday solidă de peste 5%. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "CRWD beneficiază de o creștere de +5.44% susținută de rapoarte pozitive de la analiști (Wells Fargo a ridicat ținta de preț) și de interesul ridicat pentru sectorul de securitate cibernetică și AI. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-18T14:40:53.992191+00:00"
+        "evaluated_at": "2026-12-18T14:51:23.761323+00:00"
       },
       {
         "action": "enter",
-        "symbol": "MRNA",
-        "direction": "long",
-        "price": 230.07,
-        "prev_close": 241.81,
-        "gap_pct": -4.86,
-        "change_pct": -4.86,
-        "stake_dollars": 15.0,
+        "symbol": "NKE",
+        "direction": "short",
+        "price": 32.34,
+        "prev_close": 34.05,
+        "gap_pct": -5.04,
+        "change_pct": -5.04,
+        "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 226.62,
-        "target_price": 242.15,
-        "expected_profit_dollars": 0.79,
-        "max_loss_dollars": 0.22,
+        "stop_price": 32.83,
+        "target_price": 30.64,
+        "expected_profit_dollars": 1.05,
+        "max_loss_dollars": 0.3,
         "headlines": [
-          "Moderna Stock Climbs 28% as Cancer Vaccine Clears Bladder Hurdle",
-          "RBC Sees 40% Downside for Moderna Stock After Trial Update",
-          "Same Cancer Vaccine: Moderna Up 284%, Merck Up 2%"
+          "Nike stock faces a brutal earnings test with one huge catch",
+          "XLY Vs. Staples: 40% Ahead Over 10 Years",
+          "S&P 500 Premarket Losers Led by Micron, Sandisk and Coinbase"
         ],
-        "reason_ro": "Moderna înregistrează o creștere semnificativă după ce vaccinul împotriva cancerului a depășit un obstacol major în trialul pentru cancerul de vezică urinară. Deși există opinii împărțite de la analiști, impulsul pe știri medicale majore oferă o oportunitate de tip long cu confirmare pe price action. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "Nike înregistrează o scădere masivă de peste 5% în urma unui raport financiar dezastruos și a unei scăderi șocante a vânzărilor, atingând minime anuale. Presiunea la vânzare este puternică și confirmată de preț după trecerea primelor 15 minute ale ședinței. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-18T14:41:14.726183+00:00"
+        "evaluated_at": "2026-12-18T14:51:40.821283+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "MU",
-        "price": 788.73,
+        "price": 783.7,
         "prev_close": 862.03,
-        "gap_pct": -8.5,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "PANW",
-        "price": 493.81,
-        "prev_close": 465.83,
-        "gap_pct": 6.01,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "NKE",
-        "price": 32.14,
-        "prev_close": 34.05,
-        "gap_pct": -5.61,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "CRWD",
-        "price": 254.49,
-        "prev_close": 241.13,
-        "gap_pct": 5.54,
+        "gap_pct": -9.09,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "IONQ",
-        "price": 34.91,
+        "price": 35.04,
         "prev_close": 33.1,
-        "gap_pct": 5.47,
+        "gap_pct": 5.86,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "PANW",
+        "price": 492.03,
+        "prev_close": 465.83,
+        "gap_pct": 5.62,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "CRWD",
+        "price": 254.24,
+        "prev_close": 241.13,
+        "gap_pct": 5.44,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "MRNA",
-        "price": 230.07,
+        "price": 229.35,
         "prev_close": 241.81,
-        "gap_pct": -4.86,
+        "gap_pct": -5.15,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "NKE",
+        "price": 32.34,
+        "prev_close": 34.05,
+        "gap_pct": -5.04,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "JUNS",
-        "price": 2.85,
+        "price": 2.8,
         "prev_close": 1.0,
-        "gap_pct": 184.72,
+        "gap_pct": 179.72,
         "source": "alpaca_movers"
       },
       {
         "symbol": "TKLF",
-        "price": 2.29,
+        "price": 2.34,
         "prev_close": 1.45,
-        "gap_pct": 57.93,
+        "gap_pct": 61.31,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "CGTL",
+        "price": 2.0,
+        "prev_close": 1.46,
+        "gap_pct": 36.99,
         "source": "alpaca_movers"
       },
       {
         "symbol": "NBTX",
-        "price": 20.17,
+        "price": 20.81,
         "prev_close": 32.36,
-        "gap_pct": -37.68,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "DGXX",
-        "price": 2.55,
-        "prev_close": 2.04,
-        "gap_pct": 24.93,
+        "gap_pct": -35.69,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-18T14:40:25.659234+00:00",
+    "last_scan_at": "2026-12-18T14:50:52.133577+00:00",
     "telegram_sent_date": "2026-12-18"
   },
   "spy_start_price": 767.64,
