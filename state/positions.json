@@ -1,1 +1,28 @@
-[]
+[
+  {
+    "symbol": "ARM",
+    "direction": "long",
+    "entry_time": "2026-12-18T09:31:14.423713-05:00",
+    "qty": 0.13,
+    "entry_price": 186.892,
+    "current_price": 186.67,
+    "stop": 184.09,
+    "initial_stop": 184.09,
+    "unrealized_pnl": -0.03,
+    "unrealized_r": -0.08,
+    "entry_reason": "Arm Holdings susține un standard hardware AI open-source pentru robotică, alimentat de raliul masiv din sectorul semiconductorilor și creșterea de aproape 12% a Nvidia. Intrare LONG cu miză 25 $, Risc:Reward 1:3.5 (risc -0.38 $ / țintă profit +1.31 $). · D33 Scanner: ARM LONG -> BUY ARM (miză ~24.29$, R:R 1:3.5)"
+  },
+  {
+    "symbol": "ASTS",
+    "direction": "long",
+    "entry_time": "2026-12-18T09:31:14.423713-05:00",
+    "qty": 0.7541,
+    "entry_price": 25.888,
+    "current_price": 25.84,
+    "stop": 25.5,
+    "initial_stop": 25.5,
+    "unrealized_pnl": -0.04,
+    "unrealized_r": -0.12,
+    "entry_reason": "ASTS conduce cursa spațială săptămânală în fața rivalilor precum SPCX, RKLB și PL, înregistrand o creștere puternică de peste 12% la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: ASTS LONG -> BUY ASTS (miză ~19.44$, R:R 1:3.5)"
+  }
+]
