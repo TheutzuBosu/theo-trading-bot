@@ -12,195 +12,205 @@
   "updated_at": "2026-12-17T15:31:28.399846-05:00",
   "positions": [],
   "premarket": {
-    "updated_at": "2026-12-17T14:30:51.001349+00:00",
-    "risk_regime": "ATENȚIE (Mișcare Pre-Market / Raportări financiare)",
+    "updated_at": "2026-12-18T14:30:53.345551+00:00",
+    "risk_regime": "NORMAL",
     "quotes": {
       "SPY": {
-        "price": 696.18,
-        "prev_close": 696.11,
-        "gap_pct": 0.01
+        "price": 719.07,
+        "prev_close": 719.07,
+        "gap_pct": 0.0
       },
       "QQQ": {
-        "price": 648.9,
-        "prev_close": 639.02,
-        "gap_pct": 1.55
+        "price": 663.85,
+        "prev_close": 667.54,
+        "gap_pct": -0.55
       }
     },
-    "explanation_ro": "Piața înregistrează o ușoară revenire în pre-market, condusă în special de sectorul tehnologic (QQQ +1.55%), impulsionat de extinderea acordului AI la Casa Albă și de rezultatele unor companii mari. Deși S&P 500 se află sub presiunea unei serii istorice de scăderi lunare, optimismul din tehnologie și raportările financiare majore de azi favorizează o direcție de tip Long la deschidere pentru QQQ și SPY.",
+    "explanation_ro": "Piața deschide mixt, cu SPY aproape stabil și QQQ în ușoară scădere (-0.55%), influențat de prudența din sectorul tehnologic legată de dubiile privind cererea pentru inteligența artificială și comentariile Micron. Raportările financiare de azi de la CCL, DRI și WGO oferă indicii despre consumul retail, dar lipsa unor catalizatori majori direcționali favorizează o abordare tactică neutră, cu o ușoară înclinație spre Short pe sectorul tech la deschidere.",
     "headlines": [
-      "The S&P 500 Is on Track for Its Longest Monthly Losing Streak Since 2011",
-      "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Thursday as Technology Shares Rebound",
-      "6 S&P 500 Stocks That Helped SPY ETF Stay Afloat in 2026",
-      "Value Stocks & ETFs Top Growth in 2026: What Awaits in 2027?",
-      "S&P 500's 4-Month Slide Sparks a Safety Rush, But Semiconductor ETFs Have a Different Story to Tell",
-      "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord — MU, LEN, NKE, XOM in Focus (UPDATED)"
+      "Our top 10 things to watch in the stock market Friday",
+      "Nvidia is making AI cloud providers police their customers’ customer, documents show",
+      "EXCLUSIVE: India proposes airport slot shake-up to help new airlines as Adani eyes entry - Reuters",
+      "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+      "Airlines bet on the rich like never before to fuel profits for years to come",
+      "Iraqi security forces deploy at militia bastion ahead of deadline for fighters to disarm - Reuters"
     ],
     "earnings_today": [
       {
-        "symbol": "ACN",
+        "symbol": "CCL",
         "hour": "bmo",
-        "eps_estimate": 3.9838,
-        "eps_actual": 4.06,
-        "revenue_estimate": 19552155336,
-        "revenue_actual": 19436390000
+        "eps_estimate": 0.224,
+        "eps_actual": 0.24,
+        "revenue_estimate": 6460486563,
+        "revenue_actual": 6463000000
       },
       {
-        "symbol": "CAG",
-        "hour": "",
-        "eps_estimate": 0.3477,
-        "eps_actual": null,
-        "revenue_estimate": 2953240868,
-        "revenue_actual": null
+        "symbol": "DRI",
+        "hour": "bmo",
+        "eps_estimate": 2.283,
+        "eps_actual": 2.21,
+        "revenue_estimate": 3304962672,
+        "revenue_actual": 3287300000
       },
       {
-        "symbol": "CTAS",
+        "symbol": "WGO",
         "hour": "bmo",
-        "eps_estimate": 1.3942,
-        "eps_actual": 1.41,
-        "revenue_estimate": 3088940460,
-        "revenue_actual": 3066070000
-      },
-      {
-        "symbol": "FDS",
-        "hour": "bmo",
-        "eps_estimate": 5.0447,
-        "eps_actual": 5.25,
-        "revenue_estimate": 649545604,
-        "revenue_actual": 643760000
-      },
-      {
-        "symbol": "KMX",
-        "hour": "bmo",
-        "eps_estimate": 0.4592,
-        "eps_actual": 0.76,
-        "revenue_estimate": 6701101105,
-        "revenue_actual": 6680300000
+        "eps_estimate": 0.3373,
+        "eps_actual": 0.22,
+        "revenue_estimate": 651886532,
+        "revenue_actual": 633100000
       }
     ],
     "opportunities": [
       {
         "action": "enter",
-        "symbol": "AMD",
+        "symbol": "ARM",
         "direction": "long",
-        "price": 504.03,
-        "prev_close": 453.93,
-        "gap_pct": 11.04,
-        "change_pct": 11.04,
-        "stake_dollars": 20.0,
+        "price": 192.62,
+        "prev_close": 170.6,
+        "gap_pct": 12.91,
+        "change_pct": 12.91,
+        "stake_dollars": 25.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 496.47,
-        "target_price": 530.49,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
+        "stop_price": 189.73,
+        "target_price": 202.73,
+        "expected_profit_dollars": 1.31,
+        "max_loss_dollars": 0.38,
         "headlines": [
-          "From AI Ambition to Earnings Acceleration: Is Wall Street Underpricing Jabil?",
-          "Takeaways from Lutnick testimony, economic warning signs on Wall Street",
-          "IAT Reinsurance, Tied to Billionaire Peter Kellogg, Has 19% of Its $203 Million Stock Portfolio in Amgen"
+          "US Stock Market Today: S&P 500 Futures Ease As Rising Yields Test Risk Appetite",
+          "Arm Holdings (ARM) Backs Open Source AI Hardware Standard For Robotics",
+          "Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over?"
         ],
-        "reason_ro": "AMD înregistrează o creștere puternică de +11.04%, susținută de știrile favorabile privind politica din sectorul cipurilor și sprijinul pentru comerțul AI. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "Arm Holdings susține un standard hardware AI open-source pentru robotică, alimentat de raliul masiv din sectorul semiconductorilor și creșterea de aproape 12% a Nvidia. Intrare LONG cu miză 25 $, Risc:Reward 1:3.5 (risc -0.38 $ / țintă profit +1.31 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-17T20:30:40.712323+00:00"
+        "evaluated_at": "2026-12-18T14:29:58.817290+00:00"
       },
       {
         "action": "enter",
-        "symbol": "IONQ",
+        "symbol": "ASTS",
         "direction": "long",
-        "price": 33.24,
-        "prev_close": 29.98,
-        "gap_pct": 10.89,
-        "change_pct": 10.89,
+        "price": 25.95,
+        "prev_close": 23.0,
+        "gap_pct": 12.83,
+        "change_pct": 12.83,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 32.74,
-        "target_price": 34.99,
+        "stop_price": 25.56,
+        "target_price": 27.31,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
-          "‘Next Major Investment Horizon’: Kevin O’Leary Sees Big Opportunity in Quantum Computing Even as Stocks Tumble"
+          "SPCX Outruns PL And RKLB But Can’t Catch ASTS In This Week’s Space Race — YSS Trails By A Mile",
+          "Stock Market Today, Dec. 17: SpaceX Rises as CEO Elon Musk Denies AI Chip Report"
         ],
-        "reason_ro": "IONQ înregistrează o creștere puternică de peste 10% susținută de interesul ridicat pentru tehnologia cuantică și menționarea favorabilă din partea investitorilor cunoscuți, depășind cu succes perioada de zgomot de la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "ASTS conduce cursa spațială săptămânală în fața rivalilor precum SPCX, RKLB și PL, înregistrand o creștere puternică de peste 12% la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-17T20:30:49.330785+00:00"
+        "evaluated_at": "2026-12-18T14:30:08.896698+00:00"
+      },
+      {
+        "action": "enter",
+        "symbol": "AMD",
+        "direction": "short",
+        "price": 500.4,
+        "prev_close": 453.93,
+        "gap_pct": 10.24,
+        "change_pct": 10.24,
+        "stake_dollars": 25.0,
+        "rr_ratio": 3.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0525,
+        "stop_price": 507.91,
+        "target_price": 474.13,
+        "expected_profit_dollars": 1.31,
+        "max_loss_dollars": 0.38,
+        "headlines": [
+          "Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks",
+          "AMD Stock Jumped 22% Right After Lisa Su’s Planned Sale",
+          "Why Is Advanced Micro Devices Stock Falling Today?"
+        ],
+        "reason_ro": "AMD scade brusc pe fondul avertismentului dat de Micron privind limitele din data center, știrea trăgând în jos sectorul de cipuri în ciuda unor titluri mixte. Intrare SHORT cu miză 25 $, Risc:Reward 1:3.5 (risc -0.38 $ / țintă profit +1.31 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-18T14:30:46.860973+00:00"
       }
     ],
     "top_movers": [
       {
-        "symbol": "NVDA",
-        "price": 138.22,
-        "prev_close": 123.06,
-        "gap_pct": 12.32,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "MRNA",
-        "price": 247.54,
-        "prev_close": 220.9,
-        "gap_pct": 12.06,
-        "source": "watchlist_snapshot"
-      },
-      {
         "symbol": "ARM",
-        "price": 190.12,
+        "price": 192.62,
         "prev_close": 170.6,
-        "gap_pct": 11.44,
+        "gap_pct": 12.91,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ASTS",
-        "price": 25.59,
+        "price": 25.95,
         "prev_close": 23.0,
-        "gap_pct": 11.28,
+        "gap_pct": 12.83,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "AMD",
-        "price": 504.03,
-        "prev_close": 453.93,
-        "gap_pct": 11.04,
+        "symbol": "HOOD",
+        "price": 72.49,
+        "prev_close": 64.6,
+        "gap_pct": 12.21,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "MRVL",
+        "price": 176.74,
+        "prev_close": 159.1,
+        "gap_pct": 11.08,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "IONQ",
-        "price": 33.24,
+        "price": 33.1,
         "prev_close": 29.98,
-        "gap_pct": 10.89,
+        "gap_pct": 10.41,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "VBIO",
-        "price": 2.07,
-        "prev_close": 1.0,
-        "gap_pct": 107.43,
-        "source": "alpaca_movers"
+        "symbol": "AMD",
+        "price": 500.4,
+        "prev_close": 453.93,
+        "gap_pct": 10.24,
+        "source": "watchlist_snapshot"
       },
       {
         "symbol": "OCC",
-        "price": 12.48,
+        "price": 12.86,
         "prev_close": 8.05,
-        "gap_pct": 55.03,
+        "gap_pct": 59.75,
         "source": "alpaca_movers"
       },
       {
         "symbol": "UNX",
-        "price": 11.93,
-        "prev_close": 25.42,
-        "gap_pct": -53.06,
+        "price": 12.09,
+        "prev_close": 25.41,
+        "gap_pct": -52.43,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "SKIL",
-        "price": 5.55,
-        "prev_close": 3.65,
-        "gap_pct": 52.19,
+        "symbol": "BMNZ",
+        "price": 10.51,
+        "prev_close": 16.54,
+        "gap_pct": -36.46,
         "source": "alpaca_movers"
+      },
+      {
+        "symbol": "NVDA",
+        "price": 135.48,
+        "prev_close": 123.06,
+        "gap_pct": 10.09,
+        "source": "watchlist_snapshot"
       }
     ],
-    "last_scan_at": "2026-12-17T20:29:56.866992+00:00",
-    "telegram_sent_date": "2026-12-17"
+    "last_scan_at": "2026-12-18T14:29:52.040857+00:00",
+    "telegram_sent_date": "2026-12-18"
   },
   "spy_start_price": 767.64,
   "weekend_briefing": {
