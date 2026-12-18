@@ -5,11 +5,11 @@
     "entry_time": "2026-12-18T09:31:14.423713-05:00",
     "qty": 0.13,
     "entry_price": 186.892,
-    "current_price": 190.27,
+    "current_price": 190.8,
     "stop": 184.09,
     "initial_stop": 184.09,
-    "unrealized_pnl": 0.44,
-    "unrealized_r": 1.21,
+    "unrealized_pnl": 0.51,
+    "unrealized_r": 1.39,
     "entry_reason": "Arm Holdings susține un standard hardware AI open-source pentru robotică, alimentat de raliul masiv din sectorul semiconductorilor și creșterea de aproape 12% a Nvidia. Intrare LONG cu miză 25 $, Risc:Reward 1:3.5 (risc -0.38 $ / țintă profit +1.31 $). · D33 Scanner: ARM LONG -> BUY ARM (miză ~24.29$, R:R 1:3.5)"
   },
   {
@@ -18,11 +18,11 @@
     "entry_time": "2026-12-18T09:40:25.659227-05:00",
     "qty": 0.0761,
     "entry_price": 255.688,
-    "current_price": 255.455,
+    "current_price": 256.44,
     "stop": 251.85,
     "initial_stop": 251.85,
-    "unrealized_pnl": -0.02,
-    "unrealized_r": -0.06,
+    "unrealized_pnl": 0.06,
+    "unrealized_r": 0.2,
     "entry_reason": "CRWD beneficiază de un upgrade de preț din partea Wells Fargo și de sentimentul pozitiv generat de știrile recente din sectorul de securitate cibernetică și AI, înregistrand o creștere intraday solidă de peste 5%. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: CRWD LONG -> BUY CRWD (miză ~19.45$, R:R 1:3.5)"
   },
   {
@@ -31,11 +31,11 @@
     "entry_time": "2026-12-18T09:40:25.659227-05:00",
     "qty": 0.0641,
     "entry_price": 227.356,
-    "current_price": 229.215,
+    "current_price": 228.0,
     "stop": 223.95,
     "initial_stop": 223.95,
-    "unrealized_pnl": 0.12,
-    "unrealized_r": 0.55,
+    "unrealized_pnl": 0.04,
+    "unrealized_r": 0.19,
     "entry_reason": "Moderna înregistrează o creștere semnificativă după ce vaccinul împotriva cancerului a depășit un obstacol major în trialul pentru cancerul de vezică urinară. Deși există opinii împărțite de la analiști, impulsul pe știri medicale majore oferă o oportunitate de tip long cu confirmare pe price action. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MRNA LONG -> BUY MRNA (miză ~14.59$, R:R 1:3.5)"
   },
   {
@@ -44,11 +44,11 @@
     "entry_time": "2026-12-18T09:40:25.659227-05:00",
     "qty": 0.0393,
     "entry_price": 494.294,
-    "current_price": 492.99,
+    "current_price": 493.58,
     "stop": 486.88,
     "initial_stop": 486.88,
-    "unrealized_pnl": -0.05,
-    "unrealized_r": -0.18,
+    "unrealized_pnl": -0.03,
+    "unrealized_r": -0.1,
     "entry_reason": "Palo Alto Networks crește cu peste 6% susținută de un upgrade de la Wells Fargo, menționarea ca beneficiar în 2027 pe segmentul de securitate cibernetică și anunțul de achiziție a Clutch Security. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: PANW LONG -> BUY PANW (miză ~19.44$, R:R 1:3.5)"
   }
 ]
