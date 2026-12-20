@@ -243,55 +243,55 @@
   },
   "spy_start_price": 767.64,
   "weekend_briefing": {
-    "updated_at": "2026-12-14T07:18:08.478221+00:00",
-    "period": "14 - 18 Decembrie 2026",
-    "executive_summary_ro": "Performanța recentă a botului indică un win rate modest de 36.6% pe un volum de 164 de tranzacții, dar cu un PnL net pozitiv de +13.99 $, demonstrând eficiența managementului strict al riscului. Săptămâna viitoare ne concentrăm pe evitarea capcanelor de preț generate de entuziasmul din pre-market și știrile de ultimă oră. Vom menține o disciplină riguroasă pe SPY și QQQ, adaptându-ne la volatilitatea provocată de deciziile băncilor centrale.",
+    "updated_at": "2026-12-20T20:56:06.040939+00:00",
+    "period": "Săptămâna curentă",
+    "executive_summary_ro": "Performanța recentă arată un win rate modest de 36.9%, însă gestionarea strictă a riscului a menținut PnL-ul total în teritoriul pozitiv (+19.90 $). Săptămâna aceasta este marcată de un volum ridicat de știri geopolitice tensionate din Orientul Mijlociu și de o lichiditate potențial redusă din cauza unei săptămâni de tranzacționare scurte. Botul va trebui să evite capcanele de preț generate de entuziasmul din pre-market și să se concentreze pe execuții tehnice curate.",
     "weekly_performance": {
-      "total_trades": 164,
-      "win_rate_pct": 36.6,
-      "total_pnl": 13.99,
+      "total_trades": 206,
+      "win_rate_pct": 36.9,
+      "total_pnl": 19.9,
       "best_trade": "SDS (LONG) +6.60 $",
       "worst_trade": "QID (LONG) -1.31 $"
     },
     "lessons_learned": [
-      "Evitarea intrărilor bazate strict pe entuziasmul din pre-market sau pe știri de moment, deoarece acestea se dovedesc adesea a fi capcane de preț care lovesc rapid stop-loss-ul.",
-      "Menținerea unui control strict al riscului per trade (sub 1R), profiturile mici dar constante fiind cheia menținerii PnL-ului pozitiv în ciuda unui win rate sub 40%.",
-      "Atenție sporită la falsul impuls din pre-market; validarea tehnică după deschiderea pieței oficiale este obligatorie."
+      "Evitarea intrărilor bazate strict pe optimismul sau entuziasmul din pre-market, care se dovedesc adesea a fi capcane de preț.",
+      "Menținerea disciplinată a stop-loss-urilor strânse pentru a limita pierderile atunci când impulsul inițial se inversează rapid.",
+      "Valoriificarea mișcărilor bazate pe știri doar prin mize mici corect gestionate, asigurând un raport risc-recompensă favorabil."
     ],
-    "macro_outlook_ro": "Dolarul american avansează în așteptarea unei ploi de decizii din partea băncilor centrale majore, creând o dinamică volatilă pentru indicii SPY și QQQ. Tensiunile geopolitice și riscurile de la Marea Roșie influențează piața petrolului, în timp ce investitorii cântăresc impactul politicilor globale asupra sectorului tech și industrial.",
+    "macro_outlook_ro": "Contextul macro este dominat de escaladarea tensiunilor geopolitice din Orientul Mijlociu (atacuri Houthi, proteste în Beirut și Israel) și de blocajele legislative din Senatul SUA privind bugetul de apărare. Pentru SPY și QQQ, aceste elemente pot genera volatilitate ridicată și mișcări bruște, impunând o prudență maximă în deschiderea de noi poziții.",
     "key_events": [
       {
         "day": "Luni",
-        "event": "Raportări financiare GIS și HEI alături de un val de companii mai mici (AMEN, AQUC, ATHR, BACK, CSBR, GNSS)",
-        "impact": "MEDIUM"
+        "event": "Evaluarea impactului weekend-ului asupra piețelor energetice și geopolitice",
+        "impact": "HIGH"
       },
       {
         "day": "Miercuri",
-        "event": "Sesiune cheie cu decizii de politică monetară din partea băncilor centrale globale",
-        "impact": "HIGH"
+        "event": "Sesiune scurtă de tranzacționare și ajustări de lichiditate de vacanță",
+        "impact": "MEDIUM"
       },
       {
-        "day": "Vineri",
-        "event": "Închidere opțiuni și expirări lunare, potențial generator de volatilitate ridicată pe SPY și QQQ",
+        "day": "Joi",
+        "event": "Urmărirea fluxului de știri macroeconomice și decizii legislative din Congres",
         "impact": "HIGH"
       }
     ],
-    "tactical_plan_ro": "Se recomandă evitarea primelor 15 minute de la deschiderea pieței pentru a filtra zgomotul din pre-market. Risc maxim per tranzacție: 0.5% din capital. Atenție deosebită la tranzacționarea pe știri; toate intrările necesită confirmare prin acțiunea prețului (price action) și nu doar pe sentimentul optimist de moment.",
+    "tactical_plan_ro": "Se recomandă evitarea tranzacționării în primele 15 minute ale deschiderii pentru a filtra falsul impuls din pre-market. Ricul per trade va fi menținut sub 1% din capital, iar ordinele stop-loss vor fi obligatorii pe orice poziție long sau short pe acțiuni US, SPY și QQQ.",
     "watchlist": [
       {
         "symbol": "SPY",
         "direction": "long",
-        "thesis_ro": "Urmărim indicii pentru oportunități de cumpărare pe retrageri (pullbacks), menținând o structură defensivă în fața deciziilor băncilor centrale."
+        "thesis_ro": "Urmărim reacția indicelui la nivelurile de suport în contextul volatilității geopolitice."
       },
       {
         "symbol": "QQQ",
-        "direction": "long",
-        "thesis_ro": "Monitorizăm sectorul tehnologic pentru a identifica eventuale supracumpărări generate de știri și pentru a evita capcanele de preț în pre-market."
+        "direction": "short",
+        "thesis_ro": "Monitorizăm posibile epuizări ale impulsului de creștere pe acțiunile de tech în cazul unor știri negative."
       },
       {
-        "symbol": "GIS",
+        "symbol": "SDS",
         "direction": "long",
-        "thesis_ro": "Monitorizat în contextul raportărilor financiare de pe 15 Decembrie, căutând volatilitate și oportunități intraday pe baza rezultatelor."
+        "thesis_ro": "Oportunitate de hedging sau speculație pe scădere pe fondul riscurilor geopolitice actuale."
       }
     ]
   }
