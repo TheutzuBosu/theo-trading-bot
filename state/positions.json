@@ -5,11 +5,11 @@
     "entry_time": "2026-12-18T09:31:14.423713-05:00",
     "qty": 0.065,
     "entry_price": 186.892,
-    "current_price": 194.73,
+    "current_price": 194.895,
     "stop": 188.29,
     "initial_stop": 184.09,
-    "unrealized_pnl": 0.51,
-    "unrealized_r": 1.4,
+    "unrealized_pnl": 0.52,
+    "unrealized_r": 1.43,
     "entry_reason": "Arm Holdings susține un standard hardware AI open-source pentru robotică, alimentat de raliul masiv din sectorul semiconductorilor și creșterea de aproape 12% a Nvidia. Intrare LONG cu miză 25 $, Risc:Reward 1:3.5 (risc -0.38 $ / țintă profit +1.31 $). · D33 Scanner: ARM LONG -> BUY ARM (miză ~24.29$, R:R 1:3.5)"
   },
   {
@@ -18,11 +18,11 @@
     "entry_time": "2026-12-18T09:40:25.659227-05:00",
     "qty": 0.0321,
     "entry_price": 227.356,
-    "current_price": 242.96,
+    "current_price": 243.05,
     "stop": 229.06,
     "initial_stop": 223.95,
     "unrealized_pnl": 0.5,
-    "unrealized_r": 2.29,
+    "unrealized_r": 2.3,
     "entry_reason": "Moderna înregistrează o creștere semnificativă după ce vaccinul împotriva cancerului a depășit un obstacol major în trialul pentru cancerul de vezică urinară. Deși există opinii împărțite de la analiști, impulsul pe știri medicale majore oferă o oportunitate de tip long cu confirmare pe price action. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MRNA LONG -> BUY MRNA (miză ~14.59$, R:R 1:3.5)"
   },
   {
@@ -31,11 +31,11 @@
     "entry_time": "2026-12-18T11:26:48.749587-05:00",
     "qty": 0.0734,
     "entry_price": 204.332,
-    "current_price": 207.83,
+    "current_price": 207.7001,
     "stop": 201.26,
     "initial_stop": 201.26,
-    "unrealized_pnl": 0.26,
-    "unrealized_r": 1.14,
+    "unrealized_pnl": 0.25,
+    "unrealized_r": 1.1,
     "entry_reason": "PLTR înregistrează o creștere solidă de +4.94% susținută de știri pozitive privind expansiunea sectorului comercial și evaluările ridicate din sectorul de apărare. Chiar dacă a crescut puternic, momentumul intraday și interesul ridicat pentru acțiunile de tip AI justifică o intrare long cu prudență și un stop-loss bine definit. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: PLTR LONG -> BUY PLTR (miză ~15.00$, R:R 1:3.5)"
   },
   {
@@ -44,11 +44,11 @@
     "entry_time": "2026-12-21T11:06:21.297487-05:00",
     "qty": 0.2583,
     "entry_price": 77.492,
-    "current_price": 78.08,
+    "current_price": 78.07,
     "stop": 76.33,
     "initial_stop": 76.33,
     "unrealized_pnl": 0.15,
-    "unrealized_r": 0.51,
+    "unrealized_r": 0.5,
     "entry_reason": "RBLX înregistrează o mișcare tehnică puternică cu o creștere de +7.96% pe volum ridicat în timpul sesiunii active NYSE, indicând un momentum intraday solid. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: RBLX LONG -> BUY RBLX (miză ~20.00$, R:R 1:3.5)"
   },
   {
@@ -70,11 +70,11 @@
     "entry_time": "2026-12-21T10:44:52.467619-05:00",
     "qty": 0.3786,
     "entry_price": 52.832,
-    "current_price": 54.125,
+    "current_price": 53.965,
     "stop": 52.04,
     "initial_stop": 52.04,
-    "unrealized_pnl": 0.49,
-    "unrealized_r": 1.63,
+    "unrealized_pnl": 0.43,
+    "unrealized_r": 1.43,
     "entry_reason": "Acțiunea U înregistrează un momentum tehnic puternic și o creștere de 5.77% pe volum ridicat în sesiunea activă, fără riscuri fundamentale negative. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: U LONG -> BUY U (miză ~20.00$, R:R 1:3.5)"
   }
 ]
