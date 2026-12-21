@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 523.52,
-  "total_pnl": 23.52,
+  "equity": 523.49,
+  "total_pnl": 23.49,
   "total_pnl_pct": 4.7,
-  "today_pnl": 1.92,
-  "today_pnl_pct": 0.37,
-  "current_drawdown_pct": 0.0,
+  "today_pnl": 1.89,
+  "today_pnl_pct": 0.36,
+  "current_drawdown_pct": -0.01,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-21T10:21:59.675856-05:00",
+  "updated_at": "2026-12-21T10:23:12.061109-05:00",
   "positions": [
     {
       "symbol": "ARM",
@@ -17,12 +17,25 @@
       "entry_time": "2026-12-18T09:31:14.423713-05:00",
       "qty": 0.065,
       "entry_price": 186.892,
-      "current_price": 193.44,
+      "current_price": 193.19,
       "stop": 188.29,
       "initial_stop": 184.09,
-      "unrealized_pnl": 0.43,
-      "unrealized_r": 1.17,
+      "unrealized_pnl": 0.41,
+      "unrealized_r": 1.12,
       "entry_reason": "Arm Holdings susține un standard hardware AI open-source pentru robotică, alimentat de raliul masiv din sectorul semiconductorilor și creșterea de aproape 12% a Nvidia. Intrare LONG cu miză 25 $, Risc:Reward 1:3.5 (risc -0.38 $ / țintă profit +1.31 $). · D33 Scanner: ARM LONG -> BUY ARM (miză ~24.29$, R:R 1:3.5)"
+    },
+    {
+      "symbol": "ASTS",
+      "direction": "long",
+      "entry_time": "2026-12-21T10:23:12.061109-05:00",
+      "qty": 0.5831,
+      "entry_price": 34.296,
+      "current_price": 34.2808,
+      "stop": 33.61,
+      "initial_stop": 33.61,
+      "unrealized_pnl": -0.01,
+      "unrealized_r": -0.02,
+      "entry_reason": "ASTS înregistrează o mișcare tehnică puternică cu un impuls de +22.37% pe volum ridicat în sesiunea principală, depășind faza de deschidere și oferind un momentum favorabil pentru continuarea trendului intraday. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.40 $ / țintă profit +1.80 $). · D33 Scanner: ASTS LONG -> BUY ASTS (miză ~20.00$, R:R 1:4.5)"
     },
     {
       "symbol": "MRNA",
@@ -30,11 +43,11 @@
       "entry_time": "2026-12-18T09:40:25.659227-05:00",
       "qty": 0.0321,
       "entry_price": 227.356,
-      "current_price": 239.09,
+      "current_price": 239.56,
       "stop": 229.06,
       "initial_stop": 223.95,
-      "unrealized_pnl": 0.38,
-      "unrealized_r": 1.72,
+      "unrealized_pnl": 0.39,
+      "unrealized_r": 1.79,
       "entry_reason": "Moderna înregistrează o creștere semnificativă după ce vaccinul împotriva cancerului a depășit un obstacol major în trialul pentru cancerul de vezică urinară. Deși există opinii împărțite de la analiști, impulsul pe știri medicale majore oferă o oportunitate de tip long cu confirmare pe price action. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MRNA LONG -> BUY MRNA (miză ~14.59$, R:R 1:3.5)"
     },
     {
@@ -43,11 +56,11 @@
       "entry_time": "2026-12-18T11:26:48.749587-05:00",
       "qty": 0.0734,
       "entry_price": 204.332,
-      "current_price": 206.4134,
+      "current_price": 206.2,
       "stop": 201.26,
       "initial_stop": 201.26,
-      "unrealized_pnl": 0.15,
-      "unrealized_r": 0.68,
+      "unrealized_pnl": 0.14,
+      "unrealized_r": 0.61,
       "entry_reason": "PLTR înregistrează o creștere solidă de +4.94% susținută de știri pozitive privind expansiunea sectorului comercial și evaluările ridicate din sectorul de apărare. Chiar dacă a crescut puternic, momentumul intraday și interesul ridicat pentru acțiunile de tip AI justifică o intrare long cu prudență și un stop-loss bine definit. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: PLTR LONG -> BUY PLTR (miză ~15.00$, R:R 1:3.5)"
     }
   ],
@@ -79,40 +92,61 @@
     "opportunities": [
       {
         "action": "enter",
+        "symbol": "ASTS",
+        "direction": "long",
+        "price": 34.41,
+        "prev_close": 28.12,
+        "gap_pct": 22.37,
+        "change_pct": 22.37,
+        "stake_dollars": 20.0,
+        "rr_ratio": 4.5,
+        "stop_pct": 0.02,
+        "target_pct": 0.09,
+        "stop_price": 33.72,
+        "target_price": 37.51,
+        "expected_profit_dollars": 1.8,
+        "max_loss_dollars": 0.4,
+        "headlines": [],
+        "reason_ro": "ASTS înregistrează o mișcare tehnică puternică cu un impuls de +22.37% pe volum ridicat în sesiunea principală, depășind faza de deschidere și oferind un momentum favorabil pentru continuarea trendului intraday. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.40 $ / țintă profit +1.80 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-21T15:23:13.608798+00:00"
+      },
+      {
+        "action": "enter",
         "symbol": "MARA",
         "direction": "short",
-        "price": 4.8,
+        "price": 4.78,
         "prev_close": 5.04,
-        "gap_pct": -4.76,
-        "change_pct": -4.76,
+        "gap_pct": -5.26,
+        "change_pct": -5.26,
         "stake_dollars": 20.0,
-        "rr_ratio": 3.5,
+        "rr_ratio": 4.0,
         "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 4.87,
-        "target_price": 4.55,
-        "expected_profit_dollars": 1.05,
+        "target_pct": 0.06,
+        "stop_price": 4.85,
+        "target_price": 4.49,
+        "expected_profit_dollars": 1.2,
         "max_loss_dollars": 0.3,
         "headlines": [
           "This Nebius Group Analyst Is No Longer Bullish; Here Are Top 5 Downgrades For Monday",
           "Cantor Fitzgerald Downgrades MARA Holdings to Neutral, Lowers Price Target to $5"
         ],
-        "reason_ro": "MARA Holdings a primit un downgrade important la Neutral din partea Cantor Fitzgerald, cu reducerea prețului țintă la 5$, pe fondul unui sentiment negativ generalizat din piață și al scăderii prețului sub nivelul țintă. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "Cantor Fitzgerald a retrogradat MARA Holdings la Neutral și a redus prețul țintă la 5$, determinând o scădere intraday de peste 5% și un momentum bearish clar după deschiderea NYSE. Intrare SHORT cu miză 20 $, Risc:Reward 1:4.0 (risc -0.30 $ / țintă profit +1.20 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-21T15:12:58.939199+00:00"
+        "evaluated_at": "2026-12-21T15:23:31.697105+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "ASTS",
-        "price": 35.23,
+        "price": 34.41,
         "prev_close": 28.12,
-        "gap_pct": 25.3,
+        "gap_pct": 22.37,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "RBLX",
-        "price": 77.11,
+        "price": 77.1,
         "prev_close": 71.85,
         "gap_pct": 7.31,
         "source": "watchlist_snapshot"
@@ -121,60 +155,60 @@
         "symbol": "RIVN",
         "price": 13.37,
         "prev_close": 12.56,
-        "gap_pct": 6.45,
+        "gap_pct": 6.41,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "MARA",
-        "price": 4.8,
+        "price": 4.78,
         "prev_close": 5.04,
-        "gap_pct": -4.76,
+        "gap_pct": -5.26,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "GOOGL",
+        "price": 295.49,
+        "prev_close": 282.45,
+        "gap_pct": 4.62,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "TGT",
-        "price": 159.0,
+        "price": 159.62,
         "prev_close": 166.8,
-        "gap_pct": -4.68,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "RKLB",
-        "price": 62.62,
-        "prev_close": 59.94,
-        "gap_pct": 4.47,
+        "gap_pct": -4.31,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "CSBR",
-        "price": 15.62,
+        "price": 16.59,
         "prev_close": 6.75,
-        "gap_pct": 131.48,
+        "gap_pct": 145.78,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "TVGN",
-        "price": 2.82,
-        "prev_close": 1.84,
-        "gap_pct": 53.39,
+        "symbol": "JAGX",
+        "price": 9.34,
+        "prev_close": 5.36,
+        "gap_pct": 74.25,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "MOBX",
-        "price": 2.29,
-        "prev_close": 1.55,
-        "gap_pct": 47.68,
+        "symbol": "SVAQ",
+        "price": 5.18,
+        "prev_close": 10.35,
+        "gap_pct": -49.94,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "ASTX",
-        "price": 28.18,
-        "prev_close": 19.12,
-        "gap_pct": 47.38,
+        "symbol": "ASTT",
+        "price": 3.87,
+        "prev_close": 2.61,
+        "gap_pct": 48.22,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-21T15:12:21.115699+00:00",
+    "last_scan_at": "2026-12-21T15:23:12.061113+00:00",
     "telegram_sent_date": "2026-12-21"
   },
   "spy_start_price": 767.64,
