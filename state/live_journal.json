@@ -1,22 +1,5 @@
 {
-  "processed_signals": [
-    "MOVER|ARM|2026-12-18|long",
-    "MOVER|ASTS|2026-12-18|long",
-    "MOVER|ASTS|2026-12-21|long",
-    "MOVER|COIN|2026-12-21|long",
-    "MOVER|CRWD|2026-12-18|long",
-    "MOVER|MRNA|2026-12-18|long",
-    "MOVER|PANW|2026-12-18|long",
-    "MOVER|PLTR|2026-12-18|long",
-    "MOVER|RBLX|2026-12-21|long",
-    "MOVER|RIVN|2026-12-21|long",
-    "MOVER|U|2026-12-21|long",
-    "QQQ|2026-12-17T10:11:00-05:00|long",
-    "QQQ|2026-12-17T10:57:00-05:00|long",
-    "QQQ|2026-12-18T11:43:00-05:00|long",
-    "SPY|2026-12-17T10:11:00-05:00|long",
-    "SPY|2026-12-18T11:43:00-05:00|long"
-  ],
+  "processed_signals": [],
   "open_trades": {},
-  "last_eod_date": "2026-12-17"
+  "last_eod_date": "2026-12-21"
 }
