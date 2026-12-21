@@ -5,11 +5,11 @@
     "entry_time": "2026-12-18T09:31:14.423713-05:00",
     "qty": 0.065,
     "entry_price": 186.892,
-    "current_price": 194.66,
+    "current_price": 194.58,
     "stop": 188.29,
     "initial_stop": 184.09,
     "unrealized_pnl": 0.5,
-    "unrealized_r": 1.39,
+    "unrealized_r": 1.37,
     "entry_reason": "Arm Holdings susține un standard hardware AI open-source pentru robotică, alimentat de raliul masiv din sectorul semiconductorilor și creșterea de aproape 12% a Nvidia. Intrare LONG cu miză 25 $, Risc:Reward 1:3.5 (risc -0.38 $ / țintă profit +1.31 $). · D33 Scanner: ARM LONG -> BUY ARM (miză ~24.29$, R:R 1:3.5)"
   },
   {
@@ -18,7 +18,7 @@
     "entry_time": "2026-12-18T09:40:25.659227-05:00",
     "qty": 0.0321,
     "entry_price": 227.356,
-    "current_price": 246.055,
+    "current_price": 246.07,
     "stop": 229.06,
     "initial_stop": 223.95,
     "unrealized_pnl": 0.6,
@@ -31,7 +31,7 @@
     "entry_time": "2026-12-18T11:26:48.749587-05:00",
     "qty": 0.0734,
     "entry_price": 204.332,
-    "current_price": 208.32,
+    "current_price": 208.335,
     "stop": 201.26,
     "initial_stop": 201.26,
     "unrealized_pnl": 0.29,
@@ -44,11 +44,11 @@
     "entry_time": "2026-12-21T11:06:21.297487-05:00",
     "qty": 0.2583,
     "entry_price": 77.492,
-    "current_price": 78.815,
+    "current_price": 78.885,
     "stop": 76.33,
     "initial_stop": 76.33,
-    "unrealized_pnl": 0.34,
-    "unrealized_r": 1.14,
+    "unrealized_pnl": 0.36,
+    "unrealized_r": 1.2,
     "entry_reason": "RBLX înregistrează o mișcare tehnică puternică cu o creștere de +7.96% pe volum ridicat în timpul sesiunii active NYSE, indicând un momentum intraday solid. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: RBLX LONG -> BUY RBLX (miză ~20.00$, R:R 1:3.5)"
   },
   {
@@ -57,11 +57,11 @@
     "entry_time": "2026-12-21T14:15:56.000451-05:00",
     "qty": 1.0981,
     "entry_price": 13.68,
-    "current_price": 13.735,
+    "current_price": 13.75,
     "stop": 13.48,
     "initial_stop": 13.48,
-    "unrealized_pnl": 0.06,
-    "unrealized_r": 0.28,
+    "unrealized_pnl": 0.08,
+    "unrealized_r": 0.35,
     "entry_reason": "RIVN înregistrează un impuls intraday puternic de +8.76% după deschiderea sesiunii NYSE, susținut de interesul ridicat pentru sectorul EV, depășind zona de zgomot a pre-marketului. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: RIVN LONG -> BUY RIVN (miză ~15.00$, R:R 1:3.5)"
   },
   {
@@ -70,11 +70,11 @@
     "entry_time": "2026-12-21T10:44:52.467619-05:00",
     "qty": 0.3786,
     "entry_price": 52.832,
-    "current_price": 54.19,
+    "current_price": 54.175,
     "stop": 52.04,
     "initial_stop": 52.04,
     "unrealized_pnl": 0.51,
-    "unrealized_r": 1.71,
+    "unrealized_r": 1.7,
     "entry_reason": "Acțiunea U înregistrează un momentum tehnic puternic și o creștere de 5.77% pe volum ridicat în sesiunea activă, fără riscuri fundamentale negative. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: U LONG -> BUY U (miză ~20.00$, R:R 1:3.5)"
   }
 ]
