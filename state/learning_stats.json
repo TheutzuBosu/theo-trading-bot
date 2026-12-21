@@ -1,10 +1,10 @@
 {
-  "meta_samples": 35,
+  "meta_samples": 37,
   "meta_active": false,
-  "updated_at": "2026-12-17T15:31:28.399846-05:00",
-  "total_trades_analyzed": 202,
+  "updated_at": "2026-12-21T15:30:44.898260-05:00",
+  "total_trades_analyzed": 215,
   "hourly_multipliers": {
-    "09:00": 0.972,
+    "09:00": 1.0,
     "10:00": 1.0,
     "11:00": 1.0,
     "12:00": 1.0,
@@ -14,10 +14,10 @@
   },
   "retrained_today": false,
   "last_lessons": [
-    "Botul a închis tranzacția pe HOOD la limită de timp cu un profit minor de 0,30 $, reținând că lipsa momentumului imediat (MFE 0.0R) cere ajustarea pragului de timp pentru ieșire.",
-    "Am închis poziția pe NVDA la limită de timp cu un profit mic de 0,92 $, învățând că trebuie să evităm intrările întârziate când piața nu are suficient impuls.",
-    "Botul a obținut un profit mic, dar cu un risc excelent, ieșind la limită de timp după ce a urcat aproape perfect, fără să sufere pierderi majore.",
-    "Botul a închis tranzacția pe SMCI în profit mic ($0.77) din cauza expirării timpului alocat, reținând că lipsa mișcării inițiale (MFE 0.0R) impune închiderea la termen pentru a elibera capitalul.",
-    "Botul a închis tranzacția pe SSO la limită de timp cu un profit mic de 3.91$ (3.0R), deși putea încasa mai mult la un MFE de 3.875R, învățând pe viitor să ajusteze ținta sau timpul de ieșire."
+    "Botul a închis tranzacția pe MRNA în mod sigur după expirarea timpului, obținând un profit modest de 0,97 $ (4,439R), și reținem că gestionarea strictă a timpului a salvat capitalul în lipsa unui impuls major de preț.",
+    "Botul a închis tranzacția pe PLTR la limită de timp, cu un profit minor de 0,33 $, reținând că momentumul așteptat nu s-a materializat intraday.",
+    "Am închis tranzacția pe RBLX la limită de timp cu un profit minor de 0,38 $, reținând că momentumul puternic nu a dus la atingerea țintei din cauza epuizării sesiunii.",
+    "Tranzacție long pe RIVN câștigătoare (+0.20 $, +0.90R): spargerea benzii de zgomot s-a menținut până la ieșirea programată (time).",
+    "Am închis tranzacția pe U în timp util după ce a stagnat, obținând un profit mic de 0,53 $ (1,77R), ceea ce ne arată că trebuie să închidem pozițiile blocate înainte să se întoarcă piața."
   ]
 }
