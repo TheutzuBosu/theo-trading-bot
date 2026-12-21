@@ -43,7 +43,7 @@
       "initial_risk_dollars": 0.3643,
       "equity_at_entry": 520.37,
       "partial_done": true,
-      "last_price": 194.48,
+      "last_price": 194.7,
       "entry_reason": "Arm Holdings susține un standard hardware AI open-source pentru robotică, alimentat de raliul masiv din sectorul semiconductorilor și creșterea de aproape 12% a Nvidia. Intrare LONG cu miză 25 $, Risc:Reward 1:3.5 (risc -0.38 $ / țintă profit +1.31 $). · D33 Scanner: ARM LONG -> BUY ARM (miză ~24.29$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 1.0,
@@ -83,7 +83,7 @@
       "initial_risk_dollars": 0.2183,
       "equity_at_entry": 520.53,
       "partial_done": true,
-      "last_price": 245.29,
+      "last_price": 246.29,
       "entry_reason": "Moderna înregistrează o creștere semnificativă după ce vaccinul împotriva cancerului a depășit un obstacol major în trialul pentru cancerul de vezică urinară. Deși există opinii împărțite de la analiști, impulsul pe știri medicale majore oferă o oportunitate de tip long cu confirmare pe price action. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MRNA LONG -> BUY MRNA (miză ~14.59$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 10.0,
@@ -123,7 +123,7 @@
       "initial_risk_dollars": 0.2255,
       "equity_at_entry": 521.16,
       "partial_done": false,
-      "last_price": 207.99,
+      "last_price": 207.96,
       "entry_reason": "PLTR înregistrează o creștere solidă de +4.94% susținută de știri pozitive privind expansiunea sectorului comercial și evaluările ridicate din sectorul de apărare. Chiar dacă a crescut puternic, momentumul intraday și interesul ridicat pentru acțiunile de tip AI justifică o intrare long cu prudență și un stop-loss bine definit. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: PLTR LONG -> BUY PLTR (miză ~15.00$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 116.0,
@@ -163,7 +163,7 @@
       "initial_risk_dollars": 0.2999,
       "equity_at_entry": 523.95,
       "partial_done": false,
-      "last_price": 54.2,
+      "last_price": 54.135,
       "entry_reason": "Acțiunea U înregistrează un momentum tehnic puternic și o creștere de 5.77% pe volum ridicat în sesiunea activă, fără riscuri fundamentale negative. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: U LONG -> BUY U (miză ~20.00$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 74.0,
@@ -243,7 +243,7 @@
       "initial_risk_dollars": 0.2196,
       "equity_at_entry": 524.03,
       "partial_done": false,
-      "last_price": 13.71,
+      "last_price": 13.715,
       "entry_reason": "RIVN înregistrează un impuls intraday puternic de +8.76% după deschiderea sesiunii NYSE, susținut de interesul ridicat pentru sectorul EV, depășind zona de zgomot a pre-marketului. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: RIVN LONG -> BUY RIVN (miză ~15.00$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 285.0,
