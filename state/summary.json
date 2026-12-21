@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 523.61,
-  "total_pnl": 23.61,
-  "total_pnl_pct": 4.72,
-  "today_pnl": 2.01,
-  "today_pnl_pct": 0.39,
-  "current_drawdown_pct": 0.0,
+  "equity": 523.37,
+  "total_pnl": 23.37,
+  "total_pnl_pct": 4.67,
+  "today_pnl": 1.77,
+  "today_pnl_pct": 0.34,
+  "current_drawdown_pct": -0.05,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-21T10:00:58.781835-05:00",
+  "updated_at": "2026-12-21T10:02:06.691178-05:00",
   "positions": [
     {
       "symbol": "ARM",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-18T09:31:14.423713-05:00",
       "qty": 0.065,
       "entry_price": 186.892,
-      "current_price": 193.15,
+      "current_price": 192.66,
       "stop": 188.29,
       "initial_stop": 184.09,
-      "unrealized_pnl": 0.41,
-      "unrealized_r": 1.12,
+      "unrealized_pnl": 0.37,
+      "unrealized_r": 1.03,
       "entry_reason": "Arm Holdings susține un standard hardware AI open-source pentru robotică, alimentat de raliul masiv din sectorul semiconductorilor și creșterea de aproape 12% a Nvidia. Intrare LONG cu miză 25 $, Risc:Reward 1:3.5 (risc -0.38 $ / țintă profit +1.31 $). · D33 Scanner: ARM LONG -> BUY ARM (miză ~24.29$, R:R 1:3.5)"
     },
     {
@@ -30,11 +30,11 @@
       "entry_time": "2026-12-18T09:40:25.659227-05:00",
       "qty": 0.0321,
       "entry_price": 227.356,
-      "current_price": 239.115,
+      "current_price": 235.775,
       "stop": 229.06,
       "initial_stop": 223.95,
-      "unrealized_pnl": 0.38,
-      "unrealized_r": 1.73,
+      "unrealized_pnl": 0.27,
+      "unrealized_r": 1.24,
       "entry_reason": "Moderna înregistrează o creștere semnificativă după ce vaccinul împotriva cancerului a depășit un obstacol major în trialul pentru cancerul de vezică urinară. Deși există opinii împărțite de la analiști, impulsul pe știri medicale majore oferă o oportunitate de tip long cu confirmare pe price action. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MRNA LONG -> BUY MRNA (miză ~14.59$, R:R 1:3.5)"
     },
     {
@@ -43,11 +43,11 @@
       "entry_time": "2026-12-18T11:26:48.749587-05:00",
       "qty": 0.0734,
       "entry_price": 204.332,
-      "current_price": 207.92,
+      "current_price": 206.58,
       "stop": 201.26,
       "initial_stop": 201.26,
-      "unrealized_pnl": 0.26,
-      "unrealized_r": 1.17,
+      "unrealized_pnl": 0.17,
+      "unrealized_r": 0.73,
       "entry_reason": "PLTR înregistrează o creștere solidă de +4.94% susținută de știri pozitive privind expansiunea sectorului comercial și evaluările ridicate din sectorul de apărare. Chiar dacă a crescut puternic, momentumul intraday și interesul ridicat pentru acțiunile de tip AI justifică o intrare long cu prudență și un stop-loss bine definit. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: PLTR LONG -> BUY PLTR (miză ~15.00$, R:R 1:3.5)"
     }
   ],
@@ -127,76 +127,76 @@
     "top_movers": [
       {
         "symbol": "ASTS",
-        "price": 34.02,
+        "price": 33.9,
         "prev_close": 28.12,
-        "gap_pct": 20.98,
+        "gap_pct": 20.55,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "RBLX",
-        "price": 76.49,
+        "price": 76.77,
         "prev_close": 71.85,
-        "gap_pct": 6.46,
+        "gap_pct": 6.85,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "MARA",
-        "price": 4.75,
+        "price": 4.74,
         "prev_close": 5.04,
-        "gap_pct": -5.85,
+        "gap_pct": -6.05,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "TGT",
-        "price": 160.56,
-        "prev_close": 166.8,
-        "gap_pct": -3.74,
+        "symbol": "RIVN",
+        "price": 13.28,
+        "prev_close": 12.56,
+        "gap_pct": 5.73,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "GOOGL",
-        "price": 292.84,
+        "price": 293.5,
         "prev_close": 282.45,
-        "gap_pct": 3.68,
+        "gap_pct": 3.91,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "INTC",
-        "price": 56.86,
+        "price": 56.61,
         "prev_close": 58.86,
-        "gap_pct": -3.4,
+        "gap_pct": -3.82,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "CSBR",
-        "price": 17.07,
+        "price": 15.72,
         "prev_close": 6.75,
-        "gap_pct": 152.89,
+        "gap_pct": 132.89,
         "source": "alpaca_movers"
       },
       {
         "symbol": "TVGN",
-        "price": 3.17,
+        "price": 3.53,
         "prev_close": 1.84,
-        "gap_pct": 72.28,
+        "gap_pct": 91.76,
         "source": "alpaca_movers"
       },
       {
         "symbol": "EUDA",
-        "price": 6.08,
+        "price": 6.69,
         "prev_close": 3.91,
-        "gap_pct": 55.5,
+        "gap_pct": 71.1,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "ASTT",
-        "price": 3.72,
-        "prev_close": 2.61,
-        "gap_pct": 42.38,
+        "symbol": "LNOK",
+        "price": 5.36,
+        "prev_close": 9.24,
+        "gap_pct": -41.99,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-21T14:50:58.933721+00:00",
+    "last_scan_at": "2026-12-21T15:02:06.691182+00:00",
     "telegram_sent_date": "2026-12-21"
   },
   "spy_start_price": 767.64,
