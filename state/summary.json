@@ -9,7 +9,7 @@
   "today_pnl_pct": -0.25,
   "current_drawdown_pct": -0.25,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-22T11:56:32.768651-05:00",
+  "updated_at": "2026-12-22T11:57:35.491921-05:00",
   "positions": [],
   "premarket": {
     "updated_at": "2026-12-22T14:31:04.321686+00:00",
@@ -39,6 +39,52 @@
     "opportunities": [
       {
         "action": "enter",
+        "symbol": "MRVL",
+        "direction": "short",
+        "price": 158.81,
+        "prev_close": 174.89,
+        "gap_pct": -9.19,
+        "change_pct": -9.19,
+        "stake_dollars": 20.0,
+        "rr_ratio": 3.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0525,
+        "stop_price": 161.19,
+        "target_price": 150.47,
+        "expected_profit_dollars": 1.05,
+        "max_loss_dollars": 0.3,
+        "headlines": [
+          "MRVL Stock In Focus: Marvell Wins NIST Certification For Post-Quantum Security As US Pushes Faster Cyber Upgrade",
+          "Is Broadcom Stock's Winning Streak Skill Or Luck?",
+          "Marvell LiquidSecurity 2 Hardware Security Module Receives NIST Certification for Post-quantum Cryptography Algorithms"
+        ],
+        "reason_ro": "MRVL scade puternic cu 9.19% pe fondul corecției din sectorul de semiconductori și echipamente de cipuri, indicând o presiune la vânzare intraday care poate continua. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-22T16:57:44.612207+00:00"
+      },
+      {
+        "action": "enter",
+        "symbol": "IONQ",
+        "direction": "short",
+        "price": 33.2,
+        "prev_close": 36.21,
+        "gap_pct": -8.3,
+        "change_pct": -8.3,
+        "stake_dollars": 15.0,
+        "rr_ratio": 3.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0525,
+        "stop_price": 33.7,
+        "target_price": 31.46,
+        "expected_profit_dollars": 0.79,
+        "max_loss_dollars": 0.22,
+        "headlines": [],
+        "reason_ro": "IONQ înregistrează o scădere intraday agresivă de -8.30% pe volum ridicat, oferind o oportunitate excelentă de continuare a trendului descendent în sesiunea principală. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-22T16:57:50.068790+00:00"
+      },
+      {
+        "action": "enter",
         "symbol": "RKLB",
         "direction": "short",
         "price": 56.66,
@@ -58,63 +104,63 @@
           "SpaceX Just Gained 19% in a Month: Take Profits, or Buy More?",
           "A Guide to Space ETF Investment"
         ],
-        "reason_ro": "RKLB înregistrează o scădere puternică de -7.30%, presată de comentariile nefavorabile ale lui Jim Cramer și comparația nefavorabilă cu SpaceX. Având în vedere trendul intraday negativ clar și lipsa unor cumpărători capabili să absoarbă știrile adverse, deschidem o poziție de sell (short). Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "RKLB înregistrează o scădere puternică de -7.30% pe fondul presiunii sectoriale și a comparațiilor defavorabile făcute de Jim Cramer cu SpaceX, oferind o oportunitate clară de sell on strength / continuation short după trecerea primei ore din sesiune. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-22T16:47:21.409725+00:00"
+        "evaluated_at": "2026-12-22T16:58:27.793373+00:00"
       },
       {
         "action": "enter",
         "symbol": "ASTS",
         "direction": "long",
-        "price": 30.57,
+        "price": 30.47,
         "prev_close": 32.83,
-        "gap_pct": -6.88,
-        "change_pct": -6.88,
-        "stake_dollars": 20.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 30.11,
-        "target_price": 32.17,
-        "expected_profit_dollars": 1.05,
+        "gap_pct": -7.19,
+        "change_pct": -7.19,
+        "stake_dollars": 15.0,
+        "rr_ratio": 4.5,
+        "stop_pct": 0.02,
+        "target_pct": 0.09,
+        "stop_price": 29.86,
+        "target_price": 33.21,
+        "expected_profit_dollars": 1.35,
         "max_loss_dollars": 0.3,
         "headlines": [
           "Stock Market Today: Congress Clears the AI Chip Export Bill 331-0, and Wall Street Rallies for a Fourth Day Anyway",
           "ASTS Stock Gets Another Boost After Big Three Carrier Win As Nokia Pushes FCC To Approve 96-Satellite Broadband Plan",
           "AST SpaceMobile (ASTS) Skyrockets After Landing This Massive New Deal"
         ],
-        "reason_ro": "ASTS beneficiază de catalizatori fundamentali puternici, inclusiv un acord major cu un operator de telecomunicații din 'Big Three' și presiuni favorabile la FCC din partea Nokia, în ciuda scăderii intraday de -6.88% care oferă un punct atractiv de intrare long. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "ASTS beneficiază de catalizatori fundamentali puternici, inclusiv un contract major cu un operator telecom din 'Big Three' și sprijinul Nokia pe lângă FCC pentru constelația de 96 de sateliți, oferind o oportunitate de cumpărare în urma unei corecții intraday. Intrare LONG cu miză 15 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-22T16:47:30.463543+00:00"
+        "evaluated_at": "2026-12-22T16:58:35.578169+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "MRVL",
-        "price": 158.69,
+        "price": 158.81,
         "prev_close": 174.89,
-        "gap_pct": -9.27,
+        "gap_pct": -9.19,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "IONQ",
-        "price": 33.39,
+        "price": 33.2,
         "prev_close": 36.21,
-        "gap_pct": -7.79,
+        "gap_pct": -8.3,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "LUNR",
         "price": 10.32,
         "prev_close": 11.18,
-        "gap_pct": -7.65,
+        "gap_pct": -7.69,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "RDW",
-        "price": 6.33,
+        "price": 6.31,
         "prev_close": 6.83,
-        "gap_pct": -7.32,
+        "gap_pct": -7.61,
         "source": "watchlist_snapshot"
       },
       {
@@ -126,41 +172,41 @@
       },
       {
         "symbol": "ASTS",
-        "price": 30.57,
+        "price": 30.47,
         "prev_close": 32.83,
-        "gap_pct": -6.88,
+        "gap_pct": -7.19,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "SIF",
-        "price": 31.83,
+        "price": 31.81,
         "prev_close": 21.67,
-        "gap_pct": 46.89,
+        "gap_pct": 46.79,
         "source": "alpaca_movers"
       },
       {
         "symbol": "VBIO",
-        "price": 2.04,
+        "price": 2.11,
         "prev_close": 1.45,
-        "gap_pct": 40.69,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "JUNS",
-        "price": 2.93,
-        "prev_close": 2.15,
-        "gap_pct": 36.28,
+        "gap_pct": 45.7,
         "source": "alpaca_movers"
       },
       {
         "symbol": "DFSC",
-        "price": 8.35,
-        "prev_close": 6.16,
-        "gap_pct": 35.71,
+        "price": 8.45,
+        "prev_close": 6.15,
+        "gap_pct": 37.34,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "JUNS",
+        "price": 2.89,
+        "prev_close": 2.15,
+        "gap_pct": 34.41,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-22T16:46:37.465460+00:00",
+    "last_scan_at": "2026-12-22T16:57:35.491925+00:00",
     "telegram_sent_date": "2026-12-22"
   },
   "spy_start_price": 767.64,
