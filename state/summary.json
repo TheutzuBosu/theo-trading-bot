@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 523.57,
-  "total_pnl": 23.57,
+  "equity": 523.54,
+  "total_pnl": 23.54,
   "total_pnl_pct": 4.71,
-  "today_pnl": -0.79,
-  "today_pnl_pct": -0.15,
-  "current_drawdown_pct": -0.15,
+  "today_pnl": -0.82,
+  "today_pnl_pct": -0.16,
+  "current_drawdown_pct": -0.16,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-22T14:24:14.843805-05:00",
+  "updated_at": "2026-12-22T14:25:16.515467-05:00",
   "positions": [
     {
       "symbol": "MRVL",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-22T13:00:22.812820-05:00",
       "qty": 0.1169,
       "entry_price": 158.528,
-      "current_price": 160.56,
+      "current_price": 160.445,
       "stop": 156.15,
       "initial_stop": 156.15,
-      "unrealized_pnl": 0.24,
-      "unrealized_r": 0.85,
+      "unrealized_pnl": 0.22,
+      "unrealized_r": 0.81,
       "entry_reason": "Marvell a obținut certificarea NIST pentru securitate post-cuantică (LiquidSecurity 2), reprezentând un catalizator fundamental puternic, în timp ce scăderea curentă de -9.24% oferă o oportunitate atractivă de cumpărare în valoare (oversold pe fondul sectorului de semiconductori). Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: MRVL LONG -> BUY MRVL (miză ~18.53$, R:R 1:3.5)"
     },
     {
@@ -30,11 +30,11 @@
       "entry_time": "2026-12-22T12:18:27.118716-05:00",
       "qty": 0.3554,
       "entry_price": 56.276,
-      "current_price": 57.02,
+      "current_price": 56.96,
       "stop": 55.43,
       "initial_stop": 55.43,
-      "unrealized_pnl": 0.26,
-      "unrealized_r": 0.88,
+      "unrealized_pnl": 0.24,
+      "unrealized_r": 0.81,
       "entry_reason": "Rocket Lab a primit un upgrade recent și a încheiat un acord important cu Iridium, iar scăderea actuală de -7.82% oferă un punct de intrare favorabil în regim de dip-buying pe fondul consolidării imperiului lor spațial. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $). · D33 Scanner: RKLB LONG -> BUY RKLB (miză ~20.00$, R:R 1:4.5)"
     }
   ],
@@ -68,16 +68,16 @@
         "action": "enter",
         "symbol": "ASTS",
         "direction": "long",
-        "price": 30.4,
+        "price": 30.44,
         "prev_close": 32.83,
-        "gap_pct": -7.4,
-        "change_pct": -7.4,
+        "gap_pct": -7.28,
+        "change_pct": -7.28,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 29.94,
-        "target_price": 32.0,
+        "stop_price": 29.98,
+        "target_price": 32.04,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -85,78 +85,110 @@
           "ASTS Stock Gets Another Boost After Big Three Carrier Win As Nokia Pushes FCC To Approve 96-Satellite Broadband Plan",
           "AST SpaceMobile (ASTS) Skyrockets After Landing This Massive New Deal"
         ],
-        "reason_ro": "ASTS beneficiază de știri fundamentale puternice, inclusiv un contract major cu un operator din 'Big Three' și susținere din partea Nokia pentru planul de sateliți, oferind o oportunitate de revenire după scăderea intraday. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "ASTS beneficiază de știri fundamentale puternice, inclusiv un nou acord major cu un operator telecom și sprijin din partea Nokia pentru planul de sateliți, oferind o oportunitate de revenire după scăderea curentă. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-22T19:15:07.177266+00:00"
+        "evaluated_at": "2026-12-22T19:25:36.706852+00:00"
       },
       {
         "action": "enter",
         "symbol": "RKLB",
         "direction": "long",
-        "price": 56.99,
+        "price": 57.0,
         "prev_close": 61.12,
-        "gap_pct": -6.76,
-        "change_pct": -6.76,
-        "stake_dollars": 15.0,
+        "gap_pct": -6.74,
+        "change_pct": -6.74,
+        "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
         "stop_price": 56.14,
-        "target_price": 59.98,
-        "expected_profit_dollars": 0.79,
-        "max_loss_dollars": 0.22,
+        "target_price": 59.99,
+        "expected_profit_dollars": 1.05,
+        "max_loss_dollars": 0.3,
         "headlines": [
           "Has SpaceX's Listing Hurt Rocket Lab Stock?",
           "Rocket Lab Stock Gets $591 Million Satellite Bus Deal From Viasat",
           "SpaceX Moves Super Heavy “to the Pad” for Flight 16’s Double Catch. Goldman’s AI Case Rides on Starship"
         ],
-        "reason_ro": "Rocket Lab a obținut un contract major în valoare de 591 milioane de dolari pentru sateliți Viasat, oferind un catalizator fundamental solid pentru o potențială revenire intraday după scăderea curentă. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "Rocket Lab a obținut un contract major în valoare de 591 milioane de dolari pentru sateliți Viasat, oferind un catalizator fundamental puternic care contrabalansează scăderea recentă cauzată de sentimentul sectorial legat de SpaceX. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-22T19:15:15.383257+00:00"
+        "evaluated_at": "2026-12-22T19:25:43.634183+00:00"
+      },
+      {
+        "action": "enter",
+        "symbol": "AMD",
+        "direction": "short",
+        "price": 473.68,
+        "prev_close": 504.91,
+        "gap_pct": -6.19,
+        "change_pct": -6.19,
+        "stake_dollars": 20.0,
+        "rr_ratio": 4.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0675,
+        "stop_price": 480.79,
+        "target_price": 441.71,
+        "expected_profit_dollars": 1.35,
+        "max_loss_dollars": 0.3,
+        "headlines": [
+          "AMD Sinks 8% as Chip Export Bill Clears House 331-0: “Most Sweeping Export Control Legislation in History”",
+          "Nvidia and AMD Slide as Congress Tightens AI Chip Export Rules",
+          "Nvidia’s Software Moat in Trouble? OpenAI Helped AMD Beat Blackwell on Cost, SemiAnalysis Finds"
+        ],
+        "reason_ro": "AMD scade puternic cu peste 6% pe fondul aprobării legislative majore privind controlul exporturilor de cipuri AI spre China, creând un momentum negativ clar de continuare. Intrare SHORT cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-22T19:25:49.219957+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "IONQ",
-        "price": 33.23,
+        "price": 33.15,
         "prev_close": 36.21,
-        "gap_pct": -8.24,
+        "gap_pct": -8.45,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "MRVL",
-        "price": 160.59,
+        "price": 160.56,
         "prev_close": 174.89,
-        "gap_pct": -8.18,
+        "gap_pct": -8.19,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "LUNR",
         "price": 10.32,
         "prev_close": 11.18,
-        "gap_pct": -7.69,
+        "gap_pct": -7.65,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ASTS",
-        "price": 30.4,
+        "price": 30.44,
         "prev_close": 32.83,
-        "gap_pct": -7.4,
+        "gap_pct": -7.28,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "RKLB",
-        "price": 56.99,
+        "price": 57.0,
         "prev_close": 61.12,
-        "gap_pct": -6.76,
+        "gap_pct": -6.74,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "RDW",
-        "price": 6.38,
-        "prev_close": 6.83,
-        "gap_pct": -6.52,
+        "symbol": "AMD",
+        "price": 473.68,
+        "prev_close": 504.91,
+        "gap_pct": -6.19,
         "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "VBIO",
+        "price": 2.15,
+        "prev_close": 1.45,
+        "gap_pct": 48.3,
+        "source": "alpaca_movers"
       },
       {
         "symbol": "SIF",
@@ -166,28 +198,21 @@
         "source": "alpaca_movers"
       },
       {
-        "symbol": "VBIO",
-        "price": 2.11,
-        "prev_close": 1.45,
-        "gap_pct": 45.5,
+        "symbol": "BUYO",
+        "price": 21.46,
+        "prev_close": 32.65,
+        "gap_pct": -34.28,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "DFSC",
-        "price": 8.43,
-        "prev_close": 6.16,
-        "gap_pct": 36.96,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "AMD",
-        "price": 473.17,
-        "prev_close": 504.91,
-        "gap_pct": -6.29,
+        "symbol": "RDW",
+        "price": 6.41,
+        "prev_close": 6.83,
+        "gap_pct": -6.15,
         "source": "watchlist_snapshot"
       }
     ],
-    "last_scan_at": "2026-12-22T19:14:46.158973+00:00",
+    "last_scan_at": "2026-12-22T19:25:16.515470+00:00",
     "telegram_sent_date": "2026-12-22"
   },
   "spy_start_price": 767.64,
