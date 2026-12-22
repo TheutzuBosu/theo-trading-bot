@@ -5,11 +5,11 @@
     "entry_time": "2026-12-22T13:00:22.812820-05:00",
     "qty": 0.1169,
     "entry_price": 158.528,
-    "current_price": 160.445,
+    "current_price": 160.55,
     "stop": 156.15,
     "initial_stop": 156.15,
-    "unrealized_pnl": 0.22,
-    "unrealized_r": 0.81,
+    "unrealized_pnl": 0.24,
+    "unrealized_r": 0.85,
     "entry_reason": "Marvell a obținut certificarea NIST pentru securitate post-cuantică (LiquidSecurity 2), reprezentând un catalizator fundamental puternic, în timp ce scăderea curentă de -9.24% oferă o oportunitate atractivă de cumpărare în valoare (oversold pe fondul sectorului de semiconductori). Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: MRVL LONG -> BUY MRVL (miză ~18.53$, R:R 1:3.5)"
   },
   {
@@ -18,11 +18,11 @@
     "entry_time": "2026-12-22T12:18:27.118716-05:00",
     "qty": 0.3554,
     "entry_price": 56.276,
-    "current_price": 56.96,
+    "current_price": 57.045,
     "stop": 55.43,
     "initial_stop": 55.43,
-    "unrealized_pnl": 0.24,
-    "unrealized_r": 0.81,
+    "unrealized_pnl": 0.27,
+    "unrealized_r": 0.91,
     "entry_reason": "Rocket Lab a primit un upgrade recent și a încheiat un acord important cu Iridium, iar scăderea actuală de -7.82% oferă un punct de intrare favorabil în regim de dip-buying pe fondul consolidării imperiului lor spațial. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $). · D33 Scanner: RKLB LONG -> BUY RKLB (miză ~20.00$, R:R 1:4.5)"
   }
 ]
