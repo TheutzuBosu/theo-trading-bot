@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 523.42,
-  "total_pnl": 23.42,
-  "total_pnl_pct": 4.68,
-  "today_pnl": -0.94,
-  "today_pnl_pct": -0.18,
+  "equity": 523.45,
+  "total_pnl": 23.45,
+  "total_pnl_pct": 4.69,
+  "today_pnl": -0.91,
+  "today_pnl_pct": -0.17,
   "current_drawdown_pct": -0.18,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-22T15:05:55.882934-05:00",
+  "updated_at": "2026-12-22T15:07:03.254393-05:00",
   "positions": [
     {
       "symbol": "MRVL",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-22T13:00:22.812820-05:00",
       "qty": 0.1169,
       "entry_price": 158.528,
-      "current_price": 160.5,
+      "current_price": 160.69,
       "stop": 156.15,
       "initial_stop": 156.15,
-      "unrealized_pnl": 0.23,
-      "unrealized_r": 0.83,
+      "unrealized_pnl": 0.25,
+      "unrealized_r": 0.91,
       "entry_reason": "Marvell a obținut certificarea NIST pentru securitate post-cuantică (LiquidSecurity 2), reprezentând un catalizator fundamental puternic, în timp ce scăderea curentă de -9.24% oferă o oportunitate atractivă de cumpărare în valoare (oversold pe fondul sectorului de semiconductori). Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: MRVL LONG -> BUY MRVL (miză ~18.53$, R:R 1:3.5)"
     },
     {
@@ -30,11 +30,11 @@
       "entry_time": "2026-12-22T12:18:27.118716-05:00",
       "qty": 0.3554,
       "entry_price": 56.276,
-      "current_price": 56.615,
+      "current_price": 56.63,
       "stop": 55.43,
       "initial_stop": 55.43,
-      "unrealized_pnl": 0.12,
-      "unrealized_r": 0.4,
+      "unrealized_pnl": 0.13,
+      "unrealized_r": 0.42,
       "entry_reason": "Rocket Lab a primit un upgrade recent și a încheiat un acord important cu Iridium, iar scăderea actuală de -7.82% oferă un punct de intrare favorabil în regim de dip-buying pe fondul consolidării imperiului lor spațial. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $). · D33 Scanner: RKLB LONG -> BUY RKLB (miză ~20.00$, R:R 1:4.5)"
     }
   ],
@@ -66,110 +66,43 @@
     "opportunities": [
       {
         "action": "enter",
-        "symbol": "IONQ",
-        "direction": "short",
-        "price": 32.91,
-        "prev_close": 36.21,
-        "gap_pct": -9.11,
-        "change_pct": -9.11,
+        "symbol": "MRVL",
+        "direction": "long",
+        "price": 160.6,
+        "prev_close": 174.89,
+        "gap_pct": -8.17,
+        "change_pct": -8.17,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 33.4,
-        "target_price": 31.18,
+        "stop_price": 158.19,
+        "target_price": 169.03,
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
-        "headlines": [],
-        "reason_ro": "IONQ înregistrează o scădere puternică de -9.11% în sesiunea activă, pe fondul unei presiuni masive de vânzare și a unui volum ridicat, oferind o oportunitate clară de continuare a trendului descendent intraday. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-22T19:57:05.013654+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "MRVL",
-        "direction": "short",
-        "price": 160.1,
-        "prev_close": 174.89,
-        "gap_pct": -8.45,
-        "change_pct": -8.45,
-        "stake_dollars": 20.0,
-        "rr_ratio": 4.0,
-        "stop_pct": 0.015,
-        "target_pct": 0.06,
-        "stop_price": 162.5,
-        "target_price": 150.49,
-        "expected_profit_dollars": 1.2,
-        "max_loss_dollars": 0.3,
         "headlines": [
           "‘The Next Big Wave of AI Chips,’ Says Morningstar’s Dave Sekera About Broadcom. The Stock Just Fell 4% as China Chip Curbs Hit Semiconductors",
           "Credo Is Down 29.6% in 2026 While Marvell Nearly Doubled. Is It Time to Sell, or Load Up?",
           "Will MRVL's Expanding Custom Silicon Portfolio Fuel Its AI Growth?"
         ],
-        "reason_ro": "MRVL scade puternic cu -8.45% pe fondul restricțiilor pentru cipuri în China și al sentimentului negativ din sectorul semiconductorilor. Putem specula continuarea presiunii la vânzare pe direcție short. Intrare SHORT cu miză 20 $, Risc:Reward 1:4.0 (risc -0.30 $ / țintă profit +1.20 $).",
+        "reason_ro": "MRVL scade puternic cu 8.17% pe fondul restricțiilor legate de cipuri din China, însă are un catalizator pozitiv solid legat de certificarea NIST pentru securitate post-cuantică și expansiunea portofoliului de siliciu personalizat pentru AI, oferind o oportunitate atractivă de tip dip-buying pe termen scurt. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-22T19:57:10.649718+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "LUNR",
-        "direction": "short",
-        "price": 10.28,
-        "prev_close": 11.18,
-        "gap_pct": -8.09,
-        "change_pct": -8.09,
-        "stake_dollars": 15.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 10.43,
-        "target_price": 9.74,
-        "expected_profit_dollars": 0.79,
-        "max_loss_dollars": 0.22,
-        "headlines": [],
-        "reason_ro": "LUNR înregistrează o scădere puternică de -8.09% pe volum ridicat în timpul sesiunii active, continuând un trend intraday descendent clar fără suport de știri pozitive. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-22T19:57:19.089237+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "ASTS",
-        "direction": "long",
-        "price": 30.26,
-        "prev_close": 32.83,
-        "gap_pct": -7.83,
-        "change_pct": -7.83,
-        "stake_dollars": 20.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 29.81,
-        "target_price": 31.85,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
-        "headlines": [
-          "Stock Market Today: Congress Clears the AI Chip Export Bill 331-0, and Wall Street Rallies for a Fourth Day Anyway",
-          "ASTS Stock Gets Another Boost After Big Three Carrier Win As Nokia Pushes FCC To Approve 96-Satellite Broadband Plan",
-          "AST SpaceMobile (ASTS) Skyrockets After Landing This Massive New Deal"
-        ],
-        "reason_ro": "ASTS beneficiază de catalizatori fundamentali puternici (contracte majore cu operatori telecom și susținere pentru constelația de sateliți), iar scăderea intraday de -7.83% oferă un punct de intrare favorabil de tip 'buy the dip' după știri pozitive recente. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-22T19:57:27.278944+00:00"
+        "evaluated_at": "2026-12-22T20:07:29.593067+00:00"
       },
       {
         "action": "enter",
         "symbol": "RKLB",
         "direction": "long",
-        "price": 56.67,
+        "price": 56.61,
         "prev_close": 61.12,
-        "gap_pct": -7.28,
-        "change_pct": -7.28,
+        "gap_pct": -7.38,
+        "change_pct": -7.38,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 55.82,
-        "target_price": 59.65,
+        "stop_price": 55.76,
+        "target_price": 59.58,
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
         "headlines": [
@@ -177,73 +110,66 @@
           "Rocket Lab Stock Gets $591 Million Satellite Bus Deal From Viasat",
           "SpaceX Moves Super Heavy “to the Pad” for Flight 16’s Double Catch. Goldman’s AI Case Rides on Starship"
         ],
-        "reason_ro": "Rocket Lab a obținut un contract major de 591 milioane de dolari pentru sateliți de la Viasat, oferind o oportunitate de revenire după scăderea cauzată de sentimentul negativ general din sectorul spațial. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "Rocket Lab a obținut un contract major în valoare de 591 milioane de dolari pentru sateliți Viasat, oferind un catalizator fundamental puternic pentru o potențială revenire intraday după scăderea curentă. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-22T19:57:32.847796+00:00"
+        "evaluated_at": "2026-12-22T20:07:35.159234+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "IONQ",
-        "price": 32.91,
+        "price": 32.83,
         "prev_close": 36.21,
-        "gap_pct": -9.11,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "MRVL",
-        "price": 160.1,
-        "prev_close": 174.89,
-        "gap_pct": -8.45,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "LUNR",
-        "price": 10.28,
-        "prev_close": 11.18,
-        "gap_pct": -8.09,
+        "gap_pct": -9.33,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ASTS",
-        "price": 30.26,
+        "price": 30.0,
         "prev_close": 32.83,
-        "gap_pct": -7.83,
+        "gap_pct": -8.6,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "LUNR",
+        "price": 10.25,
+        "prev_close": 11.18,
+        "gap_pct": -8.32,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "MRVL",
+        "price": 160.6,
+        "prev_close": 174.89,
+        "gap_pct": -8.17,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "RKLB",
-        "price": 56.67,
+        "price": 56.61,
         "prev_close": 61.12,
-        "gap_pct": -7.28,
+        "gap_pct": -7.38,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "RDW",
-        "price": 6.34,
+        "price": 6.36,
         "prev_close": 6.83,
-        "gap_pct": -7.1,
+        "gap_pct": -6.88,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "VBIO",
-        "price": 2.19,
-        "prev_close": 1.45,
-        "gap_pct": 51.03,
-        "source": "alpaca_movers"
-      },
-      {
         "symbol": "SIF",
-        "price": 31.8,
+        "price": 31.81,
         "prev_close": 21.67,
-        "gap_pct": 46.77,
+        "gap_pct": 46.79,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "DFSC",
-        "price": 8.72,
-        "prev_close": 6.16,
-        "gap_pct": 41.71,
+        "symbol": "VBIO",
+        "price": 2.1,
+        "prev_close": 1.45,
+        "gap_pct": 44.83,
         "source": "alpaca_movers"
       },
       {
@@ -252,9 +178,16 @@
         "prev_close": 32.65,
         "gap_pct": -34.28,
         "source": "alpaca_movers"
+      },
+      {
+        "symbol": "AMD",
+        "price": 471.27,
+        "prev_close": 504.91,
+        "gap_pct": -6.66,
+        "source": "watchlist_snapshot"
       }
     ],
-    "last_scan_at": "2026-12-22T19:57:00.625554+00:00",
+    "last_scan_at": "2026-12-22T20:07:03.254398+00:00",
     "telegram_sent_date": "2026-12-22"
   },
   "spy_start_price": 767.64,
