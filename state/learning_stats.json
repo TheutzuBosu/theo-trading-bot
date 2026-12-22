@@ -1,23 +1,23 @@
 {
   "meta_samples": 37,
   "meta_active": false,
-  "updated_at": "2026-12-21T15:30:44.898260-05:00",
-  "total_trades_analyzed": 215,
+  "updated_at": "2026-12-22T15:30:31.149837-05:00",
+  "total_trades_analyzed": 221,
   "hourly_multipliers": {
-    "09:00": 1.0,
+    "09:00": 0.986,
     "10:00": 1.0,
     "11:00": 1.0,
     "12:00": 1.0,
-    "13:00": 0.927,
+    "13:00": 0.976,
     "14:00": 1.0,
     "15:00": 1.0
   },
   "retrained_today": false,
   "last_lessons": [
-    "Botul a închis tranzacția pe MRNA în mod sigur după expirarea timpului, obținând un profit modest de 0,97 $ (4,439R), și reținem că gestionarea strictă a timpului a salvat capitalul în lipsa unui impuls major de preț.",
-    "Botul a închis tranzacția pe PLTR la limită de timp, cu un profit minor de 0,33 $, reținând că momentumul așteptat nu s-a materializat intraday.",
-    "Am închis tranzacția pe RBLX la limită de timp cu un profit minor de 0,38 $, reținând că momentumul puternic nu a dus la atingerea țintei din cauza epuizării sesiunii.",
-    "Tranzacție long pe RIVN câștigătoare (+0.20 $, +0.90R): spargerea benzii de zgomot s-a menținut până la ieșirea programată (time).",
-    "Am închis tranzacția pe U în timp util după ce a stagnat, obținând un profit mic de 0,53 $ (1,77R), ceea ce ne arată că trebuie să închidem pozițiile blocate înainte să se întoarcă piața."
+    "Botul a pierdut 0,31 $ (o unitate de risc) pentru că prețul a scăzut direct la stop-loss fără nicio mișcare favorabilă, învățând că momentumul bazat pe știri AI poate fi o capcană dacă nu este confirmat de piață.",
+    "Am cumpărat RBLX pe un impuls pozitiv de 8%, dar prețul a scăzut direct în stop-loss, pierzând 0,30 $; reținem că optimismul analiștilor nu garantează o continuare a creșterii și trebuie să acceptăm aceste mici pierderi de rutină.",
+    "Tranzacția pe RIVN a eșuat din cauza intrării pe un momentum pozitiv epuizat, prețul lovind direct stop-ul de -1.05R fără nicio mișcare în favoarea noastră, așa că pe viitor trebuie să evităm cumpărarea în zone de maxim și să așteptam o confirmare reală a volumului înainte de a intra.",
+    "Deși știrea a fost excelentă, prețul a stagnat, așa că am închis manual poziția pe time-stop cu un profit minor de 0,18$, învățând că un catalizator bun nu garantează mișcarea imediată.",
+    "Botul a închis tranzacția prematur din lipsă de timp pe un profit minim de 0,11 $, reținând că trebuie să evităm ieșirile bazate strict pe ceas înainte ca prețul să se miște."
   ]
 }
