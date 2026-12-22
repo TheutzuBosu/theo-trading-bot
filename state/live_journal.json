@@ -5,47 +5,6 @@
     "MOVER|RIVN|2026-12-22|long",
     "MOVER|U|2026-12-22|long"
   ],
-  "open_trades": {
-    "RIVN": {
-      "trade_id": "theo-RIVN-L-202612220931",
-      "signal_symbol": "RIVN",
-      "signal_direction": "long",
-      "exec_symbol": "RIVN",
-      "exec_direction": "long",
-      "leverage": 1,
-      "signal_time": "2026-12-22T09:31:16.894815-05:00",
-      "entry_time": "2026-12-22T09:31:16.894815-05:00",
-      "entry_price": 13.78,
-      "qty": 1.4524,
-      "qty0": 1.4524,
-      "signal_entry_price": 13.78,
-      "signal_stop": 13.57,
-      "signal_initial_stop": 13.57,
-      "signal_target": 14.51,
-      "signal_stop_after_target": 13.88,
-      "exec_stop": 13.57,
-      "exec_initial_stop": 13.57,
-      "exec_target": 14.5,
-      "stop_order_id": "40ff52d9-00ac-4eb4-96ae-12a457585721",
-      "stop_seq": 0,
-      "initial_risk_dollars": 0.305,
-      "equity_at_entry": 524.36,
-      "partial_done": false,
-      "last_price": 13.61,
-      "entry_reason": "RIVN înregistrează o creștere de peste 10% susținută de optimismul privind autonomia și raliul de sfârșit de an, având un momentum intraday puternic confirmat de istoricul pozitiv pe acțiune. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: RIVN LONG -> BUY RIVN (miză ~20.00$, R:R 1:3.5)",
-      "features": {
-        "minute_of_day": 1.0,
-        "dist_from_band_bps": 513.5,
-        "dist_from_vwap_bps": 308.1,
-        "rv_30m": 0.0076,
-        "sigma_14d": 0.0152,
-        "overnight_gap_bps": 1027.0,
-        "ret_since_open_bps": 1027.0,
-        "vol_ratio_14d": 1.5,
-        "day_of_week": 1.0,
-        "cost_to_risk": 0.1429
-      }
-    }
-  },
+  "open_trades": {},
   "last_eod_date": "2026-12-21"
 }
