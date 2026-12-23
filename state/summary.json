@@ -9,7 +9,7 @@
   "today_pnl_pct": 0.0,
   "current_drawdown_pct": -0.2,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-23T09:39:39.508969-05:00",
+  "updated_at": "2026-12-23T09:40:43.745239-05:00",
   "positions": [],
   "premarket": {
     "updated_at": "2026-12-23T14:30:29.288553+00:00",
@@ -39,103 +39,127 @@
     "opportunities": [
       {
         "action": "enter",
-        "symbol": "AMD",
-        "direction": "short",
-        "price": 468.27,
-        "prev_close": 504.91,
-        "gap_pct": -7.26,
-        "change_pct": -7.26,
+        "symbol": "HTCR",
+        "direction": "long",
+        "price": 2.23,
+        "prev_close": 1.1,
+        "gap_pct": 102.85,
+        "change_pct": 102.85,
         "stake_dollars": 20.0,
         "rr_ratio": 4.5,
         "stop_pct": 0.015,
         "target_pct": 0.0675,
-        "stop_price": 475.29,
-        "target_price": 436.66,
+        "stop_price": 2.2,
+        "target_price": 2.38,
         "expected_profit_dollars": 1.35,
         "max_loss_dollars": 0.3,
         "headlines": [
-          "Rackspace’s $440 Million AI Bet Could Be Its Ticket to a Comeback",
-          "Warning for Nvidia: Schumer Calls Its $13 Billion Hugging Face Deal a Bid to Be “the Singular Dominant Force”",
-          "Trump Says the China Chip Bill Could Send Chip Stocks “Down Very Substantially.”"
+          "Premarket Stock Movers for Dec. 23: Gainers and Losers Ahead of US Open",
+          "Why HeartCore Enterprises Shares Are Trading Higher By Over 92%; Here Are 20 Stocks Moving Premarket",
+          "HeartCore (HTCR) Stock Soars Over 100% Overnight on Encryption Deal: What to Know"
         ],
-        "reason_ro": "AMD scade puternic (-7.26%) pe fondul temerilor legate de legislația privind cipurile din China și presiunilor sectoriale pe segmentul AI, oferind o oportunitate clară de short. Intrare SHORT cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-23T14:30:29.288512+00:00"
+        "reason_ro": "HeartCore a încheiat un acord major de distribuție în SUA pentru tehnologia de criptare 'Complete Cipher', generând o creștere de peste 100% susținută de volume puternice. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $).",
+        "fractionable": false,
+        "evaluated_at": "2026-12-23T14:40:47.456668+00:00"
+      },
+      {
+        "action": "enter",
+        "symbol": "RETO",
+        "direction": "long",
+        "price": 7.1,
+        "prev_close": 4.74,
+        "gap_pct": 49.79,
+        "change_pct": 49.79,
+        "stake_dollars": 20.0,
+        "rr_ratio": 4.0,
+        "stop_pct": 0.015,
+        "target_pct": 0.06,
+        "stop_price": 6.99,
+        "target_price": 7.53,
+        "expected_profit_dollars": 1.2,
+        "max_loss_dollars": 0.3,
+        "headlines": [
+          "Premarket Stock Movers for Dec. 23: Gainers and Losers Ahead of US Open",
+          "Why HeartCore Enterprises Shares Are Trading Higher By Over 92%; Here Are 20 Stocks Moving Premarket"
+        ],
+        "reason_ro": "RETO înregistrează o creștere puternică de aproape 50% în premarket susținută de menționarea în listele de top gainers, având un momentum intraday ridicat și interes masiv din partea pieței. Intrare LONG cu miză 20 $, Risc:Reward 1:4.0 (risc -0.30 $ / țintă profit +1.20 $).",
+        "fractionable": false,
+        "evaluated_at": "2026-12-23T14:40:53.085657+00:00"
       }
     ],
     "top_movers": [
       {
-        "symbol": "IONQ",
-        "price": 32.47,
-        "prev_close": 36.21,
-        "gap_pct": -10.33,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "LUNR",
-        "price": 10.19,
-        "prev_close": 11.18,
-        "gap_pct": -8.9,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "ASTS",
-        "price": 30.12,
-        "prev_close": 32.83,
-        "gap_pct": -8.25,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "RKLB",
-        "price": 56.42,
-        "prev_close": 61.12,
-        "gap_pct": -7.69,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "MRVL",
-        "price": 161.53,
-        "prev_close": 174.89,
-        "gap_pct": -7.64,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "AMD",
-        "price": 468.27,
-        "prev_close": 504.91,
-        "gap_pct": -7.26,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "VBIO",
+        "symbol": "HTCR",
         "price": 2.23,
-        "prev_close": 1.45,
-        "gap_pct": 53.79,
+        "prev_close": 1.1,
+        "gap_pct": 102.85,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "SIF",
-        "price": 31.89,
-        "prev_close": 21.67,
-        "gap_pct": 47.16,
+        "symbol": "RETO",
+        "price": 7.1,
+        "prev_close": 4.74,
+        "gap_pct": 49.79,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "DFSC",
-        "price": 8.73,
-        "prev_close": 6.15,
-        "gap_pct": 41.84,
+        "symbol": "SNOU",
+        "price": 23.99,
+        "prev_close": 45.73,
+        "gap_pct": -47.54,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "NCI",
-        "price": 4.95,
-        "prev_close": 3.61,
-        "gap_pct": 36.96,
+        "symbol": "CLRO",
+        "price": 5.66,
+        "prev_close": 3.97,
+        "gap_pct": 42.47,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "CRMX",
+        "price": 2.11,
+        "prev_close": 1.52,
+        "gap_pct": 38.84,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "CRCD",
+        "price": 2.97,
+        "prev_close": 4.84,
+        "gap_pct": -38.64,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "TXXH",
+        "price": 20.16,
+        "prev_close": 32.05,
+        "gap_pct": -37.1,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "USAX",
+        "price": 15.2,
+        "prev_close": 12.02,
+        "gap_pct": 26.46,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "APHU",
+        "price": 14.73,
+        "prev_close": 19.96,
+        "gap_pct": -26.21,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "USGG",
+        "price": 11.21,
+        "prev_close": 8.93,
+        "gap_pct": 25.44,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-23T14:29:48.246837+00:00",
+    "last_scan_at": "2026-12-23T14:40:43.745242+00:00",
     "telegram_sent_date": "2026-12-23"
   },
   "spy_start_price": 767.64,
