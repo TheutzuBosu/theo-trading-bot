@@ -32,7 +32,7 @@
       "initial_risk_dollars": 0.2949,
       "equity_at_entry": 522.64,
       "partial_done": false,
-      "last_price": 27.145,
+      "last_price": 27.1,
       "entry_reason": "SMCI beneficiază de sentimentul pozitiv legat de boom-ul serverelor AI și analize favorabile din sector, menținând un impuls intraday ascendent de +3.89% după deschiderea sesiunii NYSE. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: SMCI LONG -> BUY SMCI (miză ~20.00$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 199.0,
@@ -72,7 +72,7 @@
       "initial_risk_dollars": 0.2234,
       "equity_at_entry": 522.76,
       "partial_done": false,
-      "last_price": 28.8,
+      "last_price": 28.71,
       "entry_reason": "ASTS beneficiază de atenție mediatică pozitivă privind potențialul uriaș din economia spațială, iar scăderea actuală de -4.98% cauzată de un selloff generalizat pe sector oferă o oportunitate atractivă de cumpărare (dip-buying) după trecerea primei ore din sesiune. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: ASTS LONG -> BUY ASTS (miză ~15.00$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 306.0,
