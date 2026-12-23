@@ -2,15 +2,29 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 522.94,
-  "total_pnl": 22.94,
-  "total_pnl_pct": 4.59,
-  "today_pnl": -0.4,
-  "today_pnl_pct": -0.08,
-  "current_drawdown_pct": -0.27,
+  "equity": 522.76,
+  "total_pnl": 22.76,
+  "total_pnl_pct": 4.55,
+  "today_pnl": -0.58,
+  "today_pnl_pct": -0.11,
+  "current_drawdown_pct": -0.31,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-23T09:49:39.411912-05:00",
-  "positions": [],
+  "updated_at": "2026-12-23T09:50:43.880519-05:00",
+  "positions": [
+    {
+      "symbol": "CLRO",
+      "direction": "long",
+      "entry_time": "2026-12-23T09:50:43.880519-05:00",
+      "qty": 3.0,
+      "entry_price": 5.52,
+      "current_price": 5.4601,
+      "stop": 5.44,
+      "initial_stop": 5.44,
+      "unrealized_pnl": -0.18,
+      "unrealized_r": -0.75,
+      "entry_reason": "ClearOne anunță acordarea unui brevet SUA pentru partenerul de fuziune Cortigent și planul de redenumire în Cortigent Neurotech sub noul simbol CRGT, oferind un catalizator fundamental solid pe termen scurt, completat de o creștere intraday de peste 39%. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: CLRO LONG -> BUY CLRO (miză ~16.71$, R:R 1:3.5)"
+    }
+  ],
   "premarket": {
     "updated_at": "2026-12-23T14:30:29.288553+00:00",
     "risk_regime": "NORMAL",
@@ -41,93 +55,106 @@
         "action": "enter",
         "symbol": "HTCR",
         "direction": "long",
-        "price": 2.23,
+        "price": 2.15,
         "prev_close": 1.1,
-        "gap_pct": 102.85,
-        "change_pct": 102.85,
-        "stake_dollars": 20.0,
-        "rr_ratio": 4.5,
+        "gap_pct": 94.68,
+        "change_pct": 94.68,
+        "stake_dollars": 15.0,
+        "rr_ratio": 3.5,
         "stop_pct": 0.015,
-        "target_pct": 0.0675,
-        "stop_price": 2.2,
-        "target_price": 2.38,
-        "expected_profit_dollars": 1.35,
-        "max_loss_dollars": 0.3,
+        "target_pct": 0.0525,
+        "stop_price": 2.12,
+        "target_price": 2.26,
+        "expected_profit_dollars": 0.79,
+        "max_loss_dollars": 0.22,
         "headlines": [
           "Premarket Stock Movers for Dec. 23: Gainers and Losers Ahead of US Open",
           "Why HeartCore Enterprises Shares Are Trading Higher By Over 92%; Here Are 20 Stocks Moving Premarket",
           "HeartCore (HTCR) Stock Soars Over 100% Overnight on Encryption Deal: What to Know"
         ],
-        "reason_ro": "HeartCore a încheiat un acord major de distribuție în SUA pentru tehnologia de criptare 'Complete Cipher', generând o creștere de peste 100% susținută de volume puternice. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $).",
+        "reason_ro": "HeartCore (HTCR) a încheiat un acord de distribuție cu Cipher Core pentru tehnologia de criptare 'Complete Cipher' în SUA, generând o creștere de peste 90% susținută de volum puternic. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": false,
-        "evaluated_at": "2026-12-23T14:40:47.456668+00:00"
+        "evaluated_at": "2026-12-23T14:50:57.297488+00:00"
       },
       {
         "action": "enter",
-        "symbol": "RETO",
+        "symbol": "CLRO",
         "direction": "long",
-        "price": 7.1,
-        "prev_close": 4.74,
-        "gap_pct": 49.79,
-        "change_pct": 49.79,
+        "price": 5.53,
+        "prev_close": 3.97,
+        "gap_pct": 39.29,
+        "change_pct": 39.29,
         "stake_dollars": 20.0,
-        "rr_ratio": 4.0,
+        "rr_ratio": 3.5,
         "stop_pct": 0.015,
-        "target_pct": 0.06,
-        "stop_price": 6.99,
-        "target_price": 7.53,
-        "expected_profit_dollars": 1.2,
+        "target_pct": 0.0525,
+        "stop_price": 5.45,
+        "target_price": 5.82,
+        "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
-          "Premarket Stock Movers for Dec. 23: Gainers and Losers Ahead of US Open",
-          "Why HeartCore Enterprises Shares Are Trading Higher By Over 92%; Here Are 20 Stocks Moving Premarket"
+          "ClearOne Merger Partner Cortigent Awarded U.S. Patent; Combined Company To Be Renamed Cortigent Neurotech And Trade On NASDAQ Under Ticker Symbol 'CRGT'"
         ],
-        "reason_ro": "RETO înregistrează o creștere puternică de aproape 50% în premarket susținută de menționarea în listele de top gainers, având un momentum intraday ridicat și interes masiv din partea pieței. Intrare LONG cu miză 20 $, Risc:Reward 1:4.0 (risc -0.30 $ / țintă profit +1.20 $).",
+        "reason_ro": "ClearOne anunță acordarea unui brevet SUA pentru partenerul de fuziune Cortigent și planul de redenumire în Cortigent Neurotech sub noul simbol CRGT, oferind un catalizator fundamental solid pe termen scurt, completat de o creștere intraday de peste 39%. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": false,
-        "evaluated_at": "2026-12-23T14:40:53.085657+00:00"
+        "evaluated_at": "2026-12-23T14:51:10.151104+00:00"
       }
     ],
     "top_movers": [
       {
+        "symbol": "RKLB",
+        "price": 58.09,
+        "prev_close": 56.25,
+        "gap_pct": 3.28,
+        "source": "watchlist_snapshot"
+      },
+      {
         "symbol": "HTCR",
-        "price": 2.23,
+        "price": 2.15,
         "prev_close": 1.1,
-        "gap_pct": 102.85,
+        "gap_pct": 94.68,
         "source": "alpaca_movers"
       },
       {
         "symbol": "RETO",
-        "price": 7.1,
+        "price": 8.57,
         "prev_close": 4.74,
-        "gap_pct": 49.79,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "SNOU",
-        "price": 23.99,
-        "prev_close": 45.73,
-        "gap_pct": -47.54,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "CLRO",
-        "price": 5.66,
-        "prev_close": 3.97,
-        "gap_pct": 42.47,
+        "gap_pct": 80.8,
         "source": "alpaca_movers"
       },
       {
         "symbol": "CRMX",
-        "price": 2.11,
+        "price": 2.37,
         "prev_close": 1.52,
-        "gap_pct": 38.84,
+        "gap_pct": 55.86,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "SNOU",
+        "price": 25.18,
+        "prev_close": 45.72,
+        "gap_pct": -44.93,
         "source": "alpaca_movers"
       },
       {
         "symbol": "CRCD",
-        "price": 2.97,
+        "price": 2.8,
         "prev_close": 4.84,
-        "gap_pct": -38.64,
+        "gap_pct": -42.15,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "CLRO",
+        "price": 5.53,
+        "prev_close": 3.97,
+        "gap_pct": 39.29,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "USGG",
+        "price": 12.33,
+        "prev_close": 8.93,
+        "gap_pct": 38.03,
         "source": "alpaca_movers"
       },
       {
@@ -139,27 +166,13 @@
       },
       {
         "symbol": "USAX",
-        "price": 15.2,
+        "price": 16.32,
         "prev_close": 12.02,
-        "gap_pct": 26.46,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "APHU",
-        "price": 14.73,
-        "prev_close": 19.96,
-        "gap_pct": -26.21,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "USGG",
-        "price": 11.21,
-        "prev_close": 8.93,
-        "gap_pct": 25.44,
+        "gap_pct": 35.77,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-23T14:40:43.745242+00:00",
+    "last_scan_at": "2026-12-23T14:50:43.880527+00:00",
     "telegram_sent_date": "2026-12-23"
   },
   "spy_start_price": 767.64,
