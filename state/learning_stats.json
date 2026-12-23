@@ -1,10 +1,10 @@
 {
   "meta_samples": 37,
   "meta_active": false,
-  "updated_at": "2026-12-22T15:30:31.149837-05:00",
-  "total_trades_analyzed": 221,
+  "updated_at": "2026-12-23T15:30:53.127481-05:00",
+  "total_trades_analyzed": 225,
   "hourly_multipliers": {
-    "09:00": 0.986,
+    "09:00": 0.954,
     "10:00": 1.0,
     "11:00": 1.0,
     "12:00": 1.0,
@@ -14,10 +14,10 @@
   },
   "retrained_today": false,
   "last_lessons": [
-    "Botul a pierdut 0,31 $ (o unitate de risc) pentru că prețul a scăzut direct la stop-loss fără nicio mișcare favorabilă, învățând că momentumul bazat pe știri AI poate fi o capcană dacă nu este confirmat de piață.",
-    "Am cumpărat RBLX pe un impuls pozitiv de 8%, dar prețul a scăzut direct în stop-loss, pierzând 0,30 $; reținem că optimismul analiștilor nu garantează o continuare a creșterii și trebuie să acceptăm aceste mici pierderi de rutină.",
-    "Tranzacția pe RIVN a eșuat din cauza intrării pe un momentum pozitiv epuizat, prețul lovind direct stop-ul de -1.05R fără nicio mișcare în favoarea noastră, așa că pe viitor trebuie să evităm cumpărarea în zone de maxim și să așteptam o confirmare reală a volumului înainte de a intra.",
-    "Deși știrea a fost excelentă, prețul a stagnat, așa că am închis manual poziția pe time-stop cu un profit minor de 0,18$, învățând că un catalizator bun nu garantează mișcarea imediată.",
-    "Botul a închis tranzacția prematur din lipsă de timp pe un profit minim de 0,11 $, reținând că trebuie să evităm ieșirile bazate strict pe ceas înainte ca prețul să se miște."
+    "Botul a închis tranzacția prematur din lipsă de timp pe un profit minim de 0,11 $, reținând că trebuie să evităm ieșirile bazate strict pe ceas înainte ca prețul să se miște.",
+    "Botul a cumpărat RETO pe valul de creștere din premarket, dar prețul a scăzut direct la stop-loss, așa că reținem să fim mai prudenți cu acțiunile deja explodează înainte de deschiderea pieței.",
+    "Prețul a lovit direct stop-ul fără nicio mișcare favorabilă, așa că reținem să evităm tranzacționarea știrilor pe acțiuni volatile care se blochează imediat după intrare.",
+    "Am cumpărat pe scădere pe baza hype-ului mediatic, dar prețul a stagnat și am închis pe zero (0,04 $) din lipsă de impuls, reținând că momentele de entuziasm au nevoie de volatilitate reală, nu doar de așteptare.",
+    "Botul a ieșit din tranzacție din cauza expirării timpului (ora de închidere) fără nicio mișcare semnificativă de preț, obținând un profit microscopic de 0,18$; reținem că trebuie să evităm acțiunile care stagnează după intrare."
   ]
 }
