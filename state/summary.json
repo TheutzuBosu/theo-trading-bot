@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 522.8,
-  "total_pnl": 22.8,
+  "equity": 522.78,
+  "total_pnl": 22.78,
   "total_pnl_pct": 4.56,
-  "today_pnl": -0.54,
-  "today_pnl_pct": -0.1,
-  "current_drawdown_pct": -0.3,
+  "today_pnl": -0.56,
+  "today_pnl_pct": -0.11,
+  "current_drawdown_pct": -0.31,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-23T13:31:32.769657-05:00",
+  "updated_at": "2026-12-23T13:32:39.123443-05:00",
   "positions": [
     {
       "symbol": "SMCI",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-23T12:49:45.101989-05:00",
       "qty": 0.741,
       "entry_price": 26.978,
-      "current_price": 27.19,
+      "current_price": 27.165,
       "stop": 26.58,
       "initial_stop": 26.58,
-      "unrealized_pnl": 0.16,
-      "unrealized_r": 0.53,
+      "unrealized_pnl": 0.14,
+      "unrealized_r": 0.47,
       "entry_reason": "SMCI beneficiază de sentimentul pozitiv legat de boom-ul serverelor AI și analize favorabile din sector, menținând un impuls intraday ascendent de +3.89% după deschiderea sesiunii NYSE. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: SMCI LONG -> BUY SMCI (miză ~20.00$, R:R 1:3.5)"
     }
   ],
@@ -80,16 +80,23 @@
     "top_movers": [
       {
         "symbol": "IONQ",
-        "price": 31.0,
+        "price": 31.04,
         "prev_close": 32.71,
-        "gap_pct": -5.21,
+        "gap_pct": -5.11,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "SMCI",
+        "price": 27.16,
+        "prev_close": 25.97,
+        "gap_pct": 4.6,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ASTS",
-        "price": 28.75,
+        "price": 28.76,
         "prev_close": 30.12,
-        "gap_pct": -4.55,
+        "gap_pct": -4.52,
         "source": "watchlist_snapshot"
       },
       {
@@ -100,24 +107,17 @@
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "SMCI",
-        "price": 27.05,
-        "prev_close": 25.97,
-        "gap_pct": 4.16,
-        "source": "watchlist_snapshot"
-      },
-      {
         "symbol": "LCID",
-        "price": 2.92,
+        "price": 2.94,
         "prev_close": 3.04,
-        "gap_pct": -4.11,
+        "gap_pct": -3.61,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "EHGO",
-        "price": 3.46,
+        "price": 3.52,
         "prev_close": 1.44,
-        "gap_pct": 140.28,
+        "gap_pct": 144.44,
         "source": "alpaca_movers"
       },
       {
@@ -129,27 +129,27 @@
       },
       {
         "symbol": "HTCR",
-        "price": 2.33,
+        "price": 2.39,
         "prev_close": 1.1,
-        "gap_pct": 111.02,
+        "gap_pct": 116.81,
         "source": "alpaca_movers"
       },
       {
         "symbol": "CRMX",
-        "price": 2.64,
+        "price": 2.63,
         "prev_close": 1.52,
-        "gap_pct": 73.68,
+        "gap_pct": 73.03,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "USGG",
-        "price": 13.37,
-        "prev_close": 8.93,
-        "gap_pct": 49.67,
+        "symbol": "SNOU",
+        "price": 24.46,
+        "prev_close": 45.73,
+        "gap_pct": -46.51,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-23T18:22:33.970163+00:00",
+    "last_scan_at": "2026-12-23T18:32:39.123449+00:00",
     "telegram_sent_date": "2026-12-23"
   },
   "spy_start_price": 767.64,
