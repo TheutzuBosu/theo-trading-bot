@@ -9,7 +9,7 @@
   "today_pnl_pct": -0.13,
   "current_drawdown_pct": -0.33,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-23T12:38:12.166311-05:00",
+  "updated_at": "2026-12-23T12:39:16.698836-05:00",
   "positions": [],
   "premarket": {
     "updated_at": "2026-12-23T14:30:29.288553+00:00",
@@ -66,23 +66,23 @@
     "top_movers": [
       {
         "symbol": "IONQ",
-        "price": 30.75,
+        "price": 30.89,
         "prev_close": 32.71,
-        "gap_pct": -5.98,
+        "gap_pct": -5.55,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "LCID",
-        "price": 2.88,
+        "price": 2.89,
         "prev_close": 3.04,
-        "gap_pct": -5.42,
+        "gap_pct": -5.09,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ASTS",
-        "price": 28.62,
+        "price": 28.77,
         "prev_close": 30.12,
-        "gap_pct": -4.98,
+        "gap_pct": -4.48,
         "source": "watchlist_snapshot"
       },
       {
@@ -94,16 +94,16 @@
       },
       {
         "symbol": "UPST",
-        "price": 17.6,
+        "price": 17.61,
         "prev_close": 18.23,
-        "gap_pct": -3.46,
+        "gap_pct": -3.4,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "EHGO",
-        "price": 3.71,
+        "price": 3.94,
         "prev_close": 1.44,
-        "gap_pct": 157.67,
+        "gap_pct": 173.59,
         "source": "alpaca_movers"
       },
       {
@@ -115,27 +115,27 @@
       },
       {
         "symbol": "HTCR",
-        "price": 2.28,
+        "price": 2.32,
         "prev_close": 1.1,
-        "gap_pct": 106.93,
+        "gap_pct": 110.54,
         "source": "alpaca_movers"
       },
       {
         "symbol": "CRMX",
-        "price": 2.5,
+        "price": 2.54,
         "prev_close": 1.52,
-        "gap_pct": 64.47,
+        "gap_pct": 67.43,
         "source": "alpaca_movers"
       },
       {
         "symbol": "SNOU",
-        "price": 24.52,
-        "prev_close": 45.73,
-        "gap_pct": -46.38,
+        "price": 24.44,
+        "prev_close": 45.72,
+        "gap_pct": -46.55,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-23T17:28:26.237735+00:00",
+    "last_scan_at": "2026-12-23T17:39:16.698840+00:00",
     "telegram_sent_date": "2026-12-23"
   },
   "spy_start_price": 767.64,
