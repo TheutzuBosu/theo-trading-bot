@@ -9,7 +9,7 @@
   "today_pnl_pct": -0.11,
   "current_drawdown_pct": -0.31,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-23T14:10:37.792073-05:00",
+  "updated_at": "2026-12-23T14:11:10.985833-05:00",
   "positions": [
     {
       "symbol": "SMCI",
@@ -17,7 +17,7 @@
       "entry_time": "2026-12-23T12:49:45.101989-05:00",
       "qty": 0.741,
       "entry_price": 26.978,
-      "current_price": 27.1701,
+      "current_price": 27.17,
       "stop": 26.58,
       "initial_stop": 26.58,
       "unrealized_pnl": 0.14,
