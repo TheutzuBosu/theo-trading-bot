@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "symbol": "RETO",
+    "direction": "long",
+    "entry_time": "2026-12-23T09:43:25.234665-05:00",
+    "qty": 2.0,
+    "entry_price": 8.26,
+    "current_price": 8.2034,
+    "stop": 8.13,
+    "initial_stop": 8.13,
+    "unrealized_pnl": -0.11,
+    "unrealized_r": -0.44,
+    "entry_reason": "RETO înregistrează o creștere puternică de aproape 50% în premarket susținută de menționarea în listele de top gainers, având un momentum intraday ridicat și interes masiv din partea pieței. Intrare LONG cu miză 20 $, Risc:Reward 1:4.0 (risc -0.30 $ / țintă profit +1.20 $). · D33 Scanner: RETO LONG -> BUY RETO (miză ~16.76$, R:R 1:4.0)"
+  }
+]
