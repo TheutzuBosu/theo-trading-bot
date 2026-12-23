@@ -1,5 +1,48 @@
 {
-  "processed_signals": [],
-  "open_trades": {},
+  "processed_signals": [
+    "MOVER|RETO|2026-12-23|long"
+  ],
+  "open_trades": {
+    "RETO": {
+      "trade_id": "theo-RETO-L-202612230943",
+      "signal_symbol": "RETO",
+      "signal_direction": "long",
+      "exec_symbol": "RETO",
+      "exec_direction": "long",
+      "leverage": 1,
+      "signal_time": "2026-12-23T09:43:25.234665-05:00",
+      "entry_time": "2026-12-23T09:43:25.234665-05:00",
+      "entry_price": 8.26,
+      "qty": 2.0,
+      "qty0": 2.0,
+      "signal_entry_price": 8.26,
+      "signal_stop": 8.13,
+      "signal_initial_stop": 8.13,
+      "signal_target": 8.77,
+      "signal_stop_after_target": 8.32,
+      "exec_stop": 8.13,
+      "exec_initial_stop": 8.13,
+      "exec_target": 8.9,
+      "stop_order_id": "39ae9bb0-149f-4eaa-a8c2-57cd5937996e",
+      "stop_seq": 0,
+      "initial_risk_dollars": 0.26,
+      "equity_at_entry": 523.34,
+      "partial_done": false,
+      "last_price": 8.26,
+      "entry_reason": "RETO înregistrează o creștere puternică de aproape 50% în premarket susținută de menționarea în listele de top gainers, având un momentum intraday ridicat și interes masiv din partea pieței. Intrare LONG cu miză 20 $, Risc:Reward 1:4.0 (risc -0.30 $ / țintă profit +1.20 $). · D33 Scanner: RETO LONG -> BUY RETO (miză ~16.76$, R:R 1:4.0)",
+      "features": {
+        "minute_of_day": 13.0,
+        "dist_from_band_bps": 2489.5,
+        "dist_from_vwap_bps": 1493.7,
+        "rv_30m": 0.0077,
+        "sigma_14d": 0.0155,
+        "overnight_gap_bps": 4979.0,
+        "ret_since_open_bps": 4979.0,
+        "vol_ratio_14d": 1.5,
+        "day_of_week": 2.0,
+        "cost_to_risk": 0.2308
+      }
+    }
+  },
   "last_eod_date": "2026-12-22"
 }
