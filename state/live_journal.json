@@ -1,11 +1,5 @@
 {
-  "processed_signals": [
-    "MOVER|ASTS|2026-12-23|long",
-    "MOVER|CLRO|2026-12-23|long",
-    "MOVER|NVDA|2026-12-23|long",
-    "MOVER|RETO|2026-12-23|long",
-    "MOVER|SMCI|2026-12-23|long"
-  ],
+  "processed_signals": [],
   "open_trades": {},
-  "last_eod_date": "2026-12-22"
+  "last_eod_date": "2026-12-23"
 }
