@@ -9,19 +9,32 @@
   "today_pnl_pct": -0.11,
   "current_drawdown_pct": -0.31,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-23T14:35:14.155194-05:00",
+  "updated_at": "2026-12-23T14:36:23.149149-05:00",
   "positions": [
+    {
+      "symbol": "ASTS",
+      "direction": "long",
+      "entry_time": "2026-12-23T14:36:23.149149-05:00",
+      "qty": 0.5243,
+      "entry_price": 28.636,
+      "current_price": 28.63,
+      "stop": 28.21,
+      "initial_stop": 28.21,
+      "unrealized_pnl": -0.0,
+      "unrealized_r": -0.01,
+      "entry_reason": "ASTS beneficiază de atenție mediatică pozitivă privind potențialul uriaș din economia spațială, iar scăderea actuală de -4.98% cauzată de un selloff generalizat pe sector oferă o oportunitate atractivă de cumpărare (dip-buying) după trecerea primei ore din sesiune. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: ASTS LONG -> BUY ASTS (miză ~15.00$, R:R 1:3.5)"
+    },
     {
       "symbol": "SMCI",
       "direction": "long",
       "entry_time": "2026-12-23T12:49:45.101989-05:00",
       "qty": 0.741,
       "entry_price": 26.978,
-      "current_price": 27.1417,
+      "current_price": 27.135,
       "stop": 26.58,
       "initial_stop": 26.58,
       "unrealized_pnl": 0.12,
-      "unrealized_r": 0.41,
+      "unrealized_r": 0.39,
       "entry_reason": "SMCI beneficiază de sentimentul pozitiv legat de boom-ul serverelor AI și analize favorabile din sector, menținând un impuls intraday ascendent de +3.89% după deschiderea sesiunii NYSE. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: SMCI LONG -> BUY SMCI (miză ~20.00$, R:R 1:3.5)"
     }
   ],
@@ -53,72 +66,90 @@
     "opportunities": [
       {
         "action": "enter",
-        "symbol": "SMCI",
+        "symbol": "ASTS",
         "direction": "long",
-        "price": 27.22,
-        "prev_close": 25.97,
-        "gap_pct": 4.81,
-        "change_pct": 4.81,
+        "price": 28.62,
+        "prev_close": 30.12,
+        "gap_pct": -4.98,
+        "change_pct": -4.98,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 26.81,
-        "target_price": 28.65,
+        "stop_price": 28.19,
+        "target_price": 30.12,
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
+        "headlines": [
+          "The Space Economy Is Expanding. This Small Company Could Have a Big Opportunity",
+          "Not SpaceX. Not Rocket Lab. The Space Stock I'd Buy With $1,000 Right Now.",
+          "RKLB, ASTS, LUNR, PL Slide Overnight As Tech Selloff Hits Space Stocks — Rocket Lab Takes Step Toward ‘Gas Stations’ In Space"
+        ],
+        "reason_ro": "ASTS beneficiază de atenție mediatică pozitivă privind potențialul uriaș din economia spațială, iar scăderea actuală de -4.98% cauzată de un selloff generalizat pe sector oferă o oportunitate atractivă de cumpărare (dip-buying) după trecerea primei ore din sesiune. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-23T19:36:32.832728+00:00"
+      },
+      {
+        "action": "enter",
+        "symbol": "SMCI",
+        "direction": "long",
+        "price": 27.11,
+        "prev_close": 25.97,
+        "gap_pct": 4.41,
+        "change_pct": 4.41,
+        "stake_dollars": 20.0,
+        "rr_ratio": 3.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0525,
+        "stop_price": 26.7,
+        "target_price": 28.53,
+        "expected_profit_dollars": 1.05,
+        "max_loss_dollars": 0.3,
         "headlines": [
           "Opinion: DRAM Could See “80 to 100% Year-on-Year Price Revisions,” per BofA’s Vivek Arya. Micron’s Flat Margin Guide Looks Cautious",
           "Is Super Micro Computer Stock A Buy Right Now?",
           "Super Micro Computer: An Undervalued Play On The AI Server Boom"
         ],
-        "reason_ro": "SMCI beneficiază de sentimentul pozitiv puternic legat de boom-ul serverelor AI și de evaluările atractive, menținând un impuls intraday favorabil de +4.81% după trecerea primei 15 minute din sesiune. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "SMCI beneficiază de sentimentul pozitiv legat de boom-ul serverelor AI și analize optimiste privind piața de hardware, având un impuls intraday solid de +4,41% după trecerea de deschiderea pieței. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-23T19:16:00.959736+00:00"
+        "evaluated_at": "2026-12-23T19:36:40.061656+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "IONQ",
-        "price": 30.97,
+        "price": 31.02,
         "prev_close": 32.71,
-        "gap_pct": -5.32,
+        "gap_pct": -5.18,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ASTS",
-        "price": 28.52,
+        "price": 28.62,
         "prev_close": 30.12,
-        "gap_pct": -5.3,
+        "gap_pct": -4.98,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "SMCI",
-        "price": 27.19,
+        "price": 27.11,
         "prev_close": 25.97,
-        "gap_pct": 4.7,
+        "gap_pct": 4.41,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "NIO",
-        "price": 2.62,
+        "price": 2.63,
         "prev_close": 2.74,
-        "gap_pct": -4.2,
+        "gap_pct": -4.01,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "LCID",
-        "price": 2.93,
+        "price": 2.92,
         "prev_close": 3.04,
-        "gap_pct": -3.78,
+        "gap_pct": -3.94,
         "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "EHGO",
-        "price": 3.51,
-        "prev_close": 1.44,
-        "gap_pct": 143.76,
-        "source": "alpaca_movers"
       },
       {
         "symbol": "TMKR",
@@ -128,28 +159,35 @@
         "source": "alpaca_movers"
       },
       {
+        "symbol": "EHGO",
+        "price": 3.29,
+        "prev_close": 1.44,
+        "gap_pct": 128.47,
+        "source": "alpaca_movers"
+      },
+      {
         "symbol": "HTCR",
-        "price": 2.33,
+        "price": 2.37,
         "prev_close": 1.1,
-        "gap_pct": 111.93,
+        "gap_pct": 115.1,
         "source": "alpaca_movers"
       },
       {
         "symbol": "CRMX",
-        "price": 2.67,
+        "price": 2.75,
         "prev_close": 1.52,
-        "gap_pct": 75.66,
+        "gap_pct": 80.92,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "SNOU",
-        "price": 24.23,
-        "prev_close": 45.73,
-        "gap_pct": -47.01,
+        "symbol": "USAX",
+        "price": 17.71,
+        "prev_close": 12.02,
+        "gap_pct": 47.34,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-23T19:26:07.842610+00:00",
+    "last_scan_at": "2026-12-23T19:36:23.149154+00:00",
     "telegram_sent_date": "2026-12-23"
   },
   "spy_start_price": 767.64,
