@@ -9,8 +9,22 @@
   "today_pnl_pct": -0.13,
   "current_drawdown_pct": -0.33,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-23T12:48:40.059523-05:00",
-  "positions": [],
+  "updated_at": "2026-12-23T12:49:45.101989-05:00",
+  "positions": [
+    {
+      "symbol": "SMCI",
+      "direction": "long",
+      "entry_time": "2026-12-23T12:49:45.101989-05:00",
+      "qty": 0.741,
+      "entry_price": 26.978,
+      "current_price": 26.9782,
+      "stop": 26.58,
+      "initial_stop": 26.58,
+      "unrealized_pnl": 0.0,
+      "unrealized_r": 0.0,
+      "entry_reason": "SMCI beneficiază de sentimentul pozitiv legat de boom-ul serverelor AI și analize favorabile din sector, menținând un impuls intraday ascendent de +3.89% după deschiderea sesiunii NYSE. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: SMCI LONG -> BUY SMCI (miză ~20.00$, R:R 1:3.5)"
+    }
+  ],
   "premarket": {
     "updated_at": "2026-12-23T14:30:29.288553+00:00",
     "risk_regime": "NORMAL",
@@ -39,71 +53,71 @@
     "opportunities": [
       {
         "action": "enter",
-        "symbol": "HTCR",
+        "symbol": "SMCI",
         "direction": "long",
-        "price": 2.21,
-        "prev_close": 1.1,
-        "gap_pct": 100.47,
-        "change_pct": 100.47,
-        "stake_dollars": 15.0,
-        "rr_ratio": 4.0,
-        "stop_pct": 0.02,
-        "target_pct": 0.08,
-        "stop_price": 2.17,
-        "target_price": 2.39,
-        "expected_profit_dollars": 1.2,
+        "price": 26.98,
+        "prev_close": 25.97,
+        "gap_pct": 3.89,
+        "change_pct": 3.89,
+        "stake_dollars": 20.0,
+        "rr_ratio": 3.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0525,
+        "stop_price": 26.58,
+        "target_price": 28.4,
+        "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
-          "Premarket Stock Movers for Dec. 23: Gainers and Losers Ahead of US Open",
-          "Dow Gains 100 Points; US PCE Inflation Slows In November",
-          "Why HeartCore Enterprises Shares Are Trading Higher By Over 92%; Here Are 20 Stocks Moving Premarket"
+          "Opinion: DRAM Could See “80 to 100% Year-on-Year Price Revisions,” per BofA’s Vivek Arya. Micron’s Flat Margin Guide Looks Cautious",
+          "Is Super Micro Computer Stock A Buy Right Now?",
+          "Super Micro Computer: An Undervalued Play On The AI Server Boom"
         ],
-        "reason_ro": "HeartCore (HTCR) a urcat cu peste 100% susținută de un acord important de criptare anunțat peste noapte. Momentumul este puternic și menținut în timpul sesiunii principale deschise. Intrare LONG cu miză 15 $, Risc:Reward 1:4.0 (risc -0.30 $ / țintă profit +1.20 $).",
-        "fractionable": false,
-        "evaluated_at": "2026-12-23T16:57:53.666107+00:00"
+        "reason_ro": "SMCI beneficiază de sentimentul pozitiv legat de boom-ul serverelor AI și analize favorabile din sector, menținând un impuls intraday ascendent de +3.89% după deschiderea sesiunii NYSE. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-23T17:50:17.822400+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "IONQ",
-        "price": 30.89,
+        "price": 31.09,
         "prev_close": 32.71,
-        "gap_pct": -5.55,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "LCID",
-        "price": 2.89,
-        "prev_close": 3.04,
-        "gap_pct": -5.09,
+        "gap_pct": -4.95,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ASTS",
-        "price": 28.77,
+        "price": 28.76,
         "prev_close": 30.12,
-        "gap_pct": -4.48,
+        "gap_pct": -4.52,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "LCID",
+        "price": 2.92,
+        "prev_close": 3.04,
+        "gap_pct": -4.11,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "NIO",
-        "price": 2.62,
+        "price": 2.63,
         "prev_close": 2.74,
-        "gap_pct": -4.2,
+        "gap_pct": -4.01,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "UPST",
-        "price": 17.61,
-        "prev_close": 18.23,
-        "gap_pct": -3.4,
+        "symbol": "SMCI",
+        "price": 26.98,
+        "prev_close": 25.97,
+        "gap_pct": 3.89,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "EHGO",
-        "price": 3.94,
+        "price": 3.87,
         "prev_close": 1.44,
-        "gap_pct": 173.59,
+        "gap_pct": 168.75,
         "source": "alpaca_movers"
       },
       {
@@ -115,27 +129,27 @@
       },
       {
         "symbol": "HTCR",
-        "price": 2.32,
+        "price": 2.35,
         "prev_close": 1.1,
-        "gap_pct": 110.54,
+        "gap_pct": 112.83,
         "source": "alpaca_movers"
       },
       {
         "symbol": "CRMX",
-        "price": 2.54,
+        "price": 2.63,
         "prev_close": 1.52,
-        "gap_pct": 67.43,
+        "gap_pct": 73.03,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "SNOU",
-        "price": 24.44,
-        "prev_close": 45.72,
-        "gap_pct": -46.55,
+        "symbol": "USAX",
+        "price": 17.7,
+        "prev_close": 12.02,
+        "gap_pct": 47.25,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-23T17:39:16.698840+00:00",
+    "last_scan_at": "2026-12-23T17:49:45.101995+00:00",
     "telegram_sent_date": "2026-12-23"
   },
   "spy_start_price": 767.64,
