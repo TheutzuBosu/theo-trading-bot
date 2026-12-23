@@ -9,7 +9,7 @@
   "today_pnl_pct": -0.13,
   "current_drawdown_pct": -0.33,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-23T11:34:36.292781-05:00",
+  "updated_at": "2026-12-23T11:35:40.789241-05:00",
   "positions": [],
   "premarket": {
     "updated_at": "2026-12-23T14:30:29.288553+00:00",
@@ -73,16 +73,16 @@
       },
       {
         "symbol": "IONQ",
-        "price": 31.11,
+        "price": 31.25,
         "prev_close": 32.71,
-        "gap_pct": -4.88,
+        "gap_pct": -4.48,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "ASTS",
-        "price": 28.7,
-        "prev_close": 30.12,
-        "gap_pct": -4.71,
+        "symbol": "UPST",
+        "price": 17.43,
+        "prev_close": 18.23,
+        "gap_pct": -4.36,
         "source": "watchlist_snapshot"
       },
       {
@@ -93,49 +93,49 @@
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "UPST",
-        "price": 17.49,
-        "prev_close": 18.23,
-        "gap_pct": -4.06,
+        "symbol": "ASTS",
+        "price": 28.93,
+        "prev_close": 30.12,
+        "gap_pct": -3.95,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "HTCR",
-        "price": 2.35,
+        "price": 2.33,
         "prev_close": 1.1,
-        "gap_pct": 113.3,
+        "gap_pct": 111.47,
         "source": "alpaca_movers"
       },
       {
         "symbol": "EHGO",
-        "price": 2.74,
+        "price": 2.76,
         "prev_close": 1.44,
-        "gap_pct": 90.3,
+        "gap_pct": 91.6,
         "source": "alpaca_movers"
       },
       {
         "symbol": "CRMX",
-        "price": 2.64,
+        "price": 2.67,
         "prev_close": 1.52,
-        "gap_pct": 73.68,
+        "gap_pct": 75.81,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "SNOU",
+        "price": 24.81,
+        "prev_close": 45.72,
+        "gap_pct": -45.74,
         "source": "alpaca_movers"
       },
       {
         "symbol": "RETO",
-        "price": 7.0,
+        "price": 6.8,
         "prev_close": 4.74,
-        "gap_pct": 47.68,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "CLRO",
-        "price": 5.8,
-        "prev_close": 3.97,
-        "gap_pct": 46.1,
+        "gap_pct": 43.46,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-23T16:25:36.923746+00:00",
+    "last_scan_at": "2026-12-23T16:35:40.789249+00:00",
     "telegram_sent_date": "2026-12-23"
   },
   "spy_start_price": 767.64,
