@@ -9,7 +9,7 @@
   "today_pnl_pct": -0.13,
   "current_drawdown_pct": -0.33,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-23T10:31:21.541856-05:00",
+  "updated_at": "2026-12-23T10:32:04.550417-05:00",
   "positions": [],
   "premarket": {
     "updated_at": "2026-12-23T14:30:29.288553+00:00",
@@ -64,76 +64,76 @@
     "top_movers": [
       {
         "symbol": "IONQ",
-        "price": 30.85,
+        "price": 30.79,
         "prev_close": 32.71,
-        "gap_pct": -5.69,
+        "gap_pct": -5.89,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "LCID",
-        "price": 2.89,
+        "price": 2.91,
         "prev_close": 3.04,
-        "gap_pct": -5.09,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "NIO",
-        "price": 2.63,
-        "prev_close": 2.74,
-        "gap_pct": -4.01,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "UPST",
-        "price": 17.55,
-        "prev_close": 18.23,
-        "gap_pct": -3.73,
+        "gap_pct": -4.43,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ASTS",
-        "price": 29.12,
+        "price": 28.92,
         "prev_close": 30.12,
-        "gap_pct": -3.32,
+        "gap_pct": -3.98,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "UPST",
+        "price": 17.62,
+        "prev_close": 18.23,
+        "gap_pct": -3.35,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "NIO",
+        "price": 2.65,
+        "prev_close": 2.74,
+        "gap_pct": -3.28,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "HTCR",
-        "price": 2.35,
+        "price": 2.22,
         "prev_close": 1.1,
-        "gap_pct": 113.29,
+        "gap_pct": 101.49,
         "source": "alpaca_movers"
       },
       {
         "symbol": "RETO",
-        "price": 8.22,
+        "price": 8.43,
         "prev_close": 4.74,
-        "gap_pct": 73.42,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "EHGO",
-        "price": 2.38,
-        "prev_close": 1.44,
-        "gap_pct": 64.93,
+        "gap_pct": 77.74,
         "source": "alpaca_movers"
       },
       {
         "symbol": "SNOU",
-        "price": 23.95,
+        "price": 24.22,
         "prev_close": 45.72,
-        "gap_pct": -47.62,
+        "gap_pct": -47.03,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "CLRO",
-        "price": 5.67,
-        "prev_close": 3.97,
-        "gap_pct": 42.7,
+        "symbol": "CRMX",
+        "price": 2.21,
+        "prev_close": 1.52,
+        "gap_pct": 45.39,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "CRCD",
+        "price": 2.9,
+        "prev_close": 4.84,
+        "gap_pct": -39.98,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-23T15:22:00.294209+00:00",
+    "last_scan_at": "2026-12-23T15:32:04.550423+00:00",
     "telegram_sent_date": "2026-12-23"
   },
   "spy_start_price": 767.64,
