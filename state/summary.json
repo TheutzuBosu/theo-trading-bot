@@ -12,131 +12,105 @@
   "updated_at": "2026-12-23T15:30:53.127481-05:00",
   "positions": [],
   "premarket": {
-    "updated_at": "2026-12-23T14:30:29.288553+00:00",
+    "updated_at": "2026-12-24T14:30:43.857906+00:00",
     "risk_regime": "NORMAL",
     "quotes": {
       "SPY": {
-        "price": 728.88,
-        "prev_close": 728.62,
-        "gap_pct": 0.04
+        "price": 734.48,
+        "prev_close": 734.48,
+        "gap_pct": 0.0
       },
       "QQQ": {
-        "price": 667.65,
-        "prev_close": 669.15,
-        "gap_pct": -0.22
+        "price": 679.13,
+        "prev_close": 677.21,
+        "gap_pct": 0.28
       }
     },
-    "explanation_ro": "Piața deschide aproape de nivelul de ieri, cu SPY în ușoară creștere (+0.04%) și QQQ în scădere (-0.22%), investitorii fiind prudenți și așteptând ultimele date privind inflația din SUA pentru a ghida direcția dolarului și a acțiunilor. Știrile geopolitice din Orientul Mijlociu și Ucraina au un impact redus momentan, atenția fiind captată de incertitudinile legate de sectorul AI și indicii macroeconomici. Astfel, în lipsa unor raportări financiare majore, se conturează o deschidere mixtă, cu o ușoară favorizare a pozițiilor Short pe tehnologie (QQQ) din cauza ezitărilor legate de inteligența artificială.",
+    "explanation_ro": "Piața se află într-o zonă de stagnare în pre-market, SPY fiind practic nemișcat (0,00%), în timp ce QQQ înregistrează un ușor avans de 0,28%, în lipsa unor rapoarte financiare majore și pe fondul volumului redus specific perioadei de sărbători. Știrile geopolitice privind detensionarea parțială din Orientul Mijlociu și stabilizarea prețului petrolului oferă un climat stabil, favorizând o ușoară prudență, dar cu o tentă favorabilă pentru poziții Long pe QQQ la deschidere.",
     "headlines": [
-      "Gold holds steady ahead of key US inflation data - Reuters",
-      "Hezbollah steps up anti-government protests in Lebanon - Reuters",
-      "Global shares rise ahead of US inflation data as AI doubts linger - Reuters",
-      "Dollar sits near 21-month high before last US inflation data of the year - Reuters",
-      "Israeli strikes kill five people in Gaza, health ministry says - Reuters",
-      "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire - Reuters"
+      "Business is booming in the year-round Christmas town",
+      "Oil steadies as Trump eases Iran fears amid tanker attacks - Reuters",
+      "12 anonymous executives predict the events that will shake up sports and media in 2027",
+      "Hezbollah suspends Lebanon protests for Christmas holiday - Reuters",
+      "South African rand inches up in thin holiday trade - Reuters",
+      "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters"
     ],
     "earnings_today": [],
-    "opportunities": [
-      {
-        "action": "enter",
-        "symbol": "NVDA",
-        "direction": "long",
-        "price": 139.71,
-        "prev_close": 134.91,
-        "gap_pct": 3.56,
-        "change_pct": 3.56,
-        "stake_dollars": 20.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 137.61,
-        "target_price": 147.04,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
-        "headlines": [
-          "NVIDIA Corporation (NVDA) Expects Revenue Growth to Remain Strong as AI Spending Continues",
-          "Why SpaceX Shares Popped Higher Today",
-          "Jensen Huang Drank Whiskey Onstage With US Boss of Nvidia’s Auditor Weeks Before Scandal: FT"
-        ],
-        "reason_ro": "NVDA beneficiază de un catalizator puternic susținut de perspectivele solide de creștere a veniturilor generate de cheltuielile masive în Inteligența Artificială. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-23T20:30:12.460527+00:00"
-      }
-    ],
+    "opportunities": [],
     "top_movers": [
       {
-        "symbol": "LCID",
-        "price": 2.89,
-        "prev_close": 3.04,
-        "gap_pct": -5.09,
+        "symbol": "MARA",
+        "price": 4.84,
+        "prev_close": 4.56,
+        "gap_pct": 6.14,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "IONQ",
-        "price": 31.07,
-        "prev_close": 32.71,
-        "gap_pct": -5.03,
+        "symbol": "LCID",
+        "price": 2.86,
+        "prev_close": 3.04,
+        "gap_pct": -6.08,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "SMCI",
-        "price": 27.2,
+        "price": 27.34,
         "prev_close": 25.97,
-        "gap_pct": 4.76,
+        "gap_pct": 5.28,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ASTS",
-        "price": 28.76,
+        "price": 28.53,
         "prev_close": 30.12,
-        "gap_pct": -4.52,
+        "gap_pct": -5.28,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "NIO",
-        "price": 2.62,
-        "prev_close": 2.74,
-        "gap_pct": -4.38,
+        "symbol": "HOOD",
+        "price": 79.23,
+        "prev_close": 75.31,
+        "gap_pct": 5.21,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "NVDA",
-        "price": 139.71,
-        "prev_close": 134.91,
-        "gap_pct": 3.56,
+        "symbol": "IONQ",
+        "price": 31.2,
+        "prev_close": 32.71,
+        "gap_pct": -4.62,
         "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "TMKR",
-        "price": 25.34,
-        "prev_close": 10.78,
-        "gap_pct": 135.06,
-        "source": "alpaca_movers"
       },
       {
         "symbol": "HTCR",
-        "price": 2.57,
+        "price": 2.66,
         "prev_close": 1.1,
-        "gap_pct": 133.25,
+        "gap_pct": 141.42,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "TMKR",
+        "price": 25.62,
+        "prev_close": 10.78,
+        "gap_pct": 137.69,
         "source": "alpaca_movers"
       },
       {
         "symbol": "EHGO",
-        "price": 3.18,
+        "price": 2.81,
         "prev_close": 1.44,
-        "gap_pct": 120.83,
+        "gap_pct": 95.14,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "CRMX",
-        "price": 2.6,
-        "prev_close": 1.52,
-        "gap_pct": 71.05,
+        "symbol": "SNOU",
+        "price": 23.97,
+        "prev_close": 45.73,
+        "gap_pct": -47.58,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-23T20:29:27.557343+00:00",
-    "telegram_sent_date": "2026-12-23"
+    "last_scan_at": "2026-12-24T14:29:50.755195+00:00",
+    "telegram_sent_date": "2026-12-24"
   },
   "spy_start_price": 767.64,
   "weekend_briefing": {
