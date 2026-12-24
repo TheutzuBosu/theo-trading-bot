@@ -5,11 +5,11 @@
     "entry_time": "2026-12-24T11:05:43.049429-05:00",
     "qty": 0.5355,
     "entry_price": 28.018,
-    "current_price": 27.945,
+    "current_price": 27.955,
     "stop": 27.6,
     "initial_stop": 27.6,
-    "unrealized_pnl": -0.04,
-    "unrealized_r": -0.17,
+    "unrealized_pnl": -0.03,
+    "unrealized_r": -0.15,
     "entry_reason": "SMCI beneficiază de sentimentul pozitiv general din piață și de menținerea interesului pentru stocul de AI, înregistrând o creștere de 2.19% după trecerea primei ore de tranzacționare la NYSE. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: SMCI LONG -> BUY SMCI (miză ~15.00$, R:R 1:3.5)"
   },
   {
