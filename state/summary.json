@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 521.96,
-  "total_pnl": 21.96,
+  "equity": 521.93,
+  "total_pnl": 21.93,
   "total_pnl_pct": 4.39,
-  "today_pnl": -0.88,
+  "today_pnl": -0.91,
   "today_pnl_pct": -0.17,
-  "current_drawdown_pct": -0.46,
+  "current_drawdown_pct": -0.47,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-24T10:54:32.553805-05:00",
+  "updated_at": "2026-12-24T10:55:38.758552-05:00",
   "positions": [
     {
       "symbol": "U",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-24T09:50:59.518361-05:00",
       "qty": 0.3603,
       "entry_price": 52.968,
-      "current_price": 53.0,
+      "current_price": 52.92,
       "stop": 52.17,
       "initial_stop": 52.17,
-      "unrealized_pnl": 0.01,
-      "unrealized_r": 0.04,
+      "unrealized_pnl": -0.02,
+      "unrealized_r": -0.06,
       "entry_reason": "Acțiunea U înregistrează o mișcare tehnică puternică cu un impuls pozitiv de +3,23% în sesiunea activă NYSE, depășind zona de pre-market fără semne de stagnare. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: U LONG -> BUY U (miză ~19.08$, R:R 1:3.5)"
     },
     {
@@ -30,11 +30,11 @@
       "entry_time": "2026-12-24T09:40:53.814850-05:00",
       "qty": 1.7708,
       "entry_price": 10.78,
-      "current_price": 10.835,
+      "current_price": 10.8301,
       "stop": 10.62,
       "initial_stop": 10.62,
-      "unrealized_pnl": 0.1,
-      "unrealized_r": 0.34,
+      "unrealized_pnl": 0.09,
+      "unrealized_r": 0.31,
       "entry_reason": "XPLR Infrastructure urmează să fie achiziționată de Ares pentru 11,00 dolari pe unitate în numerar, prețul actual de 10,79 dolari oferind o oportunitate clară de arbitraj pe termen scurt până la prețul de preluare. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $). · D33 Scanner: XIFR LONG -> BUY XIFR (miză ~19.08$, R:R 1:4.5)"
     }
   ],
@@ -66,43 +66,39 @@
     "opportunities": [
       {
         "action": "enter",
-        "symbol": "COIN",
+        "symbol": "U",
         "direction": "long",
-        "price": 102.02,
-        "prev_close": 98.23,
-        "gap_pct": 3.86,
-        "change_pct": 3.86,
+        "price": 53.07,
+        "prev_close": 51.37,
+        "gap_pct": 3.31,
+        "change_pct": 3.31,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 100.49,
-        "target_price": 107.38,
+        "stop_price": 52.27,
+        "target_price": 55.86,
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
-        "headlines": [
-          "S&P 500 Premarket Gainers: HOOD, TT, COIN and ORCL Rise Ahead of US Session",
-          "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
-          "Robinhood Has Disappointed for Three Months. Mizuho Still Sees 45% Upside"
-        ],
-        "reason_ro": "COIN se află în topul creșterilor pre-market menționate de S&P 500 și menține un impuls intraday puternic de +3.86% după deschiderea oficială a sesiunii. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "headlines": [],
+        "reason_ro": "Acțiunea U înregistrează o mișcare tehnică puternică cu un impuls pozitiv de +3.31% pe volum ridicat în sesiunea activă NYSE, depășind perioada inițială de volatilitate. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-24T15:44:56.837192+00:00"
+        "evaluated_at": "2026-12-24T15:55:48.496381+00:00"
       },
       {
         "action": "enter",
         "symbol": "XIFR",
         "direction": "long",
-        "price": 10.8,
+        "price": 10.84,
         "prev_close": 5.51,
-        "gap_pct": 96.1,
-        "change_pct": 96.1,
+        "gap_pct": 96.64,
+        "change_pct": 96.64,
         "stake_dollars": 20.0,
         "rr_ratio": 4.0,
         "stop_pct": 0.015,
         "target_pct": 0.06,
-        "stop_price": 10.64,
-        "target_price": 11.45,
+        "stop_price": 10.68,
+        "target_price": 11.49,
         "expected_profit_dollars": 1.2,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -110,109 +106,134 @@
           "Why Is XPLR Infrastructure Stock Skyrocketing Thursday?",
           "XLPR Infrastructure To Be Acquired By Ares For $11.00/Unit In Cash"
         ],
-        "reason_ro": "Acțiunea XIFR crește puternic în urma știrii că va fi achiziționată de Ares pentru prețul de 11,00 $ în numerar, prețul actual de 10.80 $ oferind un spațiu de arbitraj sigur până la valoarea ofertei. Intrare LONG cu miză 20 $, Risc:Reward 1:4.0 (risc -0.30 $ / țintă profit +1.20 $).",
+        "reason_ro": "XPLR Infrastructure este subiectul unei oferte publice de preluare în numerar de către Ares pentru 11,00 $/unitate, prețul actual fiind de 10,84 $, aproape de valoarea de achiziție. Intrare LONG cu miză 20 $, Risc:Reward 1:4.0 (risc -0.30 $ / țintă profit +1.20 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-24T15:45:02.583590+00:00"
+        "evaluated_at": "2026-12-24T15:56:00.119462+00:00"
       },
       {
         "action": "enter",
         "symbol": "RGP",
         "direction": "long",
-        "price": 2.9,
+        "price": 3.0,
         "prev_close": 2.02,
-        "gap_pct": 43.32,
-        "change_pct": 43.32,
-        "stake_dollars": 15.0,
-        "rr_ratio": 4.0,
+        "gap_pct": 48.51,
+        "change_pct": 48.51,
+        "stake_dollars": 20.0,
+        "rr_ratio": 3.5,
         "stop_pct": 0.015,
-        "target_pct": 0.06,
-        "stop_price": 2.86,
-        "target_price": 3.07,
-        "expected_profit_dollars": 0.9,
-        "max_loss_dollars": 0.22,
+        "target_pct": 0.0525,
+        "stop_price": 2.96,
+        "target_price": 3.16,
+        "expected_profit_dollars": 1.05,
+        "max_loss_dollars": 0.3,
         "headlines": [
           "Premarket Movers: Biggest Gainers and Losers Ahead of US Open",
           "Why Commerce.com Shares Are Trading Higher By Over 25%; Here Are 20 Stocks Moving Premarket",
           "Bridgeline Digital, Resources Connection and 3 Stocks To Watch Heading Into Thursday"
         ],
-        "reason_ro": "Resources Connection (RGP) înregistrează o creștere semnificativă a prețului susținută de vânzarea diviziei Countsy pentru 74 milioane de dolari. Intrare LONG cu miză 15 $, Risc:Reward 1:4.0 (risc -0.22 $ / țintă profit +0.90 $).",
+        "reason_ro": "Acțiunea RGP înregistrează o creștere puternică de peste 48% susținută de un catalizator fundamental major: vânzarea diviziei Countsy pentru 74 milioane de dolari. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-24T15:45:08.069651+00:00"
+        "evaluated_at": "2026-12-24T15:56:09.002274+00:00"
+      },
+      {
+        "action": "enter",
+        "symbol": "MRNA",
+        "direction": "short",
+        "price": 246.34,
+        "prev_close": 252.11,
+        "gap_pct": -2.29,
+        "change_pct": -2.29,
+        "stake_dollars": 20.0,
+        "rr_ratio": 3.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0525,
+        "stop_price": 250.04,
+        "target_price": 233.41,
+        "expected_profit_dollars": 1.05,
+        "max_loss_dollars": 0.3,
+        "headlines": [
+          "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
+          "The S&P 500’s Best Stock Rarely Repeats. Here’s What History Says About Moderna in 2027.",
+          "Moderna (MRNA) Is Up 717%, But The Story Isn't Finished"
+        ],
+        "reason_ro": "MRNA înregistrează o corecție de -2.29% după un raliu speculativ masiv, titlurile fiind în centrul atenției datorită volatilității ridicate din 2026. Presiunea de vânzare intraday oferă o oportunitate de short pe continuarea scăderii de la maximele anterioare. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-24T15:56:29.504497+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "COIN",
-        "price": 102.02,
+        "price": 102.09,
         "prev_close": 98.23,
-        "gap_pct": 3.86,
+        "gap_pct": 3.93,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "U",
+        "price": 53.07,
+        "prev_close": 51.37,
+        "gap_pct": 3.31,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "SGLY",
-        "price": 4.31,
+        "price": 5.38,
         "prev_close": 1.87,
-        "gap_pct": 130.48,
+        "gap_pct": 187.7,
         "source": "alpaca_movers"
       },
       {
         "symbol": "XIFR",
-        "price": 10.8,
+        "price": 10.84,
         "prev_close": 5.51,
-        "gap_pct": 96.1,
+        "gap_pct": 96.64,
         "source": "alpaca_movers"
       },
       {
         "symbol": "RGP",
-        "price": 2.9,
+        "price": 3.0,
         "prev_close": 2.02,
-        "gap_pct": 43.32,
+        "gap_pct": 48.51,
         "source": "alpaca_movers"
       },
       {
         "symbol": "NUCL",
-        "price": 3.31,
+        "price": 3.27,
         "prev_close": 2.39,
-        "gap_pct": 38.49,
+        "gap_pct": 36.82,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "JUNS",
+        "price": 3.98,
+        "prev_close": 2.94,
+        "gap_pct": 35.37,
         "source": "alpaca_movers"
       },
       {
         "symbol": "NCI",
-        "price": 3.49,
+        "price": 3.4,
         "prev_close": 5.2,
-        "gap_pct": -32.88,
+        "gap_pct": -34.62,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "U",
-        "price": 52.89,
-        "prev_close": 51.37,
-        "gap_pct": 2.96,
+        "symbol": "MRNA",
+        "price": 246.34,
+        "prev_close": 252.11,
+        "gap_pct": -2.29,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ASTS",
-        "price": 27.83,
+        "price": 27.93,
         "prev_close": 28.57,
-        "gap_pct": -2.59,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "MRNA",
-        "price": 246.25,
-        "prev_close": 252.11,
-        "gap_pct": -2.32,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "SHOP",
-        "price": 182.29,
-        "prev_close": 178.45,
-        "gap_pct": 2.15,
+        "gap_pct": -2.24,
         "source": "watchlist_snapshot"
       }
     ],
-    "last_scan_at": "2026-12-24T15:44:55.495853+00:00",
+    "last_scan_at": "2026-12-24T15:55:38.758558+00:00",
     "telegram_sent_date": "2026-12-24"
   },
   "spy_start_price": 767.64,
