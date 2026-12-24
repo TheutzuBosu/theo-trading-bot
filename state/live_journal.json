@@ -75,7 +75,7 @@
       "initial_risk_dollars": 0.2875,
       "equity_at_entry": 522.85,
       "partial_done": false,
-      "last_price": 53.25,
+      "last_price": 53.23,
       "entry_reason": "Acțiunea U înregistrează o mișcare tehnică puternică cu un impuls pozitiv de +3,23% în sesiunea activă NYSE, depășind zona de pre-market fără semne de stagnare. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: U LONG -> BUY U (miză ~19.08$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 20.0,
@@ -115,7 +115,7 @@
       "initial_risk_dollars": 0.2238,
       "equity_at_entry": 521.86,
       "partial_done": false,
-      "last_price": 27.855,
+      "last_price": 27.825,
       "entry_reason": "SMCI beneficiază de sentimentul pozitiv general din piață și de menținerea interesului pentru stocul de AI, înregistrând o creștere de 2.19% după trecerea primei ore de tranzacționare la NYSE. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: SMCI LONG -> BUY SMCI (miză ~15.00$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 95.0,
@@ -155,7 +155,7 @@
       "initial_risk_dollars": 0.3,
       "equity_at_entry": 521.97,
       "partial_done": false,
-      "last_price": 181.105,
+      "last_price": 180.83,
       "entry_reason": "Investiția masivă de 1,15 miliarde de dolari făcută de miliardarul Philippe Laffont în Shopify înainte de sezonul de cumpărături de sărbători oferă un impuls fundamental puternic pentru o poziție de cumpărare. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: SHOP LONG -> BUY SHOP (miză ~19.99$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 127.0,
@@ -195,7 +195,7 @@
       "initial_risk_dollars": 0.2409,
       "equity_at_entry": 521.99,
       "partial_done": false,
-      "last_price": 119.87,
+      "last_price": 119.94,
       "entry_reason": "ORCL înregistrează creșteri susținute după ce a fost menționată printre câștigătorii pre-market din S&P 500, impulsionată și de optimismul din sectorul tech legat de acordurile comerciale. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.24 $ / țintă profit +0.84 $). · D33 Scanner: ORCL LONG -> BUY ORCL (miză ~20.00$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 149.0,
