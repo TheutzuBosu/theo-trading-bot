@@ -2,26 +2,39 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 521.96,
-  "total_pnl": 21.96,
-  "total_pnl_pct": 4.39,
-  "today_pnl": -0.88,
-  "today_pnl_pct": -0.17,
+  "equity": 521.99,
+  "total_pnl": 21.99,
+  "total_pnl_pct": 4.4,
+  "today_pnl": -0.85,
+  "today_pnl_pct": -0.16,
   "current_drawdown_pct": -0.46,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-24T11:57:54.667132-05:00",
+  "updated_at": "2026-12-24T11:59:01.473648-05:00",
   "positions": [
+    {
+      "symbol": "ORCL",
+      "direction": "long",
+      "entry_time": "2026-12-24T11:59:01.473648-05:00",
+      "qty": 0.1664,
+      "entry_price": 120.158,
+      "current_price": 120.155,
+      "stop": 118.71,
+      "initial_stop": 118.71,
+      "unrealized_pnl": -0.0,
+      "unrealized_r": -0.0,
+      "entry_reason": "ORCL înregistrează creșteri susținute după ce a fost menționată printre câștigătorii pre-market din S&P 500, impulsionată și de optimismul din sectorul tech legat de acordurile comerciale. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.24 $ / țintă profit +0.84 $). · D33 Scanner: ORCL LONG -> BUY ORCL (miză ~20.00$, R:R 1:3.5)"
+    },
     {
       "symbol": "SHOP",
       "direction": "long",
       "entry_time": "2026-12-24T11:37:55.007389-05:00",
       "qty": 0.1098,
       "entry_price": 182.082,
-      "current_price": 181.73,
+      "current_price": 181.7,
       "stop": 179.35,
       "initial_stop": 179.35,
       "unrealized_pnl": -0.04,
-      "unrealized_r": -0.13,
+      "unrealized_r": -0.14,
       "entry_reason": "Investiția masivă de 1,15 miliarde de dolari făcută de miliardarul Philippe Laffont în Shopify înainte de sezonul de cumpărături de sărbători oferă un impuls fundamental puternic pentru o poziție de cumpărare. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: SHOP LONG -> BUY SHOP (miză ~19.99$, R:R 1:3.5)"
     },
     {
@@ -30,11 +43,11 @@
       "entry_time": "2026-12-24T11:05:43.049429-05:00",
       "qty": 0.5355,
       "entry_price": 28.018,
-      "current_price": 27.875,
+      "current_price": 27.925,
       "stop": 27.6,
       "initial_stop": 27.6,
-      "unrealized_pnl": -0.08,
-      "unrealized_r": -0.34,
+      "unrealized_pnl": -0.05,
+      "unrealized_r": -0.22,
       "entry_reason": "SMCI beneficiază de sentimentul pozitiv general din piață și de menținerea interesului pentru stocul de AI, înregistrând o creștere de 2.19% după trecerea primei ore de tranzacționare la NYSE. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: SMCI LONG -> BUY SMCI (miză ~15.00$, R:R 1:3.5)"
     },
     {
@@ -43,11 +56,11 @@
       "entry_time": "2026-12-24T09:50:59.518361-05:00",
       "qty": 0.3603,
       "entry_price": 52.968,
-      "current_price": 53.25,
+      "current_price": 53.305,
       "stop": 52.17,
       "initial_stop": 52.17,
-      "unrealized_pnl": 0.1,
-      "unrealized_r": 0.35,
+      "unrealized_pnl": 0.12,
+      "unrealized_r": 0.42,
       "entry_reason": "Acțiunea U înregistrează o mișcare tehnică puternică cu un impuls pozitiv de +3,23% în sesiunea activă NYSE, depășind zona de pre-market fără semne de stagnare. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: U LONG -> BUY U (miză ~19.08$, R:R 1:3.5)"
     },
     {
@@ -56,11 +69,11 @@
       "entry_time": "2026-12-24T09:40:53.814850-05:00",
       "qty": 1.7708,
       "entry_price": 10.78,
-      "current_price": 10.845,
+      "current_price": 10.835,
       "stop": 10.62,
       "initial_stop": 10.62,
-      "unrealized_pnl": 0.12,
-      "unrealized_r": 0.41,
+      "unrealized_pnl": 0.1,
+      "unrealized_r": 0.34,
       "entry_reason": "XPLR Infrastructure urmează să fie achiziționată de Ares pentru 11,00 dolari pe unitate în numerar, prețul actual de 10,79 dolari oferind o oportunitate clară de arbitraj pe termen scurt până la prețul de preluare. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $). · D33 Scanner: XIFR LONG -> BUY XIFR (miză ~19.08$, R:R 1:4.5)"
     }
   ],
@@ -94,16 +107,16 @@
         "action": "enter",
         "symbol": "COIN",
         "direction": "long",
-        "price": 102.12,
+        "price": 102.13,
         "prev_close": 98.23,
-        "gap_pct": 3.96,
-        "change_pct": 3.96,
+        "gap_pct": 3.97,
+        "change_pct": 3.97,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 100.59,
-        "target_price": 107.48,
+        "stop_price": 100.6,
+        "target_price": 107.49,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -111,30 +124,9 @@
           "OCC Weighs Softer Stablecoin Rules in Shift Ahead of GENIUS Act",
           "Bitcoin rally lifts Coinbase, Strategy and Robinhood shares"
         ],
-        "reason_ro": "Acțiunea COIN crește cu 3.96% susținută de raliul Bitcoin și de sentimentul pozitiv din sectorul cripto, beneficiind de știri favorabile privind reglementarea stablecoin-urilor. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "COIN beneficiază de un raliu puternic al Bitcoin și de sentimentul pozitiv din sectorul crypto, susținut de știrile recente privind reglementările stablecoin și creșterile din pre-market. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-24T16:48:00.897022+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "U",
-        "direction": "long",
-        "price": 53.34,
-        "prev_close": 51.37,
-        "gap_pct": 3.83,
-        "change_pct": 3.83,
-        "stake_dollars": 15.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 52.54,
-        "target_price": 56.14,
-        "expected_profit_dollars": 0.79,
-        "max_loss_dollars": 0.22,
-        "headlines": [],
-        "reason_ro": "Acțiunea Unity (U) înregistrează un impuls tehnic puternic intraday cu o creștere de +3.83% pe volum ridicat, depășind zona de deschidere fără știri negative majore. Sesiunea NYSE fiind avansată, confirmăm o oportunitate de continuare a trendului long. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-24T16:48:13.717115+00:00"
+        "evaluated_at": "2026-12-24T16:59:03.201921+00:00"
       },
       {
         "action": "enter",
@@ -142,39 +134,39 @@
         "direction": "long",
         "price": 10.84,
         "prev_close": 5.51,
-        "gap_pct": 96.64,
-        "change_pct": 96.64,
+        "gap_pct": 96.75,
+        "change_pct": 96.75,
         "stake_dollars": 20.0,
-        "rr_ratio": 3.5,
+        "rr_ratio": 4.0,
         "stop_pct": 0.015,
-        "target_pct": 0.0525,
+        "target_pct": 0.06,
         "stop_price": 10.68,
-        "target_price": 11.41,
-        "expected_profit_dollars": 1.05,
+        "target_price": 11.49,
+        "expected_profit_dollars": 1.2,
         "max_loss_dollars": 0.3,
         "headlines": [
           "Premarket Movers: Biggest Gainers and Losers Ahead of US Open",
           "Why Is XPLR Infrastructure Stock Skyrocketing Thursday?",
           "XLPR Infrastructure To Be Acquired By Ares For $11.00/Unit In Cash"
         ],
-        "reason_ro": "XPLR Infrastructure este vizată pentru achiziție de către Ares la prețul de 11.00$ pe unitate în numerar, menținând acțiunea aproape de prețul ofertei (10.84$) cu un potențial limitat dar extrem de sigur pentru un scalping rapid pe direcția long. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "XPLR Infrastructure urmează să fie achiziționată de Ares pentru 11,00 USD/unitate în numerar, prețul actual fiind de 10,84 USD, aproape de valoarea ofertei de preluare. Intrare LONG cu miză 20 $, Risc:Reward 1:4.0 (risc -0.30 $ / țintă profit +1.20 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-24T16:48:22.870985+00:00"
+        "evaluated_at": "2026-12-24T16:59:14.374302+00:00"
       },
       {
         "action": "enter",
         "symbol": "RGP",
         "direction": "long",
-        "price": 2.99,
+        "price": 2.94,
         "prev_close": 2.02,
-        "gap_pct": 48.02,
-        "change_pct": 48.02,
+        "gap_pct": 45.3,
+        "change_pct": 45.3,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 2.95,
-        "target_price": 3.15,
+        "stop_price": 2.9,
+        "target_price": 3.09,
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
         "headlines": [
@@ -182,63 +174,70 @@
           "Why Commerce.com Shares Are Trading Higher By Over 25%; Here Are 20 Stocks Moving Premarket",
           "Bridgeline Digital, Resources Connection and 3 Stocks To Watch Heading Into Thursday"
         ],
-        "reason_ro": "Resources Connection (RGP) înregistrează o creștere solidă susținută de știrea vânzării diviziei Countsy pentru 74 milioane de dolari, oferind un impuls fundamental puternic în timpul sesiunii principale. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "Resources Connection (RGP) înregistrează o creștere de peste 45% susținută de un catalizator fundamental puternic, vânzarea diviziei Countsy pentru 74 milioane dolari, anunțată după închiderea ședinței anterioare. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-24T16:48:31.807982+00:00"
+        "evaluated_at": "2026-12-24T16:59:19.994031+00:00"
       },
       {
         "action": "enter",
-        "symbol": "SHOP",
+        "symbol": "ORCL",
         "direction": "long",
-        "price": 182.02,
-        "prev_close": 178.45,
-        "gap_pct": 2.0,
-        "change_pct": 2.0,
+        "price": 120.12,
+        "prev_close": 117.83,
+        "gap_pct": 1.94,
+        "change_pct": 1.94,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 179.29,
-        "target_price": 191.58,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
+        "stop_pct": 0.012,
+        "target_pct": 0.042,
+        "stop_price": 118.68,
+        "target_price": 125.17,
+        "expected_profit_dollars": 0.84,
+        "max_loss_dollars": 0.24,
         "headlines": [
-          "Billionaire Philippe Laffont Opened a $1.15 Billion Position in This E-Commerce Stock Ahead of the Holiday Shopping Season",
-          "What Is George Soros Buying? 5 New Stocks From His Latest Filing",
-          "Could You Have Held Shopify Through Every Fall?"
+          "Sam Altman Wants a Federal Agency to Cap How Smart AI Can Get",
+          "Nasdaq Composite Today: Trade Truce Spurs Tech Before the Opening Bell",
+          "S&P 500 Premarket Gainers: HOOD, TT, COIN and ORCL Rise Ahead of US Session"
         ],
-        "reason_ro": "Investiția masivă de 1,15 miliarde de dolari făcută de miliardarul Philippe Laffont în Shopify, chiar înainte de sezonul de cumpărături de sărbători, reprezintă un catalizator fundamental extrem de puternic pentru menținerea trendului ascendent în timpul sesiunii principale. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "ORCL înregistrează creșteri susținute după ce a fost menționată printre câștigătorii pre-market din S&P 500, impulsionată și de optimismul din sectorul tech legat de acordurile comerciale. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.24 $ / țintă profit +0.84 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-24T16:48:43.032284+00:00"
+        "evaluated_at": "2026-12-24T16:59:30.918095+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "COIN",
-        "price": 102.12,
+        "price": 102.13,
         "prev_close": 98.23,
-        "gap_pct": 3.96,
+        "gap_pct": 3.97,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "U",
-        "price": 53.34,
+        "price": 53.27,
         "prev_close": 51.37,
-        "gap_pct": 3.83,
+        "gap_pct": 3.7,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "SGLY",
         "price": 4.06,
         "prev_close": 1.87,
-        "gap_pct": 116.96,
+        "gap_pct": 117.11,
         "source": "alpaca_movers"
       },
       {
         "symbol": "XIFR",
         "price": 10.84,
         "prev_close": 5.51,
-        "gap_pct": 96.64,
+        "gap_pct": 96.75,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "NUCL",
+        "price": 3.86,
+        "prev_close": 2.39,
+        "gap_pct": 61.44,
         "source": "alpaca_movers"
       },
       {
@@ -249,42 +248,35 @@
         "source": "alpaca_movers"
       },
       {
-        "symbol": "NUCL",
-        "price": 3.63,
-        "prev_close": 2.39,
-        "gap_pct": 51.88,
-        "source": "alpaca_movers"
-      },
-      {
         "symbol": "RGP",
-        "price": 2.99,
+        "price": 2.94,
         "prev_close": 2.02,
-        "gap_pct": 48.02,
+        "gap_pct": 45.3,
         "source": "alpaca_movers"
       },
       {
         "symbol": "MARA",
-        "price": 4.89,
+        "price": 4.9,
         "prev_close": 4.76,
-        "gap_pct": 2.62,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "SHOP",
-        "price": 182.02,
-        "prev_close": 178.45,
-        "gap_pct": 2.0,
+        "gap_pct": 2.83,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ORCL",
-        "price": 120.06,
+        "price": 120.12,
         "prev_close": 117.83,
-        "gap_pct": 1.89,
+        "gap_pct": 1.94,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "SHOP",
+        "price": 181.68,
+        "prev_close": 178.45,
+        "gap_pct": 1.81,
         "source": "watchlist_snapshot"
       }
     ],
-    "last_scan_at": "2026-12-24T16:47:55.726536+00:00",
+    "last_scan_at": "2026-12-24T16:59:01.473655+00:00",
     "telegram_sent_date": "2026-12-24"
   },
   "spy_start_price": 767.64,
