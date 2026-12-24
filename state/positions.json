@@ -5,11 +5,11 @@
     "entry_time": "2026-12-24T11:37:55.007389-05:00",
     "qty": 0.1098,
     "entry_price": 182.082,
-    "current_price": 182.03,
+    "current_price": 182.0,
     "stop": 179.35,
     "initial_stop": 179.35,
     "unrealized_pnl": -0.01,
-    "unrealized_r": -0.02,
+    "unrealized_r": -0.03,
     "entry_reason": "Investiția masivă de 1,15 miliarde de dolari făcută de miliardarul Philippe Laffont în Shopify înainte de sezonul de cumpărături de sărbători oferă un impuls fundamental puternic pentru o poziție de cumpărare. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: SHOP LONG -> BUY SHOP (miză ~19.99$, R:R 1:3.5)"
   },
   {
@@ -18,11 +18,11 @@
     "entry_time": "2026-12-24T11:05:43.049429-05:00",
     "qty": 0.5355,
     "entry_price": 28.018,
-    "current_price": 27.835,
+    "current_price": 27.865,
     "stop": 27.6,
     "initial_stop": 27.6,
-    "unrealized_pnl": -0.1,
-    "unrealized_r": -0.44,
+    "unrealized_pnl": -0.08,
+    "unrealized_r": -0.37,
     "entry_reason": "SMCI beneficiază de sentimentul pozitiv general din piață și de menținerea interesului pentru stocul de AI, înregistrând o creștere de 2.19% după trecerea primei ore de tranzacționare la NYSE. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: SMCI LONG -> BUY SMCI (miză ~15.00$, R:R 1:3.5)"
   },
   {
@@ -31,11 +31,11 @@
     "entry_time": "2026-12-24T09:50:59.518361-05:00",
     "qty": 0.3603,
     "entry_price": 52.968,
-    "current_price": 53.385,
+    "current_price": 53.29,
     "stop": 52.17,
     "initial_stop": 52.17,
-    "unrealized_pnl": 0.15,
-    "unrealized_r": 0.52,
+    "unrealized_pnl": 0.12,
+    "unrealized_r": 0.4,
     "entry_reason": "Acțiunea U înregistrează o mișcare tehnică puternică cu un impuls pozitiv de +3,23% în sesiunea activă NYSE, depășind zona de pre-market fără semne de stagnare. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: U LONG -> BUY U (miză ~19.08$, R:R 1:3.5)"
   },
   {
