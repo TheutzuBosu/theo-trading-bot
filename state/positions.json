@@ -5,11 +5,11 @@
     "entry_time": "2026-12-24T10:12:54.135141-05:00",
     "qty": 0.1944,
     "entry_price": 102.77,
-    "current_price": 102.7468,
+    "current_price": 102.0,
     "stop": 101.23,
     "initial_stop": 101.23,
-    "unrealized_pnl": -0.0,
-    "unrealized_r": -0.02,
+    "unrealized_pnl": -0.15,
+    "unrealized_r": -0.5,
     "entry_reason": "COIN înregistrează o creștere solidă de peste 4.6% susținută de includerea în lista S&P 500 Premarket Gainers, iar sesiunea principală fiind deschisă oferă lichiditatea necesară pentru continuarea trendului intraday pozitiv. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: COIN LONG -> BUY COIN (miză ~20.00$, R:R 1:3.5)"
   },
   {
@@ -19,7 +19,7 @@
     "qty": 4.104,
     "entry_price": 63.74,
     "current_price": 63.76,
-    "stop": 63.45,
+    "stop": 63.49,
     "initial_stop": 63.45,
     "unrealized_pnl": 0.08,
     "unrealized_r": 0.07,
@@ -31,11 +31,11 @@
     "entry_time": "2026-12-24T09:50:59.518361-05:00",
     "qty": 0.3603,
     "entry_price": 52.968,
-    "current_price": 53.2629,
+    "current_price": 53.33,
     "stop": 52.17,
     "initial_stop": 52.17,
-    "unrealized_pnl": 0.11,
-    "unrealized_r": 0.37,
+    "unrealized_pnl": 0.13,
+    "unrealized_r": 0.45,
     "entry_reason": "Acțiunea U înregistrează o mișcare tehnică puternică cu un impuls pozitiv de +3,23% în sesiunea activă NYSE, depășind zona de pre-market fără semne de stagnare. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: U LONG -> BUY U (miză ~19.08$, R:R 1:3.5)"
   },
   {
@@ -44,11 +44,11 @@
     "entry_time": "2026-12-24T09:40:53.814850-05:00",
     "qty": 1.7708,
     "entry_price": 10.78,
-    "current_price": 10.785,
+    "current_price": 10.79,
     "stop": 10.62,
     "initial_stop": 10.62,
-    "unrealized_pnl": 0.01,
-    "unrealized_r": 0.03,
+    "unrealized_pnl": 0.02,
+    "unrealized_r": 0.06,
     "entry_reason": "XPLR Infrastructure urmează să fie achiziționată de Ares pentru 11,00 dolari pe unitate în numerar, prețul actual de 10,79 dolari oferind o oportunitate clară de arbitraj pe termen scurt până la prețul de preluare. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $). · D33 Scanner: XIFR LONG -> BUY XIFR (miză ~19.08$, R:R 1:4.5)"
   }
 ]
