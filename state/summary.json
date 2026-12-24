@@ -9,8 +9,21 @@
   "today_pnl_pct": -0.17,
   "current_drawdown_pct": -0.46,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-24T11:36:48.177985-05:00",
+  "updated_at": "2026-12-24T11:37:55.007389-05:00",
   "positions": [
+    {
+      "symbol": "SHOP",
+      "direction": "long",
+      "entry_time": "2026-12-24T11:37:55.007389-05:00",
+      "qty": 0.1098,
+      "entry_price": 182.082,
+      "current_price": 182.065,
+      "stop": 179.35,
+      "initial_stop": 179.35,
+      "unrealized_pnl": -0.0,
+      "unrealized_r": -0.01,
+      "entry_reason": "Investiția masivă de 1,15 miliarde de dolari făcută de miliardarul Philippe Laffont în Shopify înainte de sezonul de cumpărături de sărbători oferă un impuls fundamental puternic pentru o poziție de cumpărare. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: SHOP LONG -> BUY SHOP (miză ~19.99$, R:R 1:3.5)"
+    },
     {
       "symbol": "SMCI",
       "direction": "long",
@@ -30,11 +43,11 @@
       "entry_time": "2026-12-24T09:50:59.518361-05:00",
       "qty": 0.3603,
       "entry_price": 52.968,
-      "current_price": 53.225,
+      "current_price": 53.23,
       "stop": 52.17,
       "initial_stop": 52.17,
       "unrealized_pnl": 0.09,
-      "unrealized_r": 0.32,
+      "unrealized_r": 0.33,
       "entry_reason": "Acțiunea U înregistrează o mișcare tehnică puternică cu un impuls pozitiv de +3,23% în sesiunea activă NYSE, depășind zona de pre-market fără semne de stagnare. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: U LONG -> BUY U (miză ~19.08$, R:R 1:3.5)"
     },
     {
@@ -43,11 +56,11 @@
       "entry_time": "2026-12-24T09:40:53.814850-05:00",
       "qty": 1.7708,
       "entry_price": 10.78,
-      "current_price": 10.845,
+      "current_price": 10.84,
       "stop": 10.62,
       "initial_stop": 10.62,
-      "unrealized_pnl": 0.12,
-      "unrealized_r": 0.41,
+      "unrealized_pnl": 0.11,
+      "unrealized_r": 0.38,
       "entry_reason": "XPLR Infrastructure urmează să fie achiziționată de Ares pentru 11,00 dolari pe unitate în numerar, prețul actual de 10,79 dolari oferind o oportunitate clară de arbitraj pe termen scurt până la prețul de preluare. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $). · D33 Scanner: XIFR LONG -> BUY XIFR (miză ~19.08$, R:R 1:4.5)"
     }
   ],
@@ -79,49 +92,53 @@
     "opportunities": [
       {
         "action": "enter",
-        "symbol": "U",
+        "symbol": "COIN",
         "direction": "long",
-        "price": 53.2,
-        "prev_close": 51.37,
-        "gap_pct": 3.55,
-        "change_pct": 3.55,
-        "stake_dollars": 15.0,
+        "price": 102.23,
+        "prev_close": 98.23,
+        "gap_pct": 4.07,
+        "change_pct": 4.07,
+        "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 52.4,
-        "target_price": 55.99,
-        "expected_profit_dollars": 0.79,
-        "max_loss_dollars": 0.22,
-        "headlines": [],
-        "reason_ro": "Acțiunea inregistrează o mișcare tehnică puternică cu volum ridicat în sesiunea activă, depășind nivelul de deschidere fără știri negative majore. Trendul intraday este favorabil pentru continuarea direcției long, respectând regulile de risc. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "stop_price": 100.7,
+        "target_price": 107.6,
+        "expected_profit_dollars": 1.05,
+        "max_loss_dollars": 0.3,
+        "headlines": [
+          "Is It Too Early To Buy Robinhood Stock?",
+          "OCC Weighs Softer Stablecoin Rules in Shift Ahead of GENIUS Act",
+          "Bitcoin rally lifts Coinbase, Strategy and Robinhood shares"
+        ],
+        "reason_ro": "COIN este susținută de raliul Bitcoin și de știrile favorabile privind reglementările stablecoin, înregistrand o creștere solidă de peste 4% pe fondul volumului ridicat de la deschiderea sesiunii principale NYSE. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-24T16:26:59.844680+00:00"
+        "evaluated_at": "2026-12-24T16:38:02.407596+00:00"
       },
       {
         "action": "enter",
         "symbol": "XIFR",
-        "direction": "short",
-        "price": 10.84,
+        "direction": "long",
+        "price": 10.85,
         "prev_close": 5.51,
-        "gap_pct": 96.73,
-        "change_pct": 96.73,
-        "stake_dollars": 15.0,
-        "rr_ratio": 4.0,
+        "gap_pct": 96.82,
+        "change_pct": 96.82,
+        "stake_dollars": 20.0,
+        "rr_ratio": 4.5,
         "stop_pct": 0.015,
-        "target_pct": 0.06,
-        "stop_price": 11.0,
-        "target_price": 10.19,
-        "expected_profit_dollars": 0.9,
-        "max_loss_dollars": 0.22,
+        "target_pct": 0.0675,
+        "stop_price": 10.69,
+        "target_price": 11.58,
+        "expected_profit_dollars": 1.35,
+        "max_loss_dollars": 0.3,
         "headlines": [
           "Premarket Movers: Biggest Gainers and Losers Ahead of US Open",
           "Why Is XPLR Infrastructure Stock Skyrocketing Thursday?",
           "XLPR Infrastructure To Be Acquired By Ares For $11.00/Unit In Cash"
         ],
-        "reason_ro": "XPLR Infrastructure urmează să fie achiziționată de Ares la 11,00 $ în numerar, iar prețul actual de 10,84 $ este extrem de aproape de prețul de preluare, lăsând un potențial de creștere microscopic și un risc enorm de corecție. Intrare SHORT cu miză 15 $, Risc:Reward 1:4.0 (risc -0.22 $ / țintă profit +0.90 $).",
+        "reason_ro": "XPLR Infrastructure a fost achiziționată de Ares pentru 11.00$ pe unitate în numerar, prețul actual fiind de 10.85$, aproape de valoarea de preluare. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-24T16:27:08.831034+00:00"
+        "evaluated_at": "2026-12-24T16:38:25.312630+00:00"
       },
       {
         "action": "enter",
@@ -129,99 +146,124 @@
         "direction": "long",
         "price": 2.94,
         "prev_close": 2.02,
-        "gap_pct": 45.32,
-        "change_pct": 45.32,
-        "stake_dollars": 20.0,
+        "gap_pct": 45.3,
+        "change_pct": 45.3,
+        "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
         "stop_price": 2.9,
         "target_price": 3.09,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
+        "expected_profit_dollars": 0.79,
+        "max_loss_dollars": 0.22,
         "headlines": [
           "Premarket Movers: Biggest Gainers and Losers Ahead of US Open",
           "Why Commerce.com Shares Are Trading Higher By Over 25%; Here Are 20 Stocks Moving Premarket",
           "Bridgeline Digital, Resources Connection and 3 Stocks To Watch Heading Into Thursday"
         ],
-        "reason_ro": "Resources Connection (RGP) înregistrează o creștere puternică susținută de vânzarea diviziei Countsy pentru 74 de milioane de dolari, catalizator fundamental solid după o deschidere deja validată în piață. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "Resources Connection (RGP) înregistrează o creștere semnificativă de peste 45% pe fondul vânzării diviziei Countsy pentru 74 milioane de dolari, un catalizator fundamental puternic susținut de volum ridicat în timpul sesiunii curente. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-24T16:27:18.264661+00:00"
+        "evaluated_at": "2026-12-24T16:38:37.929444+00:00"
+      },
+      {
+        "action": "enter",
+        "symbol": "SHOP",
+        "direction": "long",
+        "price": 181.96,
+        "prev_close": 178.45,
+        "gap_pct": 1.97,
+        "change_pct": 1.97,
+        "stake_dollars": 20.0,
+        "rr_ratio": 3.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0525,
+        "stop_price": 179.23,
+        "target_price": 191.51,
+        "expected_profit_dollars": 1.05,
+        "max_loss_dollars": 0.3,
+        "headlines": [
+          "Billionaire Philippe Laffont Opened a $1.15 Billion Position in This E-Commerce Stock Ahead of the Holiday Shopping Season",
+          "What Is George Soros Buying? 5 New Stocks From His Latest Filing",
+          "Could You Have Held Shopify Through Every Fall?"
+        ],
+        "reason_ro": "Investiția masivă de 1,15 miliarde de dolari făcută de miliardarul Philippe Laffont în Shopify înainte de sezonul de cumpărături de sărbători oferă un impuls fundamental puternic pentru o poziție de cumpărare. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-24T16:38:57.666598+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "COIN",
-        "price": 102.37,
+        "price": 102.23,
         "prev_close": 98.23,
-        "gap_pct": 4.21,
+        "gap_pct": 4.07,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "U",
-        "price": 53.2,
+        "price": 53.23,
         "prev_close": 51.37,
-        "gap_pct": 3.55,
+        "gap_pct": 3.62,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "SGLY",
-        "price": 4.38,
+        "price": 4.21,
         "prev_close": 1.87,
-        "gap_pct": 133.96,
+        "gap_pct": 125.13,
         "source": "alpaca_movers"
       },
       {
         "symbol": "XIFR",
-        "price": 10.84,
+        "price": 10.85,
         "prev_close": 5.51,
-        "gap_pct": 96.73,
+        "gap_pct": 96.82,
         "source": "alpaca_movers"
       },
       {
         "symbol": "NUCL",
-        "price": 3.63,
+        "price": 3.7,
         "prev_close": 2.39,
-        "gap_pct": 51.9,
+        "gap_pct": 54.81,
         "source": "alpaca_movers"
       },
       {
         "symbol": "NCI",
-        "price": 2.76,
+        "price": 2.45,
         "prev_close": 5.2,
-        "gap_pct": -46.87,
+        "gap_pct": -52.88,
         "source": "alpaca_movers"
       },
       {
         "symbol": "RGP",
         "price": 2.94,
         "prev_close": 2.02,
-        "gap_pct": 45.32,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "JUNS",
-        "price": 4.0,
-        "prev_close": 2.94,
-        "gap_pct": 35.88,
+        "gap_pct": 45.3,
         "source": "alpaca_movers"
       },
       {
         "symbol": "MARA",
-        "price": 4.87,
+        "price": 4.86,
         "prev_close": 4.76,
-        "gap_pct": 2.2,
+        "gap_pct": 1.99,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "SMCI",
-        "price": 27.96,
-        "prev_close": 27.4,
-        "gap_pct": 2.04,
+        "symbol": "SHOP",
+        "price": 181.96,
+        "prev_close": 178.45,
+        "gap_pct": 1.97,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "UNH",
+        "price": 352.99,
+        "prev_close": 346.21,
+        "gap_pct": 1.96,
         "source": "watchlist_snapshot"
       }
     ],
-    "last_scan_at": "2026-12-24T16:26:52.813139+00:00",
+    "last_scan_at": "2026-12-24T16:37:55.007395+00:00",
     "telegram_sent_date": "2026-12-24"
   },
   "spy_start_price": 767.64,
