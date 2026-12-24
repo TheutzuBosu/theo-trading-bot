@@ -32,7 +32,7 @@
       "initial_risk_dollars": 0.2833,
       "equity_at_entry": 522.84,
       "partial_done": false,
-      "last_price": 10.795,
+      "last_price": 10.805,
       "entry_reason": "XPLR Infrastructure urmează să fie achiziționată de Ares pentru 11,00 dolari pe unitate în numerar, prețul actual de 10,79 dolari oferind o oportunitate clară de arbitraj pe termen scurt până la prețul de preluare. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $). · D33 Scanner: XIFR LONG -> BUY XIFR (miză ~19.08$, R:R 1:4.5)",
       "features": {
         "minute_of_day": 10.0,
