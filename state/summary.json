@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 521.88,
-  "total_pnl": 21.88,
+  "equity": 521.89,
+  "total_pnl": 21.89,
   "total_pnl_pct": 4.38,
-  "today_pnl": -0.96,
+  "today_pnl": -0.95,
   "today_pnl_pct": -0.18,
-  "current_drawdown_pct": -0.48,
+  "current_drawdown_pct": -0.47,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-24T12:17:37.824768-05:00",
+  "updated_at": "2026-12-24T12:18:44.038270-05:00",
   "positions": [
     {
       "symbol": "ORCL",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-24T11:59:01.473648-05:00",
       "qty": 0.1664,
       "entry_price": 120.158,
-      "current_price": 120.03,
+      "current_price": 120.065,
       "stop": 118.71,
       "initial_stop": 118.71,
       "unrealized_pnl": -0.02,
-      "unrealized_r": -0.09,
+      "unrealized_r": -0.06,
       "entry_reason": "ORCL înregistrează creșteri susținute după ce a fost menționată printre câștigătorii pre-market din S&P 500, impulsionată și de optimismul din sectorul tech legat de acordurile comerciale. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.24 $ / țintă profit +0.84 $). · D33 Scanner: ORCL LONG -> BUY ORCL (miză ~20.00$, R:R 1:3.5)"
     },
     {
@@ -43,11 +43,11 @@
       "entry_time": "2026-12-24T11:05:43.049429-05:00",
       "qty": 0.5355,
       "entry_price": 28.018,
-      "current_price": 27.915,
+      "current_price": 27.905,
       "stop": 27.6,
       "initial_stop": 27.6,
       "unrealized_pnl": -0.06,
-      "unrealized_r": -0.25,
+      "unrealized_r": -0.27,
       "entry_reason": "SMCI beneficiază de sentimentul pozitiv general din piață și de menținerea interesului pentru stocul de AI, înregistrând o creștere de 2.19% după trecerea primei ore de tranzacționare la NYSE. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: SMCI LONG -> BUY SMCI (miză ~15.00$, R:R 1:3.5)"
     },
     {
@@ -56,11 +56,11 @@
       "entry_time": "2026-12-24T09:50:59.518361-05:00",
       "qty": 0.3603,
       "entry_price": 52.968,
-      "current_price": 53.32,
+      "current_price": 53.35,
       "stop": 52.17,
       "initial_stop": 52.17,
-      "unrealized_pnl": 0.13,
-      "unrealized_r": 0.44,
+      "unrealized_pnl": 0.14,
+      "unrealized_r": 0.48,
       "entry_reason": "Acțiunea U înregistrează o mișcare tehnică puternică cu un impuls pozitiv de +3,23% în sesiunea activă NYSE, depășind zona de pre-market fără semne de stagnare. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: U LONG -> BUY U (miză ~19.08$, R:R 1:3.5)"
     },
     {
