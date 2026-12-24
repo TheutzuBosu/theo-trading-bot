@@ -1,14 +1,7 @@
 {
   "processed_signals": [
-    "MOVER|COIN|2026-12-24|long",
-    "MOVER|JUNS|2026-12-24|long",
-    "MOVER|ORCL|2026-12-24|long",
-    "MOVER|SHOP|2026-12-24|long",
-    "MOVER|SMCI|2026-12-24|long",
-    "MOVER|U|2026-12-24|long",
-    "MOVER|XIFR|2026-12-24|long",
     "SPY|2026-12-24T10:11:00-05:00|long"
   ],
   "open_trades": {},
-  "last_eod_date": "2026-12-23"
+  "last_eod_date": "2026-12-24"
 }
