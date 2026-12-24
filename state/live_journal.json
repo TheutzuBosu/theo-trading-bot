@@ -33,7 +33,7 @@
       "initial_risk_dollars": 0.2833,
       "equity_at_entry": 522.84,
       "partial_done": false,
-      "last_price": 10.83,
+      "last_price": 10.845,
       "entry_reason": "XPLR Infrastructure urmează să fie achiziționată de Ares pentru 11,00 dolari pe unitate în numerar, prețul actual de 10,79 dolari oferind o oportunitate clară de arbitraj pe termen scurt până la prețul de preluare. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $). · D33 Scanner: XIFR LONG -> BUY XIFR (miză ~19.08$, R:R 1:4.5)",
       "features": {
         "minute_of_day": 10.0,
@@ -73,7 +73,7 @@
       "initial_risk_dollars": 0.2875,
       "equity_at_entry": 522.85,
       "partial_done": false,
-      "last_price": 53.25,
+      "last_price": 53.315,
       "entry_reason": "Acțiunea U înregistrează o mișcare tehnică puternică cu un impuls pozitiv de +3,23% în sesiunea activă NYSE, depășind zona de pre-market fără semne de stagnare. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: U LONG -> BUY U (miză ~19.08$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 20.0,
@@ -113,7 +113,7 @@
       "initial_risk_dollars": 0.2238,
       "equity_at_entry": 521.86,
       "partial_done": false,
-      "last_price": 27.85,
+      "last_price": 27.825,
       "entry_reason": "SMCI beneficiază de sentimentul pozitiv general din piață și de menținerea interesului pentru stocul de AI, înregistrând o creștere de 2.19% după trecerea primei ore de tranzacționare la NYSE. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: SMCI LONG -> BUY SMCI (miză ~15.00$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 95.0,
