@@ -1,6 +1,7 @@
 {
   "processed_signals": [
     "MOVER|COIN|2026-12-24|long",
+    "MOVER|JUNS|2026-12-24|long",
     "MOVER|U|2026-12-24|long",
     "MOVER|XIFR|2026-12-24|long",
     "SPY|2026-12-24T10:11:00-05:00|long"
@@ -84,6 +85,46 @@
         "vol_ratio_14d": 1.5,
         "day_of_week": 3.0,
         "cost_to_risk": 0.0375
+      }
+    },
+    "JUNS": {
+      "trade_id": "theo-JUNS-L-202612241024",
+      "signal_symbol": "JUNS",
+      "signal_direction": "long",
+      "exec_symbol": "JUNS",
+      "exec_direction": "long",
+      "leverage": 1,
+      "signal_time": "2026-12-24T10:24:55.705732-05:00",
+      "entry_time": "2026-12-24T10:24:55.705732-05:00",
+      "entry_price": 4.13,
+      "qty": 4.0,
+      "qty0": 4.0,
+      "signal_entry_price": 4.13,
+      "signal_stop": 4.07,
+      "signal_initial_stop": 4.07,
+      "signal_target": 4.34,
+      "signal_stop_after_target": 4.16,
+      "exec_stop": 4.07,
+      "exec_initial_stop": 4.07,
+      "exec_target": 4.32,
+      "stop_order_id": "13551e73-9990-4da1-b2fe-2f382f8e859f",
+      "stop_seq": 0,
+      "initial_risk_dollars": 0.24,
+      "equity_at_entry": 522.35,
+      "partial_done": false,
+      "last_price": 4.13,
+      "entry_reason": "JUNS înregistrează o creștere puternică de peste 40% susținută de volume ridicate în primele minute de la deschiderea sesiunii principale, confirmând impulsul intraday după apariția în listele de top gainers din pre-market. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: JUNS LONG -> BUY JUNS (miză ~16.44$, R:R 1:3.5)",
+      "features": {
+        "minute_of_day": 54.0,
+        "dist_from_band_bps": 2049.5,
+        "dist_from_vwap_bps": 1229.7,
+        "rv_30m": 0.0072,
+        "sigma_14d": 0.0145,
+        "overnight_gap_bps": 4099.0,
+        "ret_since_open_bps": 4099.0,
+        "vol_ratio_14d": 1.5,
+        "day_of_week": 3.0,
+        "cost_to_risk": 0.5
       }
     }
   },
