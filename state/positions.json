@@ -5,11 +5,11 @@
     "entry_time": "2026-12-24T11:05:43.049429-05:00",
     "qty": 0.5355,
     "entry_price": 28.018,
-    "current_price": 27.995,
+    "current_price": 28.0,
     "stop": 27.6,
     "initial_stop": 27.6,
     "unrealized_pnl": -0.01,
-    "unrealized_r": -0.06,
+    "unrealized_r": -0.04,
     "entry_reason": "SMCI beneficiază de sentimentul pozitiv general din piață și de menținerea interesului pentru stocul de AI, înregistrând o creștere de 2.19% după trecerea primei ore de tranzacționare la NYSE. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: SMCI LONG -> BUY SMCI (miză ~15.00$, R:R 1:3.5)"
   },
   {
@@ -18,11 +18,11 @@
     "entry_time": "2026-12-24T09:50:59.518361-05:00",
     "qty": 0.3603,
     "entry_price": 52.968,
-    "current_price": 53.11,
+    "current_price": 53.18,
     "stop": 52.17,
     "initial_stop": 52.17,
-    "unrealized_pnl": 0.05,
-    "unrealized_r": 0.18,
+    "unrealized_pnl": 0.08,
+    "unrealized_r": 0.27,
     "entry_reason": "Acțiunea U înregistrează o mișcare tehnică puternică cu un impuls pozitiv de +3,23% în sesiunea activă NYSE, depășind zona de pre-market fără semne de stagnare. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: U LONG -> BUY U (miză ~19.08$, R:R 1:3.5)"
   },
   {
