@@ -9,8 +9,22 @@
   "today_pnl_pct": 0.0,
   "current_drawdown_pct": -0.29,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-24T09:39:47.609007-05:00",
-  "positions": [],
+  "updated_at": "2026-12-24T09:40:53.814850-05:00",
+  "positions": [
+    {
+      "symbol": "XIFR",
+      "direction": "long",
+      "entry_time": "2026-12-24T09:40:53.814850-05:00",
+      "qty": 1.7708,
+      "entry_price": 10.78,
+      "current_price": 10.78,
+      "stop": 10.62,
+      "initial_stop": 10.62,
+      "unrealized_pnl": 0.0,
+      "unrealized_r": 0.0,
+      "entry_reason": "XPLR Infrastructure urmează să fie achiziționată de Ares pentru 11,00 dolari pe unitate în numerar, prețul actual de 10,79 dolari oferind o oportunitate clară de arbitraj pe termen scurt până la prețul de preluare. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $). · D33 Scanner: XIFR LONG -> BUY XIFR (miză ~19.08$, R:R 1:4.5)"
+    }
+  ],
   "premarket": {
     "updated_at": "2026-12-24T14:30:43.857906+00:00",
     "risk_regime": "NORMAL",
@@ -36,80 +50,106 @@
       "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters"
     ],
     "earnings_today": [],
-    "opportunities": [],
+    "opportunities": [
+      {
+        "action": "enter",
+        "symbol": "XIFR",
+        "direction": "long",
+        "price": 10.79,
+        "prev_close": 5.51,
+        "gap_pct": 95.92,
+        "change_pct": 95.92,
+        "stake_dollars": 20.0,
+        "rr_ratio": 4.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0675,
+        "stop_price": 10.63,
+        "target_price": 11.52,
+        "expected_profit_dollars": 1.35,
+        "max_loss_dollars": 0.3,
+        "headlines": [
+          "Premarket Movers: Biggest Gainers and Losers Ahead of US Open",
+          "Why Is XPLR Infrastructure Stock Skyrocketing Thursday?",
+          "XLPR Infrastructure To Be Acquired By Ares For $11.00/Unit In Cash"
+        ],
+        "reason_ro": "XPLR Infrastructure urmează să fie achiziționată de Ares pentru 11,00 dolari pe unitate în numerar, prețul actual de 10,79 dolari oferind o oportunitate clară de arbitraj pe termen scurt până la prețul de preluare. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-24T14:41:01.615574+00:00"
+      }
+    ],
     "top_movers": [
       {
-        "symbol": "MARA",
-        "price": 4.84,
-        "prev_close": 4.56,
-        "gap_pct": 6.14,
+        "symbol": "U",
+        "price": 53.11,
+        "prev_close": 51.37,
+        "gap_pct": 3.39,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "LCID",
-        "price": 2.86,
-        "prev_close": 3.04,
-        "gap_pct": -6.08,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "SMCI",
-        "price": 27.34,
-        "prev_close": 25.97,
-        "gap_pct": 5.28,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "ASTS",
-        "price": 28.53,
-        "prev_close": 30.12,
-        "gap_pct": -5.28,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "HOOD",
-        "price": 79.23,
-        "prev_close": 75.31,
-        "gap_pct": 5.21,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "IONQ",
-        "price": 31.2,
-        "prev_close": 32.71,
-        "gap_pct": -4.62,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "HTCR",
-        "price": 2.66,
-        "prev_close": 1.1,
-        "gap_pct": 141.42,
+        "symbol": "XIFR",
+        "price": 10.79,
+        "prev_close": 5.51,
+        "gap_pct": 95.92,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "TMKR",
-        "price": 25.62,
-        "prev_close": 10.78,
-        "gap_pct": 137.69,
+        "symbol": "JUNS",
+        "price": 4.36,
+        "prev_close": 2.94,
+        "gap_pct": 48.3,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "RGP",
+        "price": 2.77,
+        "prev_close": 2.02,
+        "gap_pct": 37.13,
         "source": "alpaca_movers"
       },
       {
         "symbol": "EHGO",
-        "price": 2.81,
-        "prev_close": 1.44,
-        "gap_pct": 95.14,
+        "price": 3.77,
+        "prev_close": 2.81,
+        "gap_pct": 34.29,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "SNOU",
-        "price": 23.97,
-        "prev_close": 45.73,
-        "gap_pct": -47.58,
+        "symbol": "CMRC",
+        "price": 4.12,
+        "prev_close": 3.25,
+        "gap_pct": 26.62,
         "source": "alpaca_movers"
+      },
+      {
+        "symbol": "WYFI",
+        "price": 7.3,
+        "prev_close": 9.17,
+        "gap_pct": -20.39,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "USAX",
+        "price": 10.65,
+        "prev_close": 12.96,
+        "gap_pct": -17.82,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "SHOP",
+        "price": 183.38,
+        "prev_close": 178.45,
+        "gap_pct": 2.76,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "COIN",
+        "price": 100.64,
+        "prev_close": 98.23,
+        "gap_pct": 2.46,
+        "source": "watchlist_snapshot"
       }
     ],
-    "last_scan_at": "2026-12-24T14:29:50.755195+00:00",
+    "last_scan_at": "2026-12-24T14:40:53.814854+00:00",
     "telegram_sent_date": "2026-12-24"
   },
   "spy_start_price": 767.64,
