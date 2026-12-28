@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 521.94,
-  "total_pnl": 21.94,
+  "equity": 521.93,
+  "total_pnl": 21.93,
   "total_pnl_pct": 4.39,
-  "today_pnl": 0.17,
+  "today_pnl": 0.16,
   "today_pnl_pct": 0.03,
   "current_drawdown_pct": -0.47,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-28T12:36:14.046424-05:00",
+  "updated_at": "2026-12-28T12:36:59.975818-05:00",
   "positions": [
     {
       "symbol": "MRNA",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-28T10:13:14.103011-05:00",
       "qty": 0.0868,
       "entry_price": 230.82,
-      "current_price": 229.75,
+      "current_price": 229.615,
       "stop": 227.37,
       "initial_stop": 227.37,
-      "unrealized_pnl": -0.09,
-      "unrealized_r": -0.31,
+      "unrealized_pnl": -0.1,
+      "unrealized_r": -0.35,
       "entry_reason": "Moderna înregistrează o scădere puternică de -7.77% pe fondul știrilor despre inovații majore în oncologie care pot schimba perspectiva pe termen lung, creând o oportunitate de tip 'oversold bounce' după stabilizarea volatilității de la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: MRNA LONG -> BUY MRNA (miză ~20.01$, R:R 1:3.5)"
     },
     {
