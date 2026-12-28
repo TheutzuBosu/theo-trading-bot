@@ -1,10 +1,5 @@
 {
-  "processed_signals": [
-    "MOVER|MRNA|2026-12-28|long",
-    "MOVER|RKLB|2026-12-28|long",
-    "MOVER|U|2026-12-28|long",
-    "SPY|2026-12-24T10:11:00-05:00|long"
-  ],
+  "processed_signals": [],
   "open_trades": {},
-  "last_eod_date": "2026-12-24"
+  "last_eod_date": "2026-12-28"
 }
