@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 522.31,
-  "total_pnl": 22.31,
-  "total_pnl_pct": 4.46,
-  "today_pnl": 0.54,
-  "today_pnl_pct": 0.1,
-  "current_drawdown_pct": -0.39,
+  "equity": 522.2,
+  "total_pnl": 22.2,
+  "total_pnl_pct": 4.44,
+  "today_pnl": 0.43,
+  "today_pnl_pct": 0.08,
+  "current_drawdown_pct": -0.42,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-28T10:43:59.315568-05:00",
+  "updated_at": "2026-12-28T10:45:06.871373-05:00",
   "positions": [
     {
       "symbol": "MRNA",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-28T10:13:14.103011-05:00",
       "qty": 0.0868,
       "entry_price": 230.82,
-      "current_price": 232.725,
+      "current_price": 232.01,
       "stop": 227.37,
       "initial_stop": 227.37,
-      "unrealized_pnl": 0.17,
-      "unrealized_r": 0.55,
+      "unrealized_pnl": 0.1,
+      "unrealized_r": 0.34,
       "entry_reason": "Moderna înregistrează o scădere puternică de -7.77% pe fondul știrilor despre inovații majore în oncologie care pot schimba perspectiva pe termen lung, creând o oportunitate de tip 'oversold bounce' după stabilizarea volatilității de la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: MRNA LONG -> BUY MRNA (miză ~20.01$, R:R 1:3.5)"
     },
     {
@@ -30,11 +30,11 @@
       "entry_time": "2026-12-28T09:30:40.430331-05:00",
       "qty": 0.3636,
       "entry_price": 52.912,
-      "current_price": 53.9486,
+      "current_price": 53.82,
       "stop": 52.12,
       "initial_stop": 52.12,
-      "unrealized_pnl": 0.38,
-      "unrealized_r": 1.31,
+      "unrealized_pnl": 0.33,
+      "unrealized_r": 1.15,
       "entry_reason": "Acțiunea U înregistrează o creștere de 4,13% susținută de sentimentul pozitiv puternic din piață privind economia creatorilor și conținutul generat de utilizatori. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: U LONG -> BUY U (miză ~19.24$, R:R 1:3.5)"
     }
   ],
@@ -83,103 +83,99 @@
     "opportunities": [
       {
         "action": "enter",
-        "symbol": "MRNA",
+        "symbol": "RIVN",
         "direction": "short",
-        "price": 234.2,
-        "prev_close": 251.02,
-        "gap_pct": -6.7,
-        "change_pct": -6.7,
+        "price": 12.49,
+        "prev_close": 13.14,
+        "gap_pct": -4.98,
+        "change_pct": -4.98,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 237.71,
-        "target_price": 221.9,
+        "stop_price": 12.68,
+        "target_price": 11.83,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
-        "headlines": [
-          "Why Pfizer Stock Looks Like A Business On Sale",
-          "Moderna vs. BioNTech: Moderna's Cancer Breakthrough Changes the Equation, but Which Stock Is the Better Buy for 2027?",
-          "Apple, Delta Air Lines and a Health Care Stock on CNBC’s ‘Final Trades’"
-        ],
-        "reason_ro": "MRNA înregistrează o scădere intraday de -6.70% după știri mixte din sectorul biofarmaceutic și presiune de vânzare continuă, oferind un set-up tehnic favorabil pentru o poziție scurtă pe impulsul negativ existent. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "headlines": [],
+        "reason_ro": "RIVN înregistrează o scădere puternică de aproape 5% pe volum ridicat în sesiunea activă, continuând presiunea de vânzare fără o știre fundamentală directă, ceea ce oferă un set-up tehnic valid pentru continuarea trendului intraday de scădere. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-28T15:34:28.022353+00:00"
+        "evaluated_at": "2026-12-28T15:45:53.101833+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "MRNA",
-        "price": 234.2,
+        "price": 232.68,
         "prev_close": 251.02,
-        "gap_pct": -6.7,
+        "gap_pct": -7.31,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "LCID",
-        "price": 2.71,
+        "price": 2.69,
         "prev_close": 2.87,
-        "gap_pct": -5.75,
+        "gap_pct": -6.45,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "IONQ",
-        "price": 29.33,
+        "price": 29.13,
         "prev_close": 31.06,
-        "gap_pct": -5.57,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "LUNR",
-        "price": 9.55,
-        "prev_close": 10.07,
-        "gap_pct": -5.16,
+        "gap_pct": -6.21,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ASTS",
-        "price": 26.47,
+        "price": 26.12,
         "prev_close": 27.84,
-        "gap_pct": -4.92,
+        "gap_pct": -6.18,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "LUNR",
+        "price": 9.52,
+        "prev_close": 10.07,
+        "gap_pct": -5.51,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "RIVN",
-        "price": 12.51,
+        "price": 12.49,
         "prev_close": 13.14,
-        "gap_pct": -4.87,
+        "gap_pct": -4.98,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "BDAI",
-        "price": 2.55,
+        "price": 2.6,
         "prev_close": 1.32,
-        "gap_pct": 93.18,
+        "gap_pct": 96.97,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "CRMX",
+        "price": 2.82,
+        "prev_close": 2.0,
+        "gap_pct": 40.76,
         "source": "alpaca_movers"
       },
       {
         "symbol": "SPPL",
-        "price": 3.0,
+        "price": 2.96,
         "prev_close": 2.13,
-        "gap_pct": 40.86,
+        "gap_pct": 38.97,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "NATX",
-        "price": 30.8,
-        "prev_close": 46.72,
-        "gap_pct": -34.07,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "EHGO",
-        "price": 4.6,
-        "prev_close": 3.44,
-        "gap_pct": 33.76,
+        "symbol": "BODI",
+        "price": 2.73,
+        "prev_close": 1.96,
+        "gap_pct": 38.93,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-28T15:34:25.402170+00:00",
+    "last_scan_at": "2026-12-28T15:45:06.871377+00:00",
     "telegram_sent_date": "2026-12-28"
   },
   "spy_start_price": 767.64,
