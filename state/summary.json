@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 522.45,
-  "total_pnl": 22.45,
+  "equity": 522.46,
+  "total_pnl": 22.46,
   "total_pnl_pct": 4.49,
-  "today_pnl": 0.68,
+  "today_pnl": 0.69,
   "today_pnl_pct": 0.13,
   "current_drawdown_pct": -0.37,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-28T15:07:33.753204-05:00",
+  "updated_at": "2026-12-28T15:08:39.349719-05:00",
   "positions": [
     {
       "symbol": "MRNA",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-28T10:13:14.103011-05:00",
       "qty": 0.0868,
       "entry_price": 230.82,
-      "current_price": 232.125,
+      "current_price": 232.1937,
       "stop": 227.37,
       "initial_stop": 227.37,
-      "unrealized_pnl": 0.11,
-      "unrealized_r": 0.38,
+      "unrealized_pnl": 0.12,
+      "unrealized_r": 0.4,
       "entry_reason": "Moderna înregistrează o scădere puternică de -7.77% pe fondul știrilor despre inovații majore în oncologie care pot schimba perspectiva pe termen lung, creând o oportunitate de tip 'oversold bounce' după stabilizarea volatilității de la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: MRNA LONG -> BUY MRNA (miză ~20.01$, R:R 1:3.5)"
     },
     {
@@ -30,11 +30,11 @@
       "entry_time": "2026-12-28T13:12:29.735183-05:00",
       "qty": 0.3624,
       "entry_price": 53.866,
-      "current_price": 54.44,
+      "current_price": 54.34,
       "stop": 53.05,
       "initial_stop": 53.05,
-      "unrealized_pnl": 0.21,
-      "unrealized_r": 0.7,
+      "unrealized_pnl": 0.17,
+      "unrealized_r": 0.58,
       "entry_reason": "RKLB înregistrează o scădere de -4.69% pe fondul unor știri pozitive pe termen lung și recomandări de cumpărare aproape de nivelul de 56$, oferind o oportunitate de intrare long la un preț mai bun după o corectare intraday. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: RKLB LONG -> BUY RKLB (miză ~19.52$, R:R 1:3.5)"
     },
     {
@@ -43,11 +43,11 @@
       "entry_time": "2026-12-28T09:30:40.430331-05:00",
       "qty": 0.3636,
       "entry_price": 52.912,
-      "current_price": 53.92,
+      "current_price": 54.02,
       "stop": 52.12,
       "initial_stop": 52.12,
-      "unrealized_pnl": 0.37,
-      "unrealized_r": 1.27,
+      "unrealized_pnl": 0.4,
+      "unrealized_r": 1.4,
       "entry_reason": "Acțiunea U înregistrează o creștere de 4,13% susținută de sentimentul pozitiv puternic din piață privind economia creatorilor și conținutul generat de utilizatori. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: U LONG -> BUY U (miză ~19.24$, R:R 1:3.5)"
     }
   ],
@@ -97,77 +97,49 @@
       {
         "action": "enter",
         "symbol": "MRNA",
-        "direction": "short",
-        "price": 231.37,
+        "direction": "long",
+        "price": 232.19,
         "prev_close": 251.02,
-        "gap_pct": -7.83,
-        "change_pct": -7.83,
+        "gap_pct": -7.5,
+        "change_pct": -7.5,
         "stake_dollars": 15.0,
-        "rr_ratio": 3.5,
+        "rr_ratio": 4.5,
         "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 234.84,
-        "target_price": 219.22,
-        "expected_profit_dollars": 0.79,
+        "target_pct": 0.0675,
+        "stop_price": 228.71,
+        "target_price": 247.86,
+        "expected_profit_dollars": 1.01,
         "max_loss_dollars": 0.22,
         "headlines": [
           "Moderna, Recordati Post Positive Results for Rare Metabolic Disorder",
           "How Moderna stock soared 750% to become the S&P 500's top performer",
           "Moderna-Merck Cancer Vaccine Shows Potential Beyond Melanoma, Bladder Cancer, Piper Sandler Says"
         ],
-        "reason_ro": "Acțiunea MRNA înregistrează o scădere intraday puternică de -7.83%, în ciuda știrilor pozitive mixte despre vaccinul împotriva cancerului, indicând o presiune masivă la vânzare și lipsa unui impuls de cumpărare pe termen scurt. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "Moderna înregistrează o scădere de -7.50% în cadrul sesiunii, dar beneficiază de rezultate pozitive pentru o tulburare metabolică rară și date promițătoare privind vaccinul anticancer realizat în parteneriat cu Merck, oferind o oportunitate de tip 'buy the dip' pe un catalizator fundamental solid. Intrare LONG cu miză 15 $, Risc:Reward 1:4.5 (risc -0.22 $ / țintă profit +1.01 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-28T19:57:38.846945+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "RIVN",
-        "direction": "short",
-        "price": 12.62,
-        "prev_close": 13.14,
-        "gap_pct": -4.03,
-        "change_pct": -4.03,
-        "stake_dollars": 15.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 12.81,
-        "target_price": 11.96,
-        "expected_profit_dollars": 0.79,
-        "max_loss_dollars": 0.22,
-        "headlines": [],
-        "reason_ro": "RIVN înregistrează o scădere intraday de -4.03% pe volum puternic, continuând un trend tehnic descendent clar în timpul sesiunii active. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-28T19:58:10.196653+00:00"
+        "evaluated_at": "2026-12-28T20:08:40.729015+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "MRNA",
-        "price": 231.37,
+        "price": 232.19,
         "prev_close": 251.02,
-        "gap_pct": -7.83,
+        "gap_pct": -7.5,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "IONQ",
-        "price": 29.5,
+        "price": 29.54,
         "prev_close": 31.06,
-        "gap_pct": -5.04,
+        "gap_pct": -4.89,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "LUNR",
-        "price": 9.6,
+        "price": 9.58,
         "prev_close": 10.07,
-        "gap_pct": -4.72,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "ASTS",
-        "price": 26.54,
-        "prev_close": 27.84,
-        "gap_pct": -4.67,
+        "gap_pct": -4.87,
         "source": "watchlist_snapshot"
       },
       {
@@ -178,42 +150,49 @@
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "RIVN",
-        "price": 12.62,
-        "prev_close": 13.14,
-        "gap_pct": -4.03,
+        "symbol": "ASTS",
+        "price": 26.66,
+        "prev_close": 27.84,
+        "gap_pct": -4.26,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "SHOP",
+        "price": 173.34,
+        "prev_close": 180.13,
+        "gap_pct": -3.77,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "BDAI",
-        "price": 2.57,
+        "price": 2.52,
         "prev_close": 1.32,
-        "gap_pct": 94.36,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "CRMX",
-        "price": 2.97,
-        "prev_close": 2.0,
-        "gap_pct": 48.5,
+        "gap_pct": 90.91,
         "source": "alpaca_movers"
       },
       {
         "symbol": "BODI",
-        "price": 2.88,
-        "prev_close": 1.97,
-        "gap_pct": 46.56,
+        "price": 2.97,
+        "prev_close": 1.96,
+        "gap_pct": 51.15,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "CRMX",
+        "price": 2.85,
+        "prev_close": 2.0,
+        "gap_pct": 42.5,
         "source": "alpaca_movers"
       },
       {
         "symbol": "NATX",
-        "price": 30.33,
+        "price": 30.53,
         "prev_close": 46.72,
-        "gap_pct": -35.08,
+        "gap_pct": -34.65,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-28T19:57:37.884667+00:00",
+    "last_scan_at": "2026-12-28T20:08:39.349723+00:00",
     "telegram_sent_date": "2026-12-28"
   },
   "spy_start_price": 767.64,
