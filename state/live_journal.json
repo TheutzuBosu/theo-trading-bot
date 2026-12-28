@@ -1,5 +1,6 @@
 {
   "processed_signals": [
+    "MOVER|MRNA|2026-12-28|long",
     "MOVER|U|2026-12-28|long",
     "SPY|2026-12-24T10:11:00-05:00|long"
   ],
@@ -29,7 +30,7 @@
       "initial_risk_dollars": 0.288,
       "equity_at_entry": 521.77,
       "partial_done": false,
-      "last_price": 53.99,
+      "last_price": 53.88,
       "entry_reason": "Acțiunea U înregistrează o creștere de 4,13% susținută de sentimentul pozitiv puternic din piață privind economia creatorilor și conținutul generat de utilizatori. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: U LONG -> BUY U (miză ~19.24$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 0.0,
@@ -42,6 +43,46 @@
         "vol_ratio_14d": 1.5,
         "day_of_week": 0.0,
         "cost_to_risk": 0.038
+      }
+    },
+    "MRNA": {
+      "trade_id": "theo-MRNA-L-202612281013",
+      "signal_symbol": "MRNA",
+      "signal_direction": "long",
+      "exec_symbol": "MRNA",
+      "exec_direction": "long",
+      "leverage": 1,
+      "signal_time": "2026-12-28T10:13:14.103011-05:00",
+      "entry_time": "2026-12-28T10:13:14.103011-05:00",
+      "entry_price": 230.82,
+      "qty": 0.0868,
+      "qty0": 0.0868,
+      "signal_entry_price": 230.82,
+      "signal_stop": 227.37,
+      "signal_initial_stop": 227.37,
+      "signal_target": 242.93,
+      "signal_stop_after_target": 232.55,
+      "exec_stop": 227.37,
+      "exec_initial_stop": 227.37,
+      "exec_target": 242.58,
+      "stop_order_id": "458886aa-1bf1-4bc8-baa2-dbe63442e009",
+      "stop_seq": 0,
+      "initial_risk_dollars": 0.2995,
+      "equity_at_entry": 522.13,
+      "partial_done": false,
+      "last_price": 230.82,
+      "entry_reason": "Moderna înregistrează o scădere puternică de -7.77% pe fondul știrilor despre inovații majore în oncologie care pot schimba perspectiva pe termen lung, creând o oportunitate de tip 'oversold bounce' după stabilizarea volatilității de la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: MRNA LONG -> BUY MRNA (miză ~20.01$, R:R 1:3.5)",
+      "features": {
+        "minute_of_day": 43.0,
+        "dist_from_band_bps": 388.5,
+        "dist_from_vwap_bps": -233.1,
+        "rv_30m": 0.0075,
+        "sigma_14d": 0.015,
+        "overnight_gap_bps": -777.0,
+        "ret_since_open_bps": -777.0,
+        "vol_ratio_14d": 1.5,
+        "day_of_week": 0.0,
+        "cost_to_risk": 0.0087
       }
     }
   },
