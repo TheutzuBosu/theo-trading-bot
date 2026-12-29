@@ -18,11 +18,11 @@
     "entry_time": "2026-12-29T09:30:45.841468-05:00",
     "qty": 0.0838,
     "entry_price": 234.804,
-    "current_price": 248.81,
+    "current_price": 248.305,
     "stop": 231.28,
     "initial_stop": 231.28,
-    "unrealized_pnl": 1.17,
-    "unrealized_r": 3.97,
+    "unrealized_pnl": 1.13,
+    "unrealized_r": 3.83,
     "entry_reason": "MRNA înregistrează o scădere puternică de -6.46% pe fondul unor sentimente negative de piață și articole prudente, creând premisele unui set-up tehnic de tip 'oversold bounce' conform lecțiilor anterioare. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $). · D33 Scanner: MRNA LONG -> BUY MRNA (miză ~19.66$, R:R 1:4.5)"
   }
 ]
