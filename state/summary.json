@@ -9,7 +9,7 @@
   "today_pnl_pct": -0.04,
   "current_drawdown_pct": -0.38,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-29T13:41:07.879731-05:00",
+  "updated_at": "2026-12-29T13:42:01.549616-05:00",
   "positions": [
     {
       "symbol": "ARM",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-29T11:35:38.988266-05:00",
       "qty": 0.1095,
       "entry_price": 182.742,
-      "current_price": 181.15,
+      "current_price": 181.1,
       "stop": 180.0,
       "initial_stop": 180.0,
-      "unrealized_pnl": -0.17,
-      "unrealized_r": -0.58,
+      "unrealized_pnl": -0.18,
+      "unrealized_r": -0.6,
       "entry_reason": "Declarația CEO-ului Cloudflare privind cererea masivă de CPU-uri pentru agenții AI (de 40x mai mare) oferă un catalizator fundamental puternic pentru Arm, compensând scăderea matinală și oferind o oportunitate de cumpărare în dip la un preț atractiv. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: ARM LONG -> BUY ARM (miză ~20.01$, R:R 1:3.5)"
     },
     {
@@ -30,11 +30,11 @@
       "entry_time": "2026-12-29T09:30:45.841468-05:00",
       "qty": 0.0419,
       "entry_price": 234.804,
-      "current_price": 250.7034,
+      "current_price": 250.92,
       "stop": 236.57,
       "initial_stop": 231.28,
-      "unrealized_pnl": 0.67,
-      "unrealized_r": 2.26,
+      "unrealized_pnl": 0.68,
+      "unrealized_r": 2.29,
       "entry_reason": "MRNA înregistrează o scădere puternică de -6.46% pe fondul unor sentimente negative de piață și articole prudente, creând premisele unui set-up tehnic de tip 'oversold bounce' conform lecțiilor anterioare. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $). · D33 Scanner: MRNA LONG -> BUY MRNA (miză ~19.66$, R:R 1:4.5)"
     }
   ],
@@ -72,37 +72,37 @@
         "prev_close": 29.55,
         "gap_pct": 7.68,
         "change_pct": 7.68,
-        "stake_dollars": 20.0,
+        "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
         "stop_price": 31.34,
         "target_price": 33.49,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
+        "expected_profit_dollars": 0.79,
+        "max_loss_dollars": 0.22,
         "headlines": [
           "Company News for Dec 29, 2026",
           "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Slip as Trump Faces Backlash on Cuba Attacks — IONQ and SKHY in Focus (UPDATED)",
           "IonQ Stock Climbs as S&P MidCap 400 Entry Set for Jan. 4"
         ],
-        "reason_ro": "IonQ înregistrează o creștere solidă de peste 7% susținută de anunțul oficial privind includerea în indicele S&P MidCap 400 începând cu 4 ianuarie, menținând un impuls intraday pozitiv după trecerea primelor 15 minute de la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "IonQ urcă puternic pe fondul anunțului oficial de includere în indicele S&P MidCap 400 începând cu 4 ianuarie, beneficiind de un impuls tehnic validat și interes instituțional ridicat. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-29T18:31:38.095524+00:00"
+        "evaluated_at": "2026-12-29T18:42:02.784347+00:00"
       },
       {
         "action": "enter",
         "symbol": "MRNA",
         "direction": "long",
-        "price": 251.08,
+        "price": 250.81,
         "prev_close": 234.81,
-        "gap_pct": 6.93,
-        "change_pct": 6.93,
+        "gap_pct": 6.82,
+        "change_pct": 6.82,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 247.31,
-        "target_price": 264.26,
+        "stop_price": 247.05,
+        "target_price": 263.98,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -110,24 +110,24 @@
           "Moderna stock jumps 7% after court ruling spares $1.3B patent payout",
           "Moderna Soars 7% as Appeals Court Spares It $1.3 Billion COVID Vaccine Patent Payment"
         ],
-        "reason_ro": "Moderna (MRNA) a câștigat un proces important în instanța de apel, fiind scutită de o plată contingentă de 1,3 miliarde de dolari legată de brevete, veste ce a impulsionat acțiunea cu peste 6.9% în sesiunea principală. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "Moderna (MRNA) crește cu peste 6.8% după o decizie favorabilă a instanței care o scutește de o plată de 1.3 miliarde de dolari reprezentând redevențe pentru brevetele vaccinului COVID-19. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-29T18:31:50.299413+00:00"
+        "evaluated_at": "2026-12-29T18:42:13.474889+00:00"
       },
       {
         "action": "enter",
         "symbol": "MU",
         "direction": "short",
-        "price": 715.29,
+        "price": 715.74,
         "prev_close": 744.39,
-        "gap_pct": -3.91,
-        "change_pct": -3.91,
+        "gap_pct": -3.85,
+        "change_pct": -3.85,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 726.02,
-        "target_price": 677.74,
+        "stop_price": 726.48,
+        "target_price": 678.16,
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
         "headlines": [
@@ -135,34 +135,9 @@
           "SanDisk Has $10.5B Left in Buybacks—Here’s the Contrarian Math",
           "Apple Wants CXMT Chips, and The Pentagon Just Took It Off the China Military List"
         ],
-        "reason_ro": "Micron (MU) scade cu 3.91% pe fondul avertismentelor că prețurile NAND ar putea scădea cu 8% trimestrul viitor și al concurenței ridicate din partea SanDisk, creând un impuls negativ intraday favorabil pentru poziții short. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "Acțiunea MU înregistrează o scădere puternică de -3.85%, influențată de perspectivele nefavorabile privind prețurile NAND și competiția acerbă din sector, oferind o oportunitate de sell pe continuarea trendului intraday. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-29T18:32:01.336582+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "ARM",
-        "direction": "short",
-        "price": 181.3,
-        "prev_close": 187.07,
-        "gap_pct": -3.08,
-        "change_pct": -3.08,
-        "stake_dollars": 15.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 184.02,
-        "target_price": 171.78,
-        "expected_profit_dollars": 0.79,
-        "max_loss_dollars": 0.22,
-        "headlines": [
-          "Arm Is Up 63% in 2026 but Still 59% Below Its High: Take Profits, or Buy More?",
-          "Arm (ARM) Stock Looks Fully Priced On Its AGI CPU Push",
-          "OpenAI Reportedly Burned $13.5 Billion and “They Need the Money.” Arm Is SoftBank’s Collateral"
-        ],
-        "reason_ro": "Acțiunea ARM scade cu 3.08% pe fondul știrilor mixte privind evaluarea completă pe segmentul AGI și presiunile legate de poziția sa ca garanție pentru SoftBank, oferind un impuls intraday descendent. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-29T18:32:14.210303+00:00"
+        "evaluated_at": "2026-12-29T18:42:47.632529+00:00"
       }
     ],
     "top_movers": [
@@ -175,69 +150,69 @@
       },
       {
         "symbol": "MRNA",
-        "price": 251.08,
+        "price": 250.81,
         "prev_close": 234.81,
-        "gap_pct": 6.93,
+        "gap_pct": 6.82,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "UPST",
-        "price": 16.98,
+        "price": 16.96,
         "prev_close": 17.86,
-        "gap_pct": -4.93,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "MU",
-        "price": 715.29,
-        "prev_close": 744.39,
-        "gap_pct": -3.91,
+        "gap_pct": -4.98,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "MARA",
-        "price": 4.76,
+        "price": 4.75,
         "prev_close": 4.94,
-        "gap_pct": -3.64,
+        "gap_pct": -3.95,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "MU",
+        "price": 715.74,
+        "prev_close": 744.39,
+        "gap_pct": -3.85,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ARM",
-        "price": 181.3,
+        "price": 181.2,
         "prev_close": 187.07,
-        "gap_pct": -3.08,
+        "gap_pct": -3.14,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "AUC",
-        "price": 2.51,
+        "price": 2.54,
         "prev_close": 1.47,
-        "gap_pct": 70.75,
+        "gap_pct": 72.79,
         "source": "alpaca_movers"
       },
       {
         "symbol": "MAAS",
-        "price": 11.21,
+        "price": 11.14,
         "prev_close": 20.33,
-        "gap_pct": -44.86,
+        "gap_pct": -45.2,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "CRMX",
-        "price": 4.04,
-        "prev_close": 2.81,
-        "gap_pct": 43.59,
+        "symbol": "CSAI",
+        "price": 3.71,
+        "prev_close": 2.58,
+        "gap_pct": 43.8,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "VAI",
-        "price": 3.88,
-        "prev_close": 2.75,
-        "gap_pct": 41.09,
+        "symbol": "CCOI",
+        "price": 2.71,
+        "prev_close": 4.18,
+        "gap_pct": -35.05,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-29T18:31:36.812703+00:00",
+    "last_scan_at": "2026-12-29T18:42:01.549620+00:00",
     "telegram_sent_date": "2026-12-29"
   },
   "spy_start_price": 767.64,
