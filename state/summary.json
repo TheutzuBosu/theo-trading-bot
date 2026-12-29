@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 523.28,
-  "total_pnl": 23.28,
-  "total_pnl_pct": 4.66,
-  "today_pnl": 0.64,
-  "today_pnl_pct": 0.12,
-  "current_drawdown_pct": -0.21,
+  "equity": 523.17,
+  "total_pnl": 23.17,
+  "total_pnl_pct": 4.63,
+  "today_pnl": 0.53,
+  "today_pnl_pct": 0.1,
+  "current_drawdown_pct": -0.23,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-29T10:31:01.171294-05:00",
+  "updated_at": "2026-12-29T10:32:09.290771-05:00",
   "positions": [
     {
       "symbol": "IONQ",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-29T09:30:45.841468-05:00",
       "qty": 0.5981,
       "entry_price": 33.082,
-      "current_price": 33.725,
+      "current_price": 33.575,
       "stop": 32.59,
       "initial_stop": 32.59,
-      "unrealized_pnl": 0.38,
-      "unrealized_r": 1.31,
+      "unrealized_pnl": 0.29,
+      "unrealized_r": 1.0,
       "entry_reason": "IonQ înregistrează o creștere solidă susținută de anunțul oficial privind includerea în indicele S&P MidCap 400 începând cu 4 ianuarie 2027, un catalizator instituțional puternic care atrage fluxuri importante de capital. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: IONQ LONG -> BUY IONQ (miză ~19.66$, R:R 1:3.5)"
     },
     {
@@ -30,11 +30,11 @@
       "entry_time": "2026-12-29T09:30:45.841468-05:00",
       "qty": 0.0838,
       "entry_price": 234.804,
-      "current_price": 244.24,
+      "current_price": 244.275,
       "stop": 231.28,
       "initial_stop": 231.28,
       "unrealized_pnl": 0.79,
-      "unrealized_r": 2.68,
+      "unrealized_r": 2.69,
       "entry_reason": "MRNA înregistrează o scădere puternică de -6.46% pe fondul unor sentimente negative de piață și articole prudente, creând premisele unui set-up tehnic de tip 'oversold bounce' conform lecțiilor anterioare. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $). · D33 Scanner: MRNA LONG -> BUY MRNA (miză ~19.66$, R:R 1:4.5)"
     },
     {
@@ -43,11 +43,11 @@
       "entry_time": "2026-12-29T10:11:13.543745-05:00",
       "qty": 0.3564,
       "entry_price": 56.154,
-      "current_price": 56.23,
+      "current_price": 56.18,
       "stop": 55.31,
       "initial_stop": 55.31,
-      "unrealized_pnl": 0.03,
-      "unrealized_r": 0.09,
+      "unrealized_pnl": 0.01,
+      "unrealized_r": 0.03,
       "entry_reason": "RKLB înregistrează un impuls intraday pozitiv susținut de discuțiile despre potențiala achiziție Iridium și interesul ridicat pentru acțiunile din sectorul spațial, depășind zona de zgomot de la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: RKLB LONG -> BUY RKLB (miză ~20.00$, R:R 1:3.5)"
     }
   ],
@@ -81,16 +81,16 @@
         "action": "enter",
         "symbol": "IONQ",
         "direction": "long",
-        "price": 33.4,
+        "price": 33.73,
         "prev_close": 29.55,
-        "gap_pct": 13.03,
-        "change_pct": 13.03,
+        "gap_pct": 14.15,
+        "change_pct": 14.15,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 32.9,
-        "target_price": 35.15,
+        "stop_price": 33.22,
+        "target_price": 35.5,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -98,24 +98,24 @@
           "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Slip as Trump Faces Backlash on Cuba Attacks — IONQ and SKHY in Focus (UPDATED)",
           "IonQ Stock Climbs as S&P MidCap 400 Entry Set for Jan. 4"
         ],
-        "reason_ro": "IONQ înregistrează o creștere solidă de peste 13% susținută de știrea intrării în indicele S&P MidCap 400 începând cu 4 ianuarie, beneficiind de un impuls intraday puternic după deschiderea sesiunii. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "IonQ înregistrează o creștere solidă de peste 14% susținută de anunțul oficial privind intrarea în indicele S&P MidCap 400 începând cu 4 ianuarie 2027. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-29T15:22:10.926455+00:00"
+        "evaluated_at": "2026-12-29T15:32:10.999350+00:00"
       },
       {
         "action": "enter",
         "symbol": "ASTS",
         "direction": "long",
-        "price": 27.41,
+        "price": 27.76,
         "prev_close": 26.51,
-        "gap_pct": 3.41,
-        "change_pct": 3.41,
+        "gap_pct": 4.72,
+        "change_pct": 4.72,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 27.0,
-        "target_price": 28.85,
+        "stop_price": 27.34,
+        "target_price": 29.22,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -123,84 +123,109 @@
           "6 Space Stocks, Ranked From Best to Worst for 2027",
           "Elon Musk’s Starlink Is Getting Too Big for Europe’s Telecom Giants, Warns Ericsson CEO — Says SpaceX’s Service Is Going to Have ‘Enormous Scale’"
         ],
-        "reason_ro": "ASTS înregistrează o creștere intraday de 3.41% susținută de interesul instituțional (Steve Grasso cumpără în ciuda competiției SpaceX) și discuțiile ample din piață despre dominația serviciilor de tip satelit. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "Investitorul instituțional Steve Grasso achiziționează acțiuni ASTS în ciuda competiției SpaceX, alimentând interesul speculativ și un impuls intraday pozitiv de +4.72% după depășirea primei 15 minute din sesiune. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-29T15:22:16.780971+00:00"
+        "evaluated_at": "2026-12-29T15:32:18.665090+00:00"
+      },
+      {
+        "action": "enter",
+        "symbol": "RKLB",
+        "direction": "long",
+        "price": 56.21,
+        "prev_close": 54.2,
+        "gap_pct": 3.7,
+        "change_pct": 3.7,
+        "stake_dollars": 20.0,
+        "rr_ratio": 3.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0525,
+        "stop_price": 55.37,
+        "target_price": 59.16,
+        "expected_profit_dollars": 1.05,
+        "max_loss_dollars": 0.3,
+        "headlines": [
+          "US Stock Market Today: S&P 500 Futures Edge Lower As Higher Rates Tighten Screws",
+          "If Wall Street Is Right, This Is Where Rocket Lab Stock Will Be at the End of 2027",
+          "Can RKLB's Iridium Acquisition Transform Its Satellite Services?"
+        ],
+        "reason_ro": "RKLB înregistrează un impuls pozitiv susținut și discuții active privind achiziția Iridium și poziționarea strategică pe termen lung în sectorul spațial. Sesiunea NYSE este deschisă și zgomotul de pre-market a trecut, oferind un set-up tehnic favorabil pentru continuarea creșterii intraday. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-29T15:32:40.504756+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "IONQ",
-        "price": 33.4,
+        "price": 33.73,
         "prev_close": 29.55,
-        "gap_pct": 13.03,
+        "gap_pct": 14.15,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ASTS",
-        "price": 27.41,
+        "price": 27.76,
         "prev_close": 26.51,
-        "gap_pct": 3.41,
+        "gap_pct": 4.72,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "MRNA",
-        "price": 242.65,
+        "price": 244.1,
         "prev_close": 234.81,
-        "gap_pct": 3.34,
+        "gap_pct": 3.96,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "RDW",
-        "price": 6.34,
+        "price": 6.38,
         "prev_close": 6.15,
-        "gap_pct": 3.09,
+        "gap_pct": 3.74,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "RKLB",
+        "price": 56.21,
+        "prev_close": 54.2,
+        "gap_pct": 3.7,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "CRMX",
-        "price": 4.16,
+        "price": 4.33,
         "prev_close": 2.81,
-        "gap_pct": 48.04,
+        "gap_pct": 53.93,
         "source": "alpaca_movers"
       },
       {
         "symbol": "AUC",
-        "price": 2.05,
+        "price": 2.13,
         "prev_close": 1.47,
-        "gap_pct": 39.46,
+        "gap_pct": 44.9,
         "source": "alpaca_movers"
       },
       {
         "symbol": "SGLY",
-        "price": 6.98,
+        "price": 6.95,
         "prev_close": 5.09,
-        "gap_pct": 37.13,
+        "gap_pct": 36.54,
         "source": "alpaca_movers"
       },
       {
         "symbol": "MAAS",
-        "price": 13.23,
+        "price": 13.48,
         "prev_close": 20.33,
-        "gap_pct": -34.92,
+        "gap_pct": -33.69,
         "source": "alpaca_movers"
       },
       {
         "symbol": "IONZ",
-        "price": 11.18,
+        "price": 10.99,
         "prev_close": 15.27,
-        "gap_pct": -26.78,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "ETS",
-        "price": 2.31,
-        "prev_close": 3.1,
-        "gap_pct": -25.48,
+        "gap_pct": -28.03,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-29T15:22:08.816934+00:00",
+    "last_scan_at": "2026-12-29T15:32:09.290774+00:00",
     "telegram_sent_date": "2026-12-29"
   },
   "spy_start_price": 767.64,
