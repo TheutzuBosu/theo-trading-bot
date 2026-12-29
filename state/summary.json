@@ -9,7 +9,7 @@
   "today_pnl_pct": -0.08,
   "current_drawdown_pct": -0.41,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-29T14:42:39.488669-05:00",
+  "updated_at": "2026-12-29T14:43:45.151656-05:00",
   "positions": [
     {
       "symbol": "MRNA",
@@ -17,7 +17,7 @@
       "entry_time": "2026-12-29T09:30:45.841468-05:00",
       "qty": 0.0419,
       "entry_price": 234.804,
-      "current_price": 248.965,
+      "current_price": 248.9871,
       "stop": 236.57,
       "initial_stop": 231.28,
       "unrealized_pnl": 0.59,
