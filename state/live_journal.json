@@ -8,47 +8,6 @@
     "MOVER|RDW|2026-12-29|long",
     "MOVER|RKLB|2026-12-29|long"
   ],
-  "open_trades": {
-    "MRNA": {
-      "trade_id": "theo-MRNA-L-202612290930",
-      "signal_symbol": "MRNA",
-      "signal_direction": "long",
-      "exec_symbol": "MRNA",
-      "exec_direction": "long",
-      "leverage": 1,
-      "signal_time": "2026-12-29T09:30:45.841468-05:00",
-      "entry_time": "2026-12-29T09:30:45.841468-05:00",
-      "entry_price": 234.804,
-      "qty": 0.0419,
-      "qty0": 0.0838,
-      "signal_entry_price": 234.8,
-      "signal_stop": 236.57,
-      "signal_initial_stop": 231.28,
-      "signal_target": 250.65,
-      "signal_stop_after_target": 236.57,
-      "exec_stop": 236.57,
-      "exec_initial_stop": 231.28,
-      "exec_target": 250.46,
-      "stop_order_id": "d6786a62-2768-4420-9c15-23f54fc6e265",
-      "stop_seq": 1,
-      "initial_risk_dollars": 0.2953,
-      "equity_at_entry": 522.64,
-      "partial_done": true,
-      "last_price": 252.15,
-      "entry_reason": "MRNA înregistrează o scădere puternică de -6.46% pe fondul unor sentimente negative de piață și articole prudente, creând premisele unui set-up tehnic de tip 'oversold bounce' conform lecțiilor anterioare. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $). · D33 Scanner: MRNA LONG -> BUY MRNA (miză ~19.66$, R:R 1:4.5)",
-      "features": {
-        "minute_of_day": 0.0,
-        "dist_from_band_bps": 323.0,
-        "dist_from_vwap_bps": -193.8,
-        "rv_30m": 0.0075,
-        "sigma_14d": 0.015,
-        "overnight_gap_bps": -646.0,
-        "ret_since_open_bps": -646.0,
-        "vol_ratio_14d": 1.5,
-        "day_of_week": 1.0,
-        "cost_to_risk": 0.0085
-      }
-    }
-  },
+  "open_trades": {},
   "last_eod_date": "2026-12-28"
 }
