@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 523.22,
-  "total_pnl": 23.22,
-  "total_pnl_pct": 4.64,
-  "today_pnl": 0.58,
-  "today_pnl_pct": 0.11,
-  "current_drawdown_pct": -0.22,
+  "equity": 523.16,
+  "total_pnl": 23.16,
+  "total_pnl_pct": 4.63,
+  "today_pnl": 0.52,
+  "today_pnl_pct": 0.1,
+  "current_drawdown_pct": -0.23,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-29T10:09:59.689245-05:00",
+  "updated_at": "2026-12-29T10:11:13.543745-05:00",
   "positions": [
     {
       "symbol": "ASTS",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-29T09:49:57.985073-05:00",
       "qty": 0.7068,
       "entry_price": 27.824,
-      "current_price": 27.6299,
+      "current_price": 27.515,
       "stop": 27.4,
       "initial_stop": 27.4,
-      "unrealized_pnl": -0.14,
-      "unrealized_r": -0.46,
+      "unrealized_pnl": -0.22,
+      "unrealized_r": -0.73,
       "entry_reason": "Acțiunea ASTS înregistrează o revenire puternică intraday de +4.68% susținută de interesul instituțional și achizițiile făcute de investitori cunoscuți, în ciuda competiției din piață. Având în vedere lecțiile anterioare, oferim poziției suficient timp și spațiu de evoluție pentru a maximiza profitul din impulsul actual. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $). · D33 Scanner: ASTS LONG -> BUY ASTS (miză ~19.66$, R:R 1:4.5)"
     },
     {
@@ -30,11 +30,11 @@
       "entry_time": "2026-12-29T09:30:45.841468-05:00",
       "qty": 0.5981,
       "entry_price": 33.082,
-      "current_price": 33.7092,
+      "current_price": 33.72,
       "stop": 32.59,
       "initial_stop": 32.59,
       "unrealized_pnl": 0.38,
-      "unrealized_r": 1.27,
+      "unrealized_r": 1.3,
       "entry_reason": "IonQ înregistrează o creștere solidă susținută de anunțul oficial privind includerea în indicele S&P MidCap 400 începând cu 4 ianuarie 2027, un catalizator instituțional puternic care atrage fluxuri importante de capital. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: IONQ LONG -> BUY IONQ (miză ~19.66$, R:R 1:3.5)"
     },
     {
@@ -43,12 +43,25 @@
       "entry_time": "2026-12-29T09:30:45.841468-05:00",
       "qty": 0.0838,
       "entry_price": 234.804,
-      "current_price": 242.15,
+      "current_price": 242.275,
       "stop": 231.28,
       "initial_stop": 231.28,
-      "unrealized_pnl": 0.62,
-      "unrealized_r": 2.08,
+      "unrealized_pnl": 0.63,
+      "unrealized_r": 2.12,
       "entry_reason": "MRNA înregistrează o scădere puternică de -6.46% pe fondul unor sentimente negative de piață și articole prudente, creând premisele unui set-up tehnic de tip 'oversold bounce' conform lecțiilor anterioare. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $). · D33 Scanner: MRNA LONG -> BUY MRNA (miză ~19.66$, R:R 1:4.5)"
+    },
+    {
+      "symbol": "RKLB",
+      "direction": "long",
+      "entry_time": "2026-12-29T10:11:13.543745-05:00",
+      "qty": 0.3564,
+      "entry_price": 56.154,
+      "current_price": 56.1469,
+      "stop": 55.31,
+      "initial_stop": 55.31,
+      "unrealized_pnl": -0.0,
+      "unrealized_r": -0.01,
+      "entry_reason": "RKLB înregistrează un impuls intraday pozitiv susținut de discuțiile despre potențiala achiziție Iridium și interesul ridicat pentru acțiunile din sectorul spațial, depășind zona de zgomot de la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: RKLB LONG -> BUY RKLB (miză ~20.00$, R:R 1:3.5)"
     }
   ],
   "premarket": {
@@ -79,18 +92,43 @@
     "opportunities": [
       {
         "action": "enter",
+        "symbol": "IONQ",
+        "direction": "long",
+        "price": 33.82,
+        "prev_close": 29.55,
+        "gap_pct": 14.45,
+        "change_pct": 14.45,
+        "stake_dollars": 20.0,
+        "rr_ratio": 3.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0525,
+        "stop_price": 33.31,
+        "target_price": 35.6,
+        "expected_profit_dollars": 1.05,
+        "max_loss_dollars": 0.3,
+        "headlines": [
+          "Company News for Dec 29, 2026",
+          "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Slip as Trump Faces Backlash on Cuba Attacks — IONQ and SKHY in Focus (UPDATED)",
+          "IonQ Stock Climbs as S&P MidCap 400 Entry Set for Jan. 4"
+        ],
+        "reason_ro": "IONQ înregistrează o creștere solidă de peste 14% susținută de includerea viitoare în indicele S&P MidCap 400 începând cu 4 ianuarie, având un impuls intraday puternic după trecerea primelor 15 minute ale sesiunii. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-29T15:11:25.547756+00:00"
+      },
+      {
+        "action": "enter",
         "symbol": "ASTS",
         "direction": "long",
-        "price": 27.92,
+        "price": 27.6,
         "prev_close": 26.51,
-        "gap_pct": 5.32,
-        "change_pct": 5.32,
+        "gap_pct": 4.11,
+        "change_pct": 4.11,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 27.5,
-        "target_price": 29.39,
+        "stop_price": 27.19,
+        "target_price": 29.05,
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
         "headlines": [
@@ -98,84 +136,109 @@
           "6 Space Stocks, Ranked From Best to Worst for 2027",
           "Elon Musk’s Starlink Is Getting Too Big for Europe’s Telecom Giants, Warns Ericsson CEO — Says SpaceX’s Service Is Going to Have ‘Enormous Scale’"
         ],
-        "reason_ro": "Acțiunea ASTS înregistrează un impuls intraday puternic (+5.32%), susținut de interesul instituțional și discuțiile din piață privind poziționarea în fața competiției SpaceX, oferind o oportunitate validă de continuare long după stabilizarea de la deschidere. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "Investitorul instituțional Steve Grasso achiziționează acțiuni ASTS în ciuda competiției SpaceX, alimentând interesul de cumpărare în piață după o corecție majoră, oferind un impuls intraday favorabil pentru o poziție long. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-29T15:00:52.744067+00:00"
+        "evaluated_at": "2026-12-29T15:11:36.640803+00:00"
+      },
+      {
+        "action": "enter",
+        "symbol": "RKLB",
+        "direction": "long",
+        "price": 56.33,
+        "prev_close": 54.2,
+        "gap_pct": 3.92,
+        "change_pct": 3.92,
+        "stake_dollars": 20.0,
+        "rr_ratio": 3.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0525,
+        "stop_price": 55.49,
+        "target_price": 59.29,
+        "expected_profit_dollars": 1.05,
+        "max_loss_dollars": 0.3,
+        "headlines": [
+          "US Stock Market Today: S&P 500 Futures Edge Lower As Higher Rates Tighten Screws",
+          "If Wall Street Is Right, This Is Where Rocket Lab Stock Will Be at the End of 2027",
+          "Can RKLB's Iridium Acquisition Transform Its Satellite Services?"
+        ],
+        "reason_ro": "RKLB înregistrează un impuls intraday pozitiv susținut de discuțiile despre potențiala achiziție Iridium și interesul ridicat pentru acțiunile din sectorul spațial, depășind zona de zgomot de la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-29T15:11:46.913108+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "IONQ",
-        "price": 34.0,
+        "price": 33.82,
         "prev_close": 29.55,
-        "gap_pct": 15.06,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "ASTS",
-        "price": 27.92,
-        "prev_close": 26.51,
-        "gap_pct": 5.32,
+        "gap_pct": 14.45,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "RDW",
-        "price": 6.47,
+        "price": 6.42,
         "prev_close": 6.15,
-        "gap_pct": 5.2,
+        "gap_pct": 4.47,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "ASTS",
+        "price": 27.6,
+        "prev_close": 26.51,
+        "gap_pct": 4.11,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "RKLB",
-        "price": 56.27,
+        "price": 56.33,
         "prev_close": 54.2,
-        "gap_pct": 3.81,
+        "gap_pct": 3.92,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "LUNR",
-        "price": 9.88,
+        "price": 9.89,
         "prev_close": 9.53,
-        "gap_pct": 3.67,
+        "gap_pct": 3.78,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "MRNA",
-        "price": 242.76,
+        "price": 242.21,
         "prev_close": 234.81,
-        "gap_pct": 3.39,
+        "gap_pct": 3.15,
         "source": "watchlist_snapshot"
       },
       {
+        "symbol": "SGLY",
+        "price": 7.47,
+        "prev_close": 5.09,
+        "gap_pct": 46.76,
+        "source": "alpaca_movers"
+      },
+      {
         "symbol": "CRMX",
-        "price": 4.13,
+        "price": 4.08,
         "prev_close": 2.81,
-        "gap_pct": 46.98,
+        "gap_pct": 45.26,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "XCH",
-        "price": 5.71,
-        "prev_close": 3.96,
-        "gap_pct": 44.19,
+        "symbol": "AUC",
+        "price": 2.01,
+        "prev_close": 1.47,
+        "gap_pct": 36.57,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "MAAS",
-        "price": 13.33,
-        "prev_close": 20.33,
-        "gap_pct": -34.43,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "IONL",
-        "price": 6.51,
-        "prev_close": 4.98,
-        "gap_pct": 30.72,
+        "symbol": "ROMA",
+        "price": 6.65,
+        "prev_close": 4.91,
+        "gap_pct": 35.31,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-29T15:00:20.549681+00:00",
+    "last_scan_at": "2026-12-29T15:11:13.543749+00:00",
     "telegram_sent_date": "2026-12-29"
   },
   "spy_start_price": 767.64,
