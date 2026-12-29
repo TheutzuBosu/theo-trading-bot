@@ -1,10 +1,10 @@
 {
   "meta_samples": 38,
   "meta_active": false,
-  "updated_at": "2026-12-28T15:31:21.357681-05:00",
-  "total_trades_analyzed": 236,
+  "updated_at": "2026-12-29T15:30:47.063340-05:00",
+  "total_trades_analyzed": 243,
   "hourly_multipliers": {
-    "09:00": 0.983,
+    "09:00": 1.0,
     "10:00": 1.0,
     "11:00": 1.0,
     "12:00": 1.0,
@@ -14,10 +14,10 @@
   },
   "retrained_today": false,
   "last_lessons": [
-    "Botul a închis tranzacția pe acțiunile U la limită de timp cu un profit minor de 0,1 $ (0,348R), reținând că lipsa de impuls după intrare nu a lăsat prețul să atingă ținta completă, dar a evitat pierderea.",
-    "Am obținut un profit minor de 0,07 dolari (0,25R) deoarece tranzacția de arbitraj pe XIFR a fost închisă forțat de timp înainte ca prețul țintă să fie atins, învățând că astfel de oportunități bazate pe evenimente necesită mai multă răbdare pentru a capta întregul randament.",
-    "Botul a închis tranzacția pe MRNA în mod prematur din cauza expirării timpului, obținând un profit minor de 0,21$, și reținem că trebuie să ajustăm regulile de timeout pentru a lăsa strategiile de tip „oversold bounce” să se dezvolte.",
-    "Botul a ieșit din cauza timpului pe zero profit (0.15$), reținând că știrile pozitive nu garantează o creștere rapidă intraday.",
-    "Botul a închis tranzacția pe acțiunea U la limită de timp cu un profit mic de 0,53 $ (1,856R), reținând că ieșirile programate temporar pot bloca potențialul maxim în piață."
+    "Spargere falsă pe RKLB (long): prețul a revenit rapid în banda de zgomot și stop-ul a limitat pierderea la -0.30 $ (-1.00R).",
+    "Prețul a lovit direct stop-ul fără nicio mișcare în favoarea noastră (MFE 0), reținând că vestea bună despre indice nu a putut combate slăbiciunea momentului.",
+    "Botul a cumpărat pe fondul optimismului din piață, dar prețul a scăzut direct în stop-loss, așa că reținem că știrile pozitive nu garantează profitul imediat.",
+    "Am cumpărat ARM bazat pe vestea bună despre AI, dar acțiunea a scăzut imediat și a lovit stop-ul, așa că reținem să verificăm mai atent puterea cumpătorilor înainte de a intra pe un „dip”.",
+    "Botul a prins un „oversold bounce” pe MRNA și a scos un profit de 4,71R (1,39 $) dintr-un risc minim, învățând că știrile negative exagerate pot genera oportunități excelente de cumpărare."
   ]
 }
