@@ -1,13 +1,5 @@
 {
-  "processed_signals": [
-    "MOVER|ARM|2026-12-29|long",
-    "MOVER|ASTS|2026-12-29|long",
-    "MOVER|IONQ|2026-12-29|long",
-    "MOVER|MARA|2026-12-29|long",
-    "MOVER|MRNA|2026-12-29|long",
-    "MOVER|RDW|2026-12-29|long",
-    "MOVER|RKLB|2026-12-29|long"
-  ],
+  "processed_signals": [],
   "open_trades": {},
-  "last_eod_date": "2026-12-28"
+  "last_eod_date": "2026-12-29"
 }
