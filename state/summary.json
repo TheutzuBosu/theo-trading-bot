@@ -9,7 +9,7 @@
   "today_pnl_pct": -0.06,
   "current_drawdown_pct": -0.39,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-29T14:13:24.417757-05:00",
+  "updated_at": "2026-12-29T14:14:02.375921-05:00",
   "positions": [
     {
       "symbol": "ARM",
@@ -17,7 +17,7 @@
       "entry_time": "2026-12-29T11:35:38.988266-05:00",
       "qty": 0.1095,
       "entry_price": 182.742,
-      "current_price": 180.39,
+      "current_price": 180.395,
       "stop": 180.0,
       "initial_stop": 180.0,
       "unrealized_pnl": -0.26,
@@ -30,11 +30,11 @@
       "entry_time": "2026-12-29T09:30:45.841468-05:00",
       "qty": 0.0419,
       "entry_price": 234.804,
-      "current_price": 250.82,
+      "current_price": 250.6838,
       "stop": 236.57,
       "initial_stop": 231.28,
       "unrealized_pnl": 0.67,
-      "unrealized_r": 2.27,
+      "unrealized_r": 2.25,
       "entry_reason": "MRNA înregistrează o scădere puternică de -6.46% pe fondul unor sentimente negative de piață și articole prudente, creând premisele unui set-up tehnic de tip 'oversold bounce' conform lecțiilor anterioare. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $). · D33 Scanner: MRNA LONG -> BUY MRNA (miză ~19.66$, R:R 1:4.5)"
     }
   ],
@@ -68,16 +68,16 @@
         "action": "enter",
         "symbol": "IONQ",
         "direction": "long",
-        "price": 31.95,
+        "price": 31.73,
         "prev_close": 29.55,
-        "gap_pct": 8.12,
-        "change_pct": 8.12,
+        "gap_pct": 7.36,
+        "change_pct": 7.36,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 31.47,
-        "target_price": 33.63,
+        "stop_price": 31.25,
+        "target_price": 33.4,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -85,24 +85,24 @@
           "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Slip as Trump Faces Backlash on Cuba Attacks — IONQ and SKHY in Focus (UPDATED)",
           "IonQ Stock Climbs as S&P MidCap 400 Entry Set for Jan. 4"
         ],
-        "reason_ro": "IonQ înregistrează o creștere solidă de peste 8% susținută de anunțul oficial privind intrarea în indicele S&P MidCap 400 începând cu 4 ianuarie 2026, menținându-și momentumul pozitiv după ora 14:00 ET. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "IonQ înregistrează o creștere solidă de peste 7% susținută de anunțul oficial privind includerea în indicele S&P MidCap 400 începând cu 4 ianuarie 2026, menținând un impuls tehnic favorabil în timpul sesiunii principale. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-29T19:03:41.117207+00:00"
+        "evaluated_at": "2026-12-29T19:14:10.223193+00:00"
       },
       {
         "action": "enter",
         "symbol": "MRNA",
         "direction": "long",
-        "price": 250.88,
+        "price": 250.5,
         "prev_close": 234.81,
-        "gap_pct": 6.84,
-        "change_pct": 6.84,
+        "gap_pct": 6.68,
+        "change_pct": 6.68,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 247.12,
-        "target_price": 264.05,
+        "stop_price": 246.74,
+        "target_price": 263.65,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -110,109 +110,109 @@
           "Moderna stock jumps 7% after court ruling spares $1.3B patent payout",
           "Moderna Soars 7% as Appeals Court Spares It $1.3 Billion COVID Vaccine Patent Payment"
         ],
-        "reason_ro": "Moderna a câștigat un proces important în instanță, fiind scutită de o plată de 1,3 miliarde de dolari reprezentând redevențe pentru un patent legat de vaccinul COVID, ceea ce a generat un salt de peste 6% al prețului acțiunii pe un volum ridicat. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "Moderna (MRNA) crește cu peste 6.5% după o decizie favorabilă a instanței care o scutește de o plată de 1.3 miliarde de dolari pentru brevete, oferind un catalizator fundamental puternic în timpul sesiunii active. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-29T19:03:47.295893+00:00"
+        "evaluated_at": "2026-12-29T19:14:16.273566+00:00"
       },
       {
         "action": "enter",
         "symbol": "MU",
         "direction": "short",
-        "price": 713.29,
+        "price": 712.75,
         "prev_close": 744.39,
-        "gap_pct": -4.18,
-        "change_pct": -4.18,
-        "stake_dollars": 20.0,
+        "gap_pct": -4.25,
+        "change_pct": -4.25,
+        "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 723.99,
-        "target_price": 675.84,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
+        "stop_price": 723.44,
+        "target_price": 675.33,
+        "expected_profit_dollars": 0.79,
+        "max_loss_dollars": 0.22,
         "headlines": [
           "Cracker Barrel stock survived a logo fight, then ran circles around Nvidia in 2026",
           "SanDisk Has $10.5B Left in Buybacks—Here’s the Contrarian Math",
           "Apple Wants CXMT Chips, and The Pentagon Just Took It Off the China Military List"
         ],
-        "reason_ro": "Acțiunea Micron (MU) înregistrează o scădere puternică de -4.18%, pe fondul estimărilor că prețurile NAND ar putea scădea cu 8% trimestrul viitor, creând o presiune pe termen scurt. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "Micron (MU) înregistrează o scădere intraday de -4.25%, presată de știrile privind posibila scădere a prețurilor la NAND cu 8% și concurența acerbă din sector. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-29T19:03:53.594067+00:00"
+        "evaluated_at": "2026-12-29T19:14:34.239471+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "IONQ",
-        "price": 31.95,
+        "price": 31.73,
         "prev_close": 29.55,
-        "gap_pct": 8.12,
+        "gap_pct": 7.36,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "MRNA",
-        "price": 250.88,
+        "price": 250.5,
         "prev_close": 234.81,
-        "gap_pct": 6.84,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "MU",
-        "price": 713.29,
-        "prev_close": 744.39,
-        "gap_pct": -4.18,
+        "gap_pct": 6.68,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "UPST",
-        "price": 17.14,
+        "price": 17.05,
         "prev_close": 17.86,
-        "gap_pct": -4.03,
+        "gap_pct": -4.54,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "MU",
+        "price": 712.75,
+        "prev_close": 744.39,
+        "gap_pct": -4.25,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "MARA",
-        "price": 4.76,
+        "price": 4.73,
         "prev_close": 4.94,
-        "gap_pct": -3.54,
+        "gap_pct": -4.25,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ARM",
-        "price": 180.99,
+        "price": 180.44,
         "prev_close": 187.07,
-        "gap_pct": -3.25,
+        "gap_pct": -3.55,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "AUC",
-        "price": 2.64,
+        "price": 2.62,
         "prev_close": 1.47,
-        "gap_pct": 79.59,
+        "gap_pct": 78.22,
         "source": "alpaca_movers"
       },
       {
         "symbol": "MAAS",
-        "price": 11.11,
+        "price": 11.08,
         "prev_close": 20.33,
-        "gap_pct": -45.35,
+        "gap_pct": -45.5,
         "source": "alpaca_movers"
       },
       {
         "symbol": "CSAI",
-        "price": 3.75,
+        "price": 3.64,
         "prev_close": 2.58,
-        "gap_pct": 45.25,
+        "gap_pct": 41.21,
         "source": "alpaca_movers"
       },
       {
         "symbol": "CCOI",
-        "price": 2.73,
+        "price": 2.71,
         "prev_close": 4.18,
-        "gap_pct": -34.72,
+        "gap_pct": -35.22,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-29T19:03:38.960414+00:00",
+    "last_scan_at": "2026-12-29T19:14:02.375925+00:00",
     "telegram_sent_date": "2026-12-29"
   },
   "spy_start_price": 767.64,
