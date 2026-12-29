@@ -71,7 +71,7 @@
       "initial_risk_dollars": 0.2943,
       "equity_at_entry": 522.64,
       "partial_done": false,
-      "last_price": 33.75,
+      "last_price": 33.78,
       "entry_reason": "IonQ înregistrează o creștere solidă susținută de anunțul oficial privind includerea în indicele S&P MidCap 400 începând cu 4 ianuarie 2027, un catalizator instituțional puternic care atrage fluxuri importante de capital. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: IONQ LONG -> BUY IONQ (miză ~19.66$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 0.0,
@@ -111,7 +111,7 @@
       "initial_risk_dollars": 0.2261,
       "equity_at_entry": 523.8,
       "partial_done": false,
-      "last_price": 6.49,
+      "last_price": 6.46,
       "entry_reason": "RDW înregistrează o creștere solidă de peste 5% susținută de includerea favorabilă în analizele sectorului spațial, menținând un impuls intraday pozitiv după trecerea primelor 15 minute ale sesiunii. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: RDW LONG -> BUY RDW (miză ~14.74$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 19.0,
@@ -151,7 +151,7 @@
       "initial_risk_dollars": 0.2997,
       "equity_at_entry": 523.8,
       "partial_done": false,
-      "last_price": 28.11,
+      "last_price": 28.03,
       "entry_reason": "Acțiunea ASTS înregistrează o revenire puternică intraday de +4.68% susținută de interesul instituțional și achizițiile făcute de investitori cunoscuți, în ciuda competiției din piață. Având în vedere lecțiile anterioare, oferim poziției suficient timp și spațiu de evoluție pentru a maximiza profitul din impulsul actual. Intrare LONG cu miză 20 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $). · D33 Scanner: ASTS LONG -> BUY ASTS (miză ~19.66$, R:R 1:4.5)",
       "features": {
         "minute_of_day": 19.0,
