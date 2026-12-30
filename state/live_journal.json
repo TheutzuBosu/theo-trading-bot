@@ -7,7 +7,8 @@
     "MOVER|PANW|2026-12-30|long",
     "MOVER|PLTR|2026-12-30|long",
     "MOVER|SNOW|2026-12-30|long",
-    "QQQ|2026-12-30T11:43:00-05:00|short"
+    "QQQ|2026-12-30T11:43:00-05:00|short",
+    "SPY|2026-12-30T14:01:00-05:00|short"
   ],
   "open_trades": {
     "CRWD": {
@@ -35,7 +36,7 @@
       "initial_risk_dollars": 0.2997,
       "equity_at_entry": 522.33,
       "partial_done": false,
-      "last_price": 273.89,
+      "last_price": 274.11,
       "entry_reason": "CRWD înregistrează o creștere solidă de peste 5% pre-market susținută de includerea în S&P 500 Gainers și perspective optimiste pe termen lung pentru sectorul de securitate cibernetică. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: CRWD LONG -> BUY CRWD (miză ~20.00$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 10.0,
@@ -75,7 +76,7 @@
       "initial_risk_dollars": 0.2984,
       "equity_at_entry": 522.42,
       "partial_done": false,
-      "last_price": 34.21,
+      "last_price": 34.15,
       "entry_reason": "IonQ crește susținut de includerea în indicele S&P MidCap 400 și obligația fondurilor de index de a cumpăra acțiuni până pe 4 ianuarie, oferind un catalizator fundamental puternic pentru continuarea trendului bullish după deschiderea NYSE. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: IONQ LONG -> BUY IONQ (miză ~20.00$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 21.0,
@@ -103,7 +104,7 @@
       "qty": 4.3647,
       "qty0": 4.3647,
       "signal_entry_price": 671.275,
-      "signal_stop": 672.3480266583448,
+      "signal_stop": 672.328011106147,
       "signal_initial_stop": 672.6511137499999,
       "signal_target": 663.890975,
       "signal_stop_after_target": 672.214785,
@@ -115,7 +116,7 @@
       "initial_risk_dollars": 0.8293,
       "equity_at_entry": 521.84,
       "partial_done": false,
-      "last_price": 60.3,
+      "last_price": 60.36,
       "entry_reason": "D1b short: Close=671.27, band=671.62, VWAP=674.32, tp0=663.89 · D31: QQQ SHORT -> BUY QID (2x) · AI p=0.60 · mult_oră=1.00",
       "features": {
         "minute_of_day": 133.0,
@@ -155,7 +156,7 @@
       "initial_risk_dollars": 0.3026,
       "equity_at_entry": 521.99,
       "partial_done": false,
-      "last_price": 24.32,
+      "last_price": 24.3,
       "entry_reason": "ASTS înregistrează o scădere de -7.57% pe fondul unor titluri pesimiste ('Abandon Ship'), oferind un potențial set-up de tip 'oversold bounce' similar cu succesul înregistrat anterior pe MRNA. Intrare LONG cu miză 15 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $). · D33 Scanner: ASTS LONG -> BUY ASTS (miză ~15.00$, R:R 1:4.5)",
       "features": {
         "minute_of_day": 138.0,
@@ -168,6 +169,46 @@
         "vol_ratio_14d": 1.5,
         "day_of_week": 2.0,
         "cost_to_risk": 0.0612
+      }
+    },
+    "SDS": {
+      "trade_id": "theo-SDS-S-202612301401",
+      "signal_symbol": "SPY",
+      "signal_direction": "short",
+      "exec_symbol": "SDS",
+      "exec_direction": "long",
+      "leverage": 2,
+      "signal_time": "2026-12-30T14:01:00-05:00",
+      "entry_time": "2026-12-30T14:05:06.170679-05:00",
+      "entry_price": 58.07,
+      "qty": 3.4328,
+      "qty0": 3.4328,
+      "signal_entry_price": 728.725,
+      "signal_stop": 730.4243065,
+      "signal_initial_stop": 730.4243065,
+      "signal_target": 720.9117699999999,
+      "signal_stop_after_target": 729.9505019999999,
+      "exec_stop": 57.79,
+      "exec_initial_stop": 57.79,
+      "exec_target": 59.31,
+      "stop_order_id": "6d35a7cb-93c5-4d66-82d0-6b665495f774",
+      "stop_seq": 0,
+      "initial_risk_dollars": 0.9612,
+      "equity_at_entry": 524.38,
+      "partial_done": false,
+      "last_price": 58.07,
+      "entry_reason": "D1b short: Close=728.93, band=732.79, VWAP=732.67, tp0=720.91 · D31: SPY SHORT -> BUY SDS (2x) · AI p=0.60 · mult_oră=1.00",
+      "features": {
+        "minute_of_day": 271.0,
+        "dist_from_band_bps": 25.236058488468103,
+        "dist_from_vwap_bps": 51.05583586366147,
+        "rv_30m": 0.00017642586371090948,
+        "sigma_14d": 0.014287393930081837,
+        "overnight_gap_bps": 1.7656806019616944,
+        "ret_since_open_bps": -101.30501500563605,
+        "vol_ratio_14d": 0.5988036970504984,
+        "day_of_week": 2.0,
+        "cost_to_risk": 0.01626733954021408
       }
     }
   },
