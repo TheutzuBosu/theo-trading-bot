@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 521.86,
-  "total_pnl": 21.86,
-  "total_pnl_pct": 4.37,
-  "today_pnl": -0.47,
+  "equity": 521.88,
+  "total_pnl": 21.88,
+  "total_pnl_pct": 4.38,
+  "today_pnl": -0.45,
   "today_pnl_pct": -0.09,
   "current_drawdown_pct": -0.48,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-30T10:43:39.147872-05:00",
+  "updated_at": "2026-12-30T10:44:45.899237-05:00",
   "positions": [
     {
       "symbol": "CRWD",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-30T09:40:23.497590-05:00",
       "qty": 0.0724,
       "entry_price": 276.42,
-      "current_price": 279.7499,
+      "current_price": 279.185,
       "stop": 272.28,
       "initial_stop": 272.28,
-      "unrealized_pnl": 0.24,
-      "unrealized_r": 0.8,
+      "unrealized_pnl": 0.2,
+      "unrealized_r": 0.67,
       "entry_reason": "CRWD înregistrează o creștere solidă de peste 5% pre-market susținută de includerea în S&P 500 Gainers și perspective optimiste pe termen lung pentru sectorul de securitate cibernetică. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: CRWD LONG -> BUY CRWD (miză ~20.00$, R:R 1:3.5)"
     },
     {
@@ -30,11 +30,11 @@
       "entry_time": "2026-12-30T09:51:16.424572-05:00",
       "qty": 0.6065,
       "entry_price": 33.042,
-      "current_price": 32.8351,
+      "current_price": 32.97,
       "stop": 32.55,
       "initial_stop": 32.55,
-      "unrealized_pnl": -0.13,
-      "unrealized_r": -0.42,
+      "unrealized_pnl": -0.04,
+      "unrealized_r": -0.15,
       "entry_reason": "IonQ crește susținut de includerea în indicele S&P MidCap 400 și obligația fondurilor de index de a cumpăra acțiuni până pe 4 ianuarie, oferind un catalizator fundamental puternic pentru continuarea trendului bullish după deschiderea NYSE. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: IONQ LONG -> BUY IONQ (miză ~20.00$, R:R 1:3.5)"
     },
     {
@@ -43,11 +43,11 @@
       "entry_time": "2026-12-30T09:51:16.424572-05:00",
       "qty": 0.0374,
       "entry_price": 534.504,
-      "current_price": 533.59,
+      "current_price": 533.525,
       "stop": 526.48,
       "initial_stop": 526.48,
-      "unrealized_pnl": -0.03,
-      "unrealized_r": -0.11,
+      "unrealized_pnl": -0.04,
+      "unrealized_r": -0.12,
       "entry_reason": "PANW înregistrează un maxim istoric susținut de atacurile cibernetice bazate pe AI și un interes sectorial puternic, în ciuda unui downgrade legat de alocarea capitalului. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: PANW LONG -> BUY PANW (miză ~19.99$, R:R 1:3.5)"
     },
     {
@@ -56,11 +56,11 @@
       "entry_time": "2026-12-30T10:02:21.990992-05:00",
       "qty": 0.0931,
       "entry_price": 214.958,
-      "current_price": 214.55,
+      "current_price": 214.375,
       "stop": 211.73,
       "initial_stop": 211.73,
-      "unrealized_pnl": -0.04,
-      "unrealized_r": -0.13,
+      "unrealized_pnl": -0.05,
+      "unrealized_r": -0.18,
       "entry_reason": "Palantir (PLTR) prezintă o dinamică puternică de creștere și leadership în ecranul CAN SLIM, susținută de un impuls pozitiv intraday de +3.13% după prima deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: PLTR LONG -> BUY PLTR (miză ~20.01$, R:R 1:3.5)"
     }
   ],
@@ -94,16 +94,16 @@
         "action": "enter",
         "symbol": "CRWD",
         "direction": "long",
-        "price": 278.81,
+        "price": 279.51,
         "prev_close": 263.17,
-        "gap_pct": 5.94,
-        "change_pct": 5.94,
+        "gap_pct": 6.21,
+        "change_pct": 6.21,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 274.63,
-        "target_price": 293.45,
+        "stop_price": 275.32,
+        "target_price": 294.18,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -111,109 +111,84 @@
           "Cybersecurity stocks’ 2027 upside potential: Biggest names compared",
           "Datadog Stock's Slowdown Is Smaller Than It Looks"
         ],
-        "reason_ro": "CRWD înregistrează o creștere solidă de aproape 6% susținută de sentimentul puternic favorabil sectorului de securitate cibernetică și includerea în topul câștigurilor premarket din S&P 500. Având în vedere că am trecut de primele 15 minute ale sesiunii și impulsul este susținut de analize optimiste pe termen lung pentru 2027, există premise bune pentru continuarea tendinței ascendente intraday. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "CRWD înregistrează o creștere solidă de +6.21% susținută de perspectivele pozitive pe termen lung pentru sectorul de securitate cibernetică și includerea în topul creșterilor din S&P 500. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-30T15:34:44.760702+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "IONQ",
-        "direction": "long",
-        "price": 33.3,
-        "prev_close": 32.07,
-        "gap_pct": 3.84,
-        "change_pct": 3.84,
-        "stake_dollars": 20.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 32.8,
-        "target_price": 35.05,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
-        "headlines": [
-          "Stock Market Today: Alphabet Hack (GOOGL), Micron Slide (MU) and a Death Cross (SPY) Weigh on Wall Street",
-          "Stock Market Today, Dec. 29: IonQ Jumps on S&P MidCap 400 Inclusion",
-          "Stock Market Today, Dec. 29: Rigetti Rises on Deployment of India's Largest Working Quantum System"
-        ],
-        "reason_ro": "IonQ beneficiază de un catalizator puternic și concret: includerea în indicele S&P MidCap 400 și obligația fondurilor de index de a cumpăra acțiuni până pe 4 ianuarie, susținând un trend pozitiv susținut. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-30T15:35:30.939471+00:00"
+        "evaluated_at": "2026-12-30T15:44:52.903831+00:00"
       }
     ],
     "top_movers": [
       {
-        "symbol": "CRWD",
-        "price": 278.81,
-        "prev_close": 263.17,
-        "gap_pct": 5.94,
+        "symbol": "ASTS",
+        "price": 24.67,
+        "prev_close": 26.49,
+        "gap_pct": -6.87,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "ASTS",
-        "price": 24.95,
-        "prev_close": 26.49,
-        "gap_pct": -5.81,
+        "symbol": "CRWD",
+        "price": 279.51,
+        "prev_close": 263.17,
+        "gap_pct": 6.21,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "PANW",
-        "price": 532.95,
+        "price": 534.01,
         "prev_close": 507.63,
-        "gap_pct": 4.99,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "SNOW",
-        "price": 316.17,
-        "prev_close": 303.64,
-        "gap_pct": 4.12,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "IONQ",
-        "price": 33.3,
-        "prev_close": 32.07,
-        "gap_pct": 3.84,
+        "gap_pct": 5.2,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "RIOT",
-        "price": 17.15,
+        "price": 17.0,
         "prev_close": 17.82,
-        "gap_pct": -3.73,
+        "gap_pct": -4.57,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "MARA",
+        "price": 4.55,
+        "prev_close": 4.75,
+        "gap_pct": -4.11,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "SNOW",
+        "price": 314.38,
+        "prev_close": 303.64,
+        "gap_pct": 3.54,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "DFLI",
-        "price": 4.28,
+        "price": 5.53,
         "prev_close": 1.46,
-        "gap_pct": 192.81,
+        "gap_pct": 278.77,
         "source": "alpaca_movers"
       },
       {
         "symbol": "SGLY",
-        "price": 8.93,
+        "price": 8.87,
         "prev_close": 6.21,
-        "gap_pct": 43.77,
+        "gap_pct": 42.91,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "AUC",
-        "price": 3.44,
-        "prev_close": 2.45,
-        "gap_pct": 40.58,
+        "symbol": "AKTX",
+        "price": 3.65,
+        "prev_close": 5.9,
+        "gap_pct": -38.14,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "JEM",
-        "price": 3.95,
-        "prev_close": 5.88,
-        "gap_pct": -32.82,
+        "symbol": "JLHL",
+        "price": 14.81,
+        "prev_close": 10.8,
+        "gap_pct": 37.13,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-30T15:34:40.340220+00:00",
+    "last_scan_at": "2026-12-30T15:44:45.899241+00:00",
     "telegram_sent_date": "2026-12-30"
   },
   "spy_start_price": 767.64,
