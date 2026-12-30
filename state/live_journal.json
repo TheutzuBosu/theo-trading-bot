@@ -74,7 +74,7 @@
       "initial_risk_dollars": 0.3001,
       "equity_at_entry": 522.42,
       "partial_done": false,
-      "last_price": 530.87,
+      "last_price": 530.45,
       "entry_reason": "PANW înregistrează un maxim istoric susținut de atacurile cibernetice bazate pe AI și un interes sectorial puternic, în ciuda unui downgrade legat de alocarea capitalului. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: PANW LONG -> BUY PANW (miză ~19.99$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 21.0,
@@ -114,7 +114,7 @@
       "initial_risk_dollars": 0.2984,
       "equity_at_entry": 522.42,
       "partial_done": false,
-      "last_price": 33.53,
+      "last_price": 33.575,
       "entry_reason": "IonQ crește susținut de includerea în indicele S&P MidCap 400 și obligația fondurilor de index de a cumpăra acțiuni până pe 4 ianuarie, oferind un catalizator fundamental puternic pentru continuarea trendului bullish după deschiderea NYSE. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: IONQ LONG -> BUY IONQ (miză ~20.00$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 21.0,
@@ -127,46 +127,6 @@
         "vol_ratio_14d": 1.5,
         "day_of_week": 2.0,
         "cost_to_risk": 0.0606
-      }
-    },
-    "PLTR": {
-      "trade_id": "theo-PLTR-L-202612301002",
-      "signal_symbol": "PLTR",
-      "signal_direction": "long",
-      "exec_symbol": "PLTR",
-      "exec_direction": "long",
-      "leverage": 1,
-      "signal_time": "2026-12-30T10:02:21.990992-05:00",
-      "entry_time": "2026-12-30T10:02:21.990992-05:00",
-      "entry_price": 214.958,
-      "qty": 0.0931,
-      "qty0": 0.0931,
-      "signal_entry_price": 214.96,
-      "signal_stop": 211.73,
-      "signal_initial_stop": 211.73,
-      "signal_target": 226.26,
-      "signal_stop_after_target": 216.57,
-      "exec_stop": 211.73,
-      "exec_initial_stop": 211.73,
-      "exec_target": 226.22,
-      "stop_order_id": "e92a2f69-cdc2-423b-b44b-a6a57bcafb96",
-      "stop_seq": 0,
-      "initial_risk_dollars": 0.3005,
-      "equity_at_entry": 522.23,
-      "partial_done": false,
-      "last_price": 212.025,
-      "entry_reason": "Palantir (PLTR) prezintă o dinamică puternică de creștere și leadership în ecranul CAN SLIM, susținută de un impuls pozitiv intraday de +3.13% după prima deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: PLTR LONG -> BUY PLTR (miză ~20.01$, R:R 1:3.5)",
-      "features": {
-        "minute_of_day": 32.0,
-        "dist_from_band_bps": 156.5,
-        "dist_from_vwap_bps": 93.9,
-        "rv_30m": 0.0075,
-        "sigma_14d": 0.015,
-        "overnight_gap_bps": 313.0,
-        "ret_since_open_bps": 313.0,
-        "vol_ratio_14d": 1.5,
-        "day_of_week": 2.0,
-        "cost_to_risk": 0.0093
       }
     },
     "QID": {
@@ -194,7 +154,7 @@
       "initial_risk_dollars": 0.8293,
       "equity_at_entry": 521.84,
       "partial_done": false,
-      "last_price": 59.72,
+      "last_price": 59.81,
       "entry_reason": "D1b short: Close=671.27, band=671.62, VWAP=674.32, tp0=663.89 · D31: QQQ SHORT -> BUY QID (2x) · AI p=0.60 · mult_oră=1.00",
       "features": {
         "minute_of_day": 133.0,
