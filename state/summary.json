@@ -9,7 +9,7 @@
   "today_pnl_pct": 0.24,
   "current_drawdown_pct": -0.15,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-30T15:31:11.955223-05:00",
+  "updated_at": "2026-12-30T15:58:57.092326-05:00",
   "positions": [],
   "premarket": {
     "updated_at": "2026-12-30T14:31:24.115454+00:00",
@@ -39,99 +39,148 @@
     "opportunities": [
       {
         "action": "enter",
-        "symbol": "RIOT",
-        "direction": "short",
-        "price": 16.88,
-        "prev_close": 17.82,
-        "gap_pct": -5.25,
-        "change_pct": -5.25,
+        "symbol": "IONQ",
+        "direction": "long",
+        "price": 34.01,
+        "prev_close": 32.07,
+        "gap_pct": 6.03,
+        "change_pct": 6.03,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 17.13,
-        "target_price": 15.99,
+        "stop_price": 33.5,
+        "target_price": 35.8,
+        "expected_profit_dollars": 0.79,
+        "max_loss_dollars": 0.22,
+        "headlines": [
+          "Stock Market Today: Alphabet Hack (GOOGL), Micron Slide (MU) and a Death Cross (SPY) Weigh on Wall Street",
+          "IonQ's Biggest Opportunity Isn't Quantum Computing"
+        ],
+        "reason_ro": "IONQ înregistrează o creștere solidă de peste 6% în timpul sesiunii principale, susținută de interesul ridicat pentru perspectivele de business dincolo de calculul cuantic clasic. Trendul intraday este puternic, justificând o poziție long moderată. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-30T20:58:59.452845+00:00"
+      },
+      {
+        "action": "enter",
+        "symbol": "RIOT",
+        "direction": "short",
+        "price": 17.02,
+        "prev_close": 17.82,
+        "gap_pct": -4.43,
+        "change_pct": -4.43,
+        "stake_dollars": 15.0,
+        "rr_ratio": 3.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0525,
+        "stop_price": 17.28,
+        "target_price": 16.13,
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
         "headlines": [],
-        "reason_ro": "RIOT înregistrează o scădere puternică de -5.25% pe volum ridicat în timpul sesiunii active NYSE, reflectând un impuls tehnic descendent clar, fără știri fundamentale contrare. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "RIOT înregistrează o scădere intraday puternică de -4.43% pe volum ridicat, oferind un trend tehnic clar de continuare a momentumului negativ în sesiunea activă. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-30T20:30:20.689738+00:00"
+        "evaluated_at": "2026-12-30T20:59:28.815097+00:00"
+      },
+      {
+        "action": "enter",
+        "symbol": "MRNA",
+        "direction": "long",
+        "price": 259.86,
+        "prev_close": 250.88,
+        "gap_pct": 3.58,
+        "change_pct": 3.58,
+        "stake_dollars": 20.0,
+        "rr_ratio": 3.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0525,
+        "stop_price": 255.96,
+        "target_price": 273.5,
+        "expected_profit_dollars": 1.05,
+        "max_loss_dollars": 0.3,
+        "headlines": [
+          "Moderna secures $1.3bn reprieve in Covid vaccine patent dispute",
+          "Moderna Rises 2% as BofA Calls Its $1.3 Billion Patent Win the “Cleanest Outcome”",
+          "Moderna Stock Already Assumes A Lot Of Vaccine Success"
+        ],
+        "reason_ro": "Moderna a obținut o victorie importantă într-un litigiu de patent pentru vaccinul COVID, primind o sumă de 1.3 miliarde dolari, catalogată de analiști drept un rezultat extrem de favorabil și susținută de creșteri de preț și volum. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-30T20:59:34.412820+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "IONQ",
-        "price": 34.35,
+        "price": 34.01,
         "prev_close": 32.07,
-        "gap_pct": 7.13,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "ASTS",
-        "price": 24.77,
-        "prev_close": 26.49,
-        "gap_pct": -6.49,
+        "gap_pct": 6.03,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "MARA",
-        "price": 4.47,
+        "price": 4.46,
         "prev_close": 4.75,
-        "gap_pct": -5.8,
+        "gap_pct": -5.9,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "RIOT",
-        "price": 16.88,
-        "prev_close": 17.82,
-        "gap_pct": -5.25,
+        "symbol": "ASTS",
+        "price": 25.15,
+        "prev_close": 26.49,
+        "gap_pct": -5.06,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "LCID",
-        "price": 2.71,
+        "price": 2.69,
         "prev_close": 2.83,
-        "gap_pct": -4.07,
+        "gap_pct": -4.6,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "RIOT",
+        "price": 17.02,
+        "prev_close": 17.82,
+        "gap_pct": -4.43,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "MRNA",
-        "price": 259.94,
+        "price": 259.86,
         "prev_close": 250.88,
-        "gap_pct": 3.61,
+        "gap_pct": 3.58,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "DFLI",
-        "price": 3.89,
+        "price": 3.98,
         "prev_close": 1.46,
-        "gap_pct": 166.43,
+        "gap_pct": 172.95,
         "source": "alpaca_movers"
       },
       {
         "symbol": "CYCU",
-        "price": 2.37,
+        "price": 2.11,
         "prev_close": 0.91,
-        "gap_pct": 161.71,
+        "gap_pct": 133.1,
         "source": "alpaca_movers"
       },
       {
         "symbol": "JLHL",
-        "price": 20.0,
+        "price": 19.26,
         "prev_close": 10.8,
-        "gap_pct": 85.19,
+        "gap_pct": 78.33,
         "source": "alpaca_movers"
       },
       {
         "symbol": "NWGL",
-        "price": 2.58,
+        "price": 2.75,
         "prev_close": 1.72,
-        "gap_pct": 50.0,
+        "gap_pct": 59.88,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-30T20:29:56.362434+00:00",
+    "last_scan_at": "2026-12-30T20:58:57.092336+00:00",
     "telegram_sent_date": "2026-12-30"
   },
   "spy_start_price": 767.64,
