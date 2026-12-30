@@ -5,11 +5,11 @@
     "entry_time": "2026-12-30T09:40:23.497590-05:00",
     "qty": 0.0724,
     "entry_price": 276.42,
-    "current_price": 279.1,
+    "current_price": 279.275,
     "stop": 272.28,
     "initial_stop": 272.28,
-    "unrealized_pnl": 0.19,
-    "unrealized_r": 0.65,
+    "unrealized_pnl": 0.21,
+    "unrealized_r": 0.69,
     "entry_reason": "CRWD înregistrează o creștere solidă de peste 5% pre-market susținută de includerea în S&P 500 Gainers și perspective optimiste pe termen lung pentru sectorul de securitate cibernetică. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: CRWD LONG -> BUY CRWD (miză ~20.00$, R:R 1:3.5)"
   },
   {
@@ -18,11 +18,11 @@
     "entry_time": "2026-12-30T09:51:16.424572-05:00",
     "qty": 0.6065,
     "entry_price": 33.042,
-    "current_price": 33.53,
+    "current_price": 33.4564,
     "stop": 32.55,
     "initial_stop": 32.55,
-    "unrealized_pnl": 0.3,
-    "unrealized_r": 0.99,
+    "unrealized_pnl": 0.25,
+    "unrealized_r": 0.84,
     "entry_reason": "IonQ crește susținut de includerea în indicele S&P MidCap 400 și obligația fondurilor de index de a cumpăra acțiuni până pe 4 ianuarie, oferind un catalizator fundamental puternic pentru continuarea trendului bullish după deschiderea NYSE. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: IONQ LONG -> BUY IONQ (miză ~20.00$, R:R 1:3.5)"
   },
   {
@@ -31,11 +31,11 @@
     "entry_time": "2026-12-30T09:51:16.424572-05:00",
     "qty": 0.0374,
     "entry_price": 534.504,
-    "current_price": 533.84,
+    "current_price": 533.63,
     "stop": 526.48,
     "initial_stop": 526.48,
-    "unrealized_pnl": -0.02,
-    "unrealized_r": -0.08,
+    "unrealized_pnl": -0.03,
+    "unrealized_r": -0.11,
     "entry_reason": "PANW înregistrează un maxim istoric susținut de atacurile cibernetice bazate pe AI și un interes sectorial puternic, în ciuda unui downgrade legat de alocarea capitalului. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: PANW LONG -> BUY PANW (miză ~19.99$, R:R 1:3.5)"
   },
   {
@@ -44,11 +44,11 @@
     "entry_time": "2026-12-30T10:02:21.990992-05:00",
     "qty": 0.0931,
     "entry_price": 214.958,
-    "current_price": 212.55,
+    "current_price": 212.307,
     "stop": 211.73,
     "initial_stop": 211.73,
-    "unrealized_pnl": -0.22,
-    "unrealized_r": -0.75,
+    "unrealized_pnl": -0.25,
+    "unrealized_r": -0.82,
     "entry_reason": "Palantir (PLTR) prezintă o dinamică puternică de creștere și leadership în ecranul CAN SLIM, susținută de un impuls pozitiv intraday de +3.13% după prima deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: PLTR LONG -> BUY PLTR (miză ~20.01$, R:R 1:3.5)"
   }
 ]
