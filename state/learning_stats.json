@@ -1,10 +1,10 @@
 {
-  "meta_samples": 38,
-  "meta_active": false,
-  "updated_at": "2026-12-29T15:30:47.063340-05:00",
-  "total_trades_analyzed": 243,
+  "meta_samples": 40,
+  "meta_active": true,
+  "updated_at": "2026-12-30T15:31:11.955223-05:00",
+  "total_trades_analyzed": 252,
   "hourly_multipliers": {
-    "09:00": 1.0,
+    "09:00": 0.985,
     "10:00": 1.0,
     "11:00": 1.0,
     "12:00": 1.0,
@@ -12,12 +12,19 @@
     "14:00": 1.0,
     "15:00": 1.0
   },
-  "retrained_today": false,
+  "retrained_today": true,
   "last_lessons": [
-    "Spargere falsă pe RKLB (long): prețul a revenit rapid în banda de zgomot și stop-ul a limitat pierderea la -0.30 $ (-1.00R).",
-    "Prețul a lovit direct stop-ul fără nicio mișcare în favoarea noastră (MFE 0), reținând că vestea bună despre indice nu a putut combate slăbiciunea momentului.",
-    "Botul a cumpărat pe fondul optimismului din piață, dar prețul a scăzut direct în stop-loss, așa că reținem că știrile pozitive nu garantează profitul imediat.",
-    "Am cumpărat ARM bazat pe vestea bună despre AI, dar acțiunea a scăzut imediat și a lovit stop-ul, așa că reținem să verificăm mai atent puterea cumpătorilor înainte de a intra pe un „dip”.",
-    "Botul a prins un „oversold bounce” pe MRNA și a scos un profit de 4,71R (1,39 $) dintr-un risc minim, învățând că știrile negative exagerate pot genera oportunități excelente de cumpărare."
-  ]
+    "Deși intrarea pe CRWD a fost susținută de știri bune și pre-market optimist, prețul a lovit direct stop-loss-ul fără nicio mișcare favorabilă, învățândul-ne că entuziasmul inițial nu garantează o direcție câștigătoare.",
+    "Tranzacția pe ASTS a fost închisă prematur din cauza timpului, generând un profit minim de 0,17 $, reținând că trebuie să ajustăm durata de așteptare pentru a lăsa șansa unei reveniri de tip *oversold*.",
+    "Botul a închis tranzacția pe IONQ la limită de timp cu un profit mic de 0,76 $ (2,54R), reținând că vestea fundamentală puternică nu a generat mișcarea rapidă așteptată în piață.",
+    "Botul a cumpărat inversul QQQ (QID) pe baza unui semnal de scădere, dar deși a atins un profit maxim de 4.24R, a ieșit la limită de timp cu un profit mic de 1.96$ (2.368R), învățând că trebuia să securizeze o parte din profit înainte ca piața să inverseze.",
+    "Botul a cumpărat inversul pieței (SDS) bazat pe un semnal scurt pe SPY, dar a ieșit pe timp cu o pierdere mică de 0,21 $, deși a avansat favorabil la un moment dat; reținem că trebuia să marcheze profitul la MFE-ul de peste 1R în loc să aștepte expirarea timpului."
+  ],
+  "trained_samples": 40,
+  "new_samples_today": 0,
+  "recent_win_rate": 0.325,
+  "top_mistake_feature": "rv_30m",
+  "updated_threshold": 0.55,
+  "model_path": null,
+  "meta_threshold": 0.55
 }
