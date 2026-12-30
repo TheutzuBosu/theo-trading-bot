@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 522.08,
-  "total_pnl": 22.08,
-  "total_pnl_pct": 4.42,
-  "today_pnl": -0.25,
-  "today_pnl_pct": -0.05,
-  "current_drawdown_pct": -0.44,
+  "equity": 522.14,
+  "total_pnl": 22.14,
+  "total_pnl_pct": 4.43,
+  "today_pnl": -0.19,
+  "today_pnl_pct": -0.04,
+  "current_drawdown_pct": -0.43,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-30T12:29:41.970411-05:00",
+  "updated_at": "2026-12-30T12:30:50.692191-05:00",
   "positions": [
     {
       "symbol": "ASTS",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-30T11:48:57.052256-05:00",
       "qty": 0.6125,
       "entry_price": 24.504,
-      "current_price": 24.535,
+      "current_price": 24.52,
       "stop": 24.01,
       "initial_stop": 24.01,
-      "unrealized_pnl": 0.02,
-      "unrealized_r": 0.06,
+      "unrealized_pnl": 0.01,
+      "unrealized_r": 0.03,
       "entry_reason": "ASTS înregistrează o scădere de -7.57% pe fondul unor titluri pesimiste ('Abandon Ship'), oferind un potențial set-up de tip 'oversold bounce' similar cu succesul înregistrat anterior pe MRNA. Intrare LONG cu miză 15 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $). · D33 Scanner: ASTS LONG -> BUY ASTS (miză ~15.00$, R:R 1:4.5)"
     },
     {
@@ -30,11 +30,11 @@
       "entry_time": "2026-12-30T09:40:23.497590-05:00",
       "qty": 0.0724,
       "entry_price": 276.42,
-      "current_price": 278.1399,
+      "current_price": 277.63,
       "stop": 272.28,
       "initial_stop": 272.28,
-      "unrealized_pnl": 0.12,
-      "unrealized_r": 0.42,
+      "unrealized_pnl": 0.09,
+      "unrealized_r": 0.29,
       "entry_reason": "CRWD înregistrează o creștere solidă de peste 5% pre-market susținută de includerea în S&P 500 Gainers și perspective optimiste pe termen lung pentru sectorul de securitate cibernetică. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: CRWD LONG -> BUY CRWD (miză ~20.00$, R:R 1:3.5)"
     },
     {
@@ -43,11 +43,11 @@
       "entry_time": "2026-12-30T09:51:16.424572-05:00",
       "qty": 0.6065,
       "entry_price": 33.042,
-      "current_price": 33.915,
+      "current_price": 33.94,
       "stop": 32.55,
       "initial_stop": 32.55,
-      "unrealized_pnl": 0.53,
-      "unrealized_r": 1.77,
+      "unrealized_pnl": 0.54,
+      "unrealized_r": 1.83,
       "entry_reason": "IonQ crește susținut de includerea în indicele S&P MidCap 400 și obligația fondurilor de index de a cumpăra acțiuni până pe 4 ianuarie, oferind un catalizator fundamental puternic pentru continuarea trendului bullish după deschiderea NYSE. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: IONQ LONG -> BUY IONQ (miză ~20.00$, R:R 1:3.5)"
     },
     {
@@ -56,11 +56,11 @@
       "entry_time": "2026-12-30T09:51:16.424572-05:00",
       "qty": 0.0374,
       "entry_price": 534.504,
-      "current_price": 531.29,
+      "current_price": 531.1395,
       "stop": 526.48,
       "initial_stop": 526.48,
-      "unrealized_pnl": -0.12,
-      "unrealized_r": -0.4,
+      "unrealized_pnl": -0.13,
+      "unrealized_r": -0.42,
       "entry_reason": "PANW înregistrează un maxim istoric susținut de atacurile cibernetice bazate pe AI și un interes sectorial puternic, în ciuda unui downgrade legat de alocarea capitalului. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: PANW LONG -> BUY PANW (miză ~19.99$, R:R 1:3.5)"
     },
     {
@@ -69,11 +69,11 @@
       "entry_time": "2026-12-30T11:44:01.237461-05:00",
       "qty": 4.3647,
       "entry_price": 59.72,
-      "current_price": 59.724,
+      "current_price": 59.745,
       "stop": 59.53,
       "initial_stop": 59.53,
-      "unrealized_pnl": 0.02,
-      "unrealized_r": 0.02,
+      "unrealized_pnl": 0.11,
+      "unrealized_r": 0.13,
       "entry_reason": "D1b short: Close=671.27, band=671.62, VWAP=674.32, tp0=663.89 · D31: QQQ SHORT -> BUY QID (2x) · AI p=0.60 · mult_oră=1.00"
     }
   ],
@@ -107,16 +107,16 @@
         "action": "enter",
         "symbol": "CRWD",
         "direction": "long",
-        "price": 277.38,
+        "price": 277.64,
         "prev_close": 263.17,
-        "gap_pct": 5.4,
-        "change_pct": 5.4,
+        "gap_pct": 5.5,
+        "change_pct": 5.5,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 273.22,
-        "target_price": 291.94,
+        "stop_price": 273.48,
+        "target_price": 292.22,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
@@ -124,84 +124,84 @@
           "CrowdStrike CEO Says Anthropic Is Losing Trust “in Buckets.” That Was Supposed to Be Its Competitive Advantage.",
           "Cybersecurity Stocks Rise After Alphabet Discloses Google Gemini Breach"
         ],
-        "reason_ro": "Acțiunile CrowdStrike cresc cu 5.40% pe fondul raliului general din sectorul de securitate cibernetică, impulsionat de breșa Google Gemini și creșterea competitorilor. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "Sectorul de securitate cibernetică crește puternic impulsionat de breșa Google Gemini și investigația FBI, iar CRWD beneficiază direct de sentimentul pozitiv și declarațiile CEO-ului. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-30T17:20:59.010749+00:00"
+        "evaluated_at": "2026-12-30T17:31:21.513228+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "ASTS",
-        "price": 24.54,
+        "price": 24.52,
         "prev_close": 26.49,
-        "gap_pct": -7.36,
+        "gap_pct": -7.44,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "IONQ",
-        "price": 33.87,
+        "price": 33.92,
         "prev_close": 32.07,
-        "gap_pct": 5.6,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "CRWD",
-        "price": 277.38,
-        "prev_close": 263.17,
-        "gap_pct": 5.4,
+        "gap_pct": 5.78,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "MARA",
-        "price": 4.51,
+        "price": 4.48,
         "prev_close": 4.75,
-        "gap_pct": -4.85,
+        "gap_pct": -5.58,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "LCID",
-        "price": 2.69,
-        "prev_close": 2.83,
-        "gap_pct": -4.78,
+        "symbol": "CRWD",
+        "price": 277.64,
+        "prev_close": 263.17,
+        "gap_pct": 5.5,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "PANW",
-        "price": 531.72,
+        "price": 531.03,
         "prev_close": 507.63,
-        "gap_pct": 4.75,
+        "gap_pct": 4.61,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "LCID",
+        "price": 2.71,
+        "prev_close": 2.83,
+        "gap_pct": -4.25,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "DFLI",
-        "price": 4.45,
+        "price": 4.3,
         "prev_close": 1.46,
-        "gap_pct": 205.1,
+        "gap_pct": 194.52,
         "source": "alpaca_movers"
       },
       {
         "symbol": "JLHL",
-        "price": 16.64,
+        "price": 17.8,
         "prev_close": 10.8,
-        "gap_pct": 54.07,
+        "gap_pct": 64.81,
         "source": "alpaca_movers"
       },
       {
         "symbol": "NWGL",
-        "price": 2.52,
+        "price": 2.5,
         "prev_close": 1.72,
-        "gap_pct": 46.51,
+        "gap_pct": 45.35,
         "source": "alpaca_movers"
       },
       {
         "symbol": "JEM",
-        "price": 3.21,
+        "price": 3.26,
         "prev_close": 5.88,
-        "gap_pct": -45.41,
+        "gap_pct": -44.56,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-30T17:20:45.455192+00:00",
+    "last_scan_at": "2026-12-30T17:30:50.692195+00:00",
     "telegram_sent_date": "2026-12-30"
   },
   "spy_start_price": 767.64,
