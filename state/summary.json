@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 524.64,
-  "total_pnl": 24.64,
-  "total_pnl_pct": 4.93,
-  "today_pnl": 2.31,
+  "equity": 524.62,
+  "total_pnl": 24.62,
+  "total_pnl_pct": 4.92,
+  "today_pnl": 2.29,
   "today_pnl_pct": 0.44,
-  "current_drawdown_pct": -0.01,
+  "current_drawdown_pct": -0.0,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-30T14:56:53.431405-05:00",
+  "updated_at": "2026-12-30T14:58:04.671242-05:00",
   "positions": [
     {
       "symbol": "ASTS",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-30T11:48:57.052256-05:00",
       "qty": 0.6125,
       "entry_price": 24.504,
-      "current_price": 24.4099,
+      "current_price": 24.455,
       "stop": 24.01,
       "initial_stop": 24.01,
-      "unrealized_pnl": -0.06,
-      "unrealized_r": -0.19,
+      "unrealized_pnl": -0.03,
+      "unrealized_r": -0.1,
       "entry_reason": "ASTS înregistrează o scădere de -7.57% pe fondul unor titluri pesimiste ('Abandon Ship'), oferind un potențial set-up de tip 'oversold bounce' similar cu succesul înregistrat anterior pe MRNA. Intrare LONG cu miză 15 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $). · D33 Scanner: ASTS LONG -> BUY ASTS (miză ~15.00$, R:R 1:4.5)"
     },
     {
@@ -30,11 +30,11 @@
       "entry_time": "2026-12-30T09:51:16.424572-05:00",
       "qty": 0.6065,
       "entry_price": 33.042,
-      "current_price": 34.19,
+      "current_price": 34.18,
       "stop": 32.55,
       "initial_stop": 32.55,
-      "unrealized_pnl": 0.7,
-      "unrealized_r": 2.33,
+      "unrealized_pnl": 0.69,
+      "unrealized_r": 2.31,
       "entry_reason": "IonQ crește susținut de includerea în indicele S&P MidCap 400 și obligația fondurilor de index de a cumpăra acțiuni până pe 4 ianuarie, oferind un catalizator fundamental puternic pentru continuarea trendului bullish după deschiderea NYSE. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: IONQ LONG -> BUY IONQ (miză ~20.00$, R:R 1:3.5)"
     },
     {
@@ -56,11 +56,11 @@
       "entry_time": "2026-12-30T14:05:06.170679-05:00",
       "qty": 3.4328,
       "entry_price": 58.07,
-      "current_price": 58.13,
+      "current_price": 58.12,
       "stop": 57.79,
       "initial_stop": 57.79,
-      "unrealized_pnl": 0.21,
-      "unrealized_r": 0.21,
+      "unrealized_pnl": 0.17,
+      "unrealized_r": 0.18,
       "entry_reason": "D1b short: Close=728.93, band=732.79, VWAP=732.67, tp0=720.91 · D31: SPY SHORT -> BUY SDS (2x) · AI p=0.60 · mult_oră=1.00"
     }
   ],
@@ -94,24 +94,24 @@
         "action": "enter",
         "symbol": "ASTS",
         "direction": "short",
-        "price": 24.39,
+        "price": 24.41,
         "prev_close": 26.49,
-        "gap_pct": -7.95,
-        "change_pct": -7.95,
-        "stake_dollars": 20.0,
-        "rr_ratio": 4.0,
+        "gap_pct": -7.85,
+        "change_pct": -7.85,
+        "stake_dollars": 15.0,
+        "rr_ratio": 3.5,
         "stop_pct": 0.015,
-        "target_pct": 0.06,
-        "stop_price": 24.76,
-        "target_price": 22.93,
-        "expected_profit_dollars": 1.2,
-        "max_loss_dollars": 0.3,
+        "target_pct": 0.0525,
+        "stop_price": 24.78,
+        "target_price": 23.13,
+        "expected_profit_dollars": 0.79,
+        "max_loss_dollars": 0.22,
         "headlines": [
           "AST SpaceMobile: Abandon Ship"
         ],
-        "reason_ro": "ASTS înregistrează o scădere puternică de -7.95% susținută de un sentiment negativ major exprimat prin știrea 'Abandon Ship', oferind o oportunitate tehnică clară de sell on strength / continuation short pe fondul presiunii de vânzare. Intrare SHORT cu miză 20 $, Risc:Reward 1:4.0 (risc -0.30 $ / țintă profit +1.20 $).",
+        "reason_ro": "Acțiunea ASTS înregistrează o scădere intraday puternică de -7.85%, corelată cu titluri de presă negative de tip 'Abandon Ship', indicând un impuls bearish validat de acțiunea prețului după trecerea primelor 15 minute ale sesiunii. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-30T19:47:49.046240+00:00"
+        "evaluated_at": "2026-12-30T19:58:06.694589+00:00"
       },
       {
         "action": "enter",
@@ -121,44 +121,44 @@
         "prev_close": 96.39,
         "gap_pct": -3.69,
         "change_pct": -3.69,
-        "stake_dollars": 15.0,
+        "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
         "stop_price": 94.22,
         "target_price": 87.96,
-        "expected_profit_dollars": 0.79,
-        "max_loss_dollars": 0.22,
+        "expected_profit_dollars": 1.05,
+        "max_loss_dollars": 0.3,
         "headlines": [
           "TAO Token Drops After Coinbase, Upbit, Bithumb Suspend TAO Deposits, Withdrawals Following $36M Hack",
           "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
           "New Research by Coinbase Exec Adds $1B to Estimated Satoshi Bitcoin Stash"
         ],
-        "reason_ro": "COIN este puternic afectată de știri negative majore, incluzând confirmarea unui hack de 87.5 milioane de dolari și suspendarea depozitelor/retragerilor pentru tokenul TAO după un atac cibernetic de 36 milioane de dolari, elemente ce justifică o poziție short intraday pe fondul presiunii de vânzare. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "COIN este puternic presată negativ pe fondul atacurilor cibernetice recente (hack-ul de 87,5 milioane $ și suspendarea depozitelor TAO) corelat cu o sesiune slabă pentru activele crypto. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-30T19:48:38.763873+00:00"
+        "evaluated_at": "2026-12-30T19:58:52.163072+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "ASTS",
-        "price": 24.39,
+        "price": 24.41,
         "prev_close": 26.49,
-        "gap_pct": -7.95,
+        "gap_pct": -7.85,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "IONQ",
-        "price": 34.06,
+        "price": 34.17,
         "prev_close": 32.07,
-        "gap_pct": 6.22,
+        "gap_pct": 6.55,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "MARA",
-        "price": 4.47,
+        "price": 4.46,
         "prev_close": 4.75,
-        "gap_pct": -5.8,
+        "gap_pct": -6.01,
         "source": "watchlist_snapshot"
       },
       {
@@ -184,34 +184,34 @@
       },
       {
         "symbol": "DFLI",
-        "price": 4.0,
+        "price": 4.05,
         "prev_close": 1.46,
-        "gap_pct": 174.07,
+        "gap_pct": 177.4,
         "source": "alpaca_movers"
       },
       {
         "symbol": "CYCU",
-        "price": 2.31,
+        "price": 2.15,
         "prev_close": 0.91,
-        "gap_pct": 154.64,
+        "gap_pct": 137.52,
         "source": "alpaca_movers"
       },
       {
         "symbol": "JLHL",
-        "price": 20.87,
+        "price": 20.2,
         "prev_close": 10.8,
-        "gap_pct": 93.24,
+        "gap_pct": 87.04,
         "source": "alpaca_movers"
       },
       {
         "symbol": "NWGL",
-        "price": 2.77,
+        "price": 2.73,
         "prev_close": 1.72,
-        "gap_pct": 61.05,
+        "gap_pct": 58.72,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-30T19:47:46.420850+00:00",
+    "last_scan_at": "2026-12-30T19:58:04.671246+00:00",
     "telegram_sent_date": "2026-12-30"
   },
   "spy_start_price": 767.64,
