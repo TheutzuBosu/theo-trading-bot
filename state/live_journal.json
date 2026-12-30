@@ -1,15 +1,8 @@
 {
   "processed_signals": [
-    "MOVER|ASTS|2026-12-30|long",
-    "MOVER|CRWD|2026-12-30|long",
-    "MOVER|IONQ|2026-12-30|long",
-    "MOVER|MRNA|2026-12-30|long",
-    "MOVER|PANW|2026-12-30|long",
-    "MOVER|PLTR|2026-12-30|long",
-    "MOVER|SNOW|2026-12-30|long",
     "QQQ|2026-12-30T11:43:00-05:00|short",
     "SPY|2026-12-30T14:01:00-05:00|short"
   ],
   "open_trades": {},
-  "last_eod_date": "2026-12-29"
+  "last_eod_date": "2026-12-30"
 }
