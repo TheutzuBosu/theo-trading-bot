@@ -5,7 +5,8 @@
     "MOVER|MRNA|2026-12-30|long",
     "MOVER|PANW|2026-12-30|long",
     "MOVER|PLTR|2026-12-30|long",
-    "MOVER|SNOW|2026-12-30|long"
+    "MOVER|SNOW|2026-12-30|long",
+    "QQQ|2026-12-30T11:43:00-05:00|short"
   ],
   "open_trades": {
     "CRWD": {
@@ -33,7 +34,7 @@
       "initial_risk_dollars": 0.2997,
       "equity_at_entry": 522.33,
       "partial_done": false,
-      "last_price": 277.16,
+      "last_price": 277.465,
       "entry_reason": "CRWD înregistrează o creștere solidă de peste 5% pre-market susținută de includerea în S&P 500 Gainers și perspective optimiste pe termen lung pentru sectorul de securitate cibernetică. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: CRWD LONG -> BUY CRWD (miză ~20.00$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 10.0,
@@ -73,7 +74,7 @@
       "initial_risk_dollars": 0.3001,
       "equity_at_entry": 522.42,
       "partial_done": false,
-      "last_price": 530.555,
+      "last_price": 530.76,
       "entry_reason": "PANW înregistrează un maxim istoric susținut de atacurile cibernetice bazate pe AI și un interes sectorial puternic, în ciuda unui downgrade legat de alocarea capitalului. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: PANW LONG -> BUY PANW (miză ~19.99$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 21.0,
@@ -113,7 +114,7 @@
       "initial_risk_dollars": 0.2984,
       "equity_at_entry": 522.42,
       "partial_done": false,
-      "last_price": 33.605,
+      "last_price": 33.6,
       "entry_reason": "IonQ crește susținut de includerea în indicele S&P MidCap 400 și obligația fondurilor de index de a cumpăra acțiuni până pe 4 ianuarie, oferind un catalizator fundamental puternic pentru continuarea trendului bullish după deschiderea NYSE. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: IONQ LONG -> BUY IONQ (miză ~20.00$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 21.0,
@@ -153,7 +154,7 @@
       "initial_risk_dollars": 0.3005,
       "equity_at_entry": 522.23,
       "partial_done": false,
-      "last_price": 212.025,
+      "last_price": 212.155,
       "entry_reason": "Palantir (PLTR) prezintă o dinamică puternică de creștere și leadership în ecranul CAN SLIM, susținută de un impuls pozitiv intraday de +3.13% după prima deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: PLTR LONG -> BUY PLTR (miză ~20.01$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 32.0,
@@ -166,6 +167,46 @@
         "vol_ratio_14d": 1.5,
         "day_of_week": 2.0,
         "cost_to_risk": 0.0093
+      }
+    },
+    "QID": {
+      "trade_id": "theo-QID-S-202612301143",
+      "signal_symbol": "QQQ",
+      "signal_direction": "short",
+      "exec_symbol": "QID",
+      "exec_direction": "long",
+      "leverage": 2,
+      "signal_time": "2026-12-30T11:43:00-05:00",
+      "entry_time": "2026-12-30T11:44:01.237461-05:00",
+      "entry_price": 59.72,
+      "qty": 4.3647,
+      "qty0": 4.3647,
+      "signal_entry_price": 671.275,
+      "signal_stop": 672.6511137499999,
+      "signal_initial_stop": 672.6511137499999,
+      "signal_target": 663.890975,
+      "signal_stop_after_target": 672.214785,
+      "exec_stop": 59.53,
+      "exec_initial_stop": 59.53,
+      "exec_target": 61.1,
+      "stop_order_id": "3c9d557b-8073-4da8-853f-d92ca369d31d",
+      "stop_seq": 0,
+      "initial_risk_dollars": 0.8293,
+      "equity_at_entry": 521.84,
+      "partial_done": false,
+      "last_price": 59.72,
+      "entry_reason": "D1b short: Close=671.27, band=671.62, VWAP=674.32, tp0=663.89 · D31: QQQ SHORT -> BUY QID (2x) · AI p=0.60 · mult_oră=1.00",
+      "features": {
+        "minute_of_day": 133.0,
+        "dist_from_band_bps": 25.96220008443506,
+        "dist_from_vwap_bps": 45.17422215283062,
+        "rv_30m": 0.00036664125296244094,
+        "sigma_14d": 0.018435008271930148,
+        "overnight_gap_bps": 24.752108375698523,
+        "ret_since_open_bps": -75.18185581642966,
+        "vol_ratio_14d": 0.5825644475152233,
+        "day_of_week": 2.0,
+        "cost_to_risk": 0.017258591594805167
       }
     }
   },
