@@ -36,7 +36,7 @@
       "initial_risk_dollars": 0.2984,
       "equity_at_entry": 522.42,
       "partial_done": false,
-      "last_price": 34.32,
+      "last_price": 34.24,
       "entry_reason": "IonQ crește susținut de includerea în indicele S&P MidCap 400 și obligația fondurilor de index de a cumpăra acțiuni până pe 4 ianuarie, oferind un catalizator fundamental puternic pentru continuarea trendului bullish după deschiderea NYSE. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: IONQ LONG -> BUY IONQ (miză ~20.00$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 21.0,
@@ -64,7 +64,7 @@
       "qty": 4.3647,
       "qty0": 4.3647,
       "signal_entry_price": 671.275,
-      "signal_stop": 670.8748008428269,
+      "signal_stop": 670.8675689008346,
       "signal_initial_stop": 672.6511137499999,
       "signal_target": 663.890975,
       "signal_stop_after_target": 672.214785,
@@ -76,7 +76,7 @@
       "initial_risk_dollars": 0.8293,
       "equity_at_entry": 521.84,
       "partial_done": false,
-      "last_price": 60.2,
+      "last_price": 60.16,
       "entry_reason": "D1b short: Close=671.27, band=671.62, VWAP=674.32, tp0=663.89 · D31: QQQ SHORT -> BUY QID (2x) · AI p=0.60 · mult_oră=1.00",
       "features": {
         "minute_of_day": 133.0,
@@ -116,7 +116,7 @@
       "initial_risk_dollars": 0.3026,
       "equity_at_entry": 521.99,
       "partial_done": false,
-      "last_price": 24.75,
+      "last_price": 24.8,
       "entry_reason": "ASTS înregistrează o scădere de -7.57% pe fondul unor titluri pesimiste ('Abandon Ship'), oferind un potențial set-up de tip 'oversold bounce' similar cu succesul înregistrat anterior pe MRNA. Intrare LONG cu miză 15 $, Risc:Reward 1:4.5 (risc -0.30 $ / țintă profit +1.35 $). · D33 Scanner: ASTS LONG -> BUY ASTS (miză ~15.00$, R:R 1:4.5)",
       "features": {
         "minute_of_day": 138.0,
@@ -156,7 +156,7 @@
       "initial_risk_dollars": 0.9612,
       "equity_at_entry": 524.38,
       "partial_done": false,
-      "last_price": 58.01,
+      "last_price": 58.0175,
       "entry_reason": "D1b short: Close=728.93, band=732.79, VWAP=732.67, tp0=720.91 · D31: SPY SHORT -> BUY SDS (2x) · AI p=0.60 · mult_oră=1.00",
       "features": {
         "minute_of_day": 271.0,
