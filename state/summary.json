@@ -12,156 +12,105 @@
   "updated_at": "2026-12-29T15:30:47.063340-05:00",
   "positions": [],
   "premarket": {
-    "updated_at": "2026-12-29T14:30:40.141403+00:00",
+    "updated_at": "2026-12-30T14:31:24.115454+00:00",
     "risk_regime": "NORMAL",
     "quotes": {
       "SPY": {
-        "price": 738.52,
-        "prev_close": 738.63,
-        "gap_pct": -0.01
+        "price": 736.11,
+        "prev_close": 736.26,
+        "gap_pct": -0.02
       },
       "QQQ": {
-        "price": 677.57,
-        "prev_close": 678.66,
-        "gap_pct": -0.16
+        "price": 676.59,
+        "prev_close": 674.69,
+        "gap_pct": 0.28
       }
     },
-    "explanation_ro": "Piața deschide aproape de nivelul de ieri, cu gap-uri insignifiante pe SPY și QQQ (-0.01% și -0.16%), în lipsa unor raportări financiare majore și a unor știri economice de impact. Investitorii digeră știrile politice internaționale și pauza dollar-ului după recentele creșteri, menținând o prudență neutră. În lipsa unui catalizator puternic, direcția favorizată la deschidere rămâne orientată spre scurt (Short) sau așteptare, până la clarificarea direcției intraday.",
+    "explanation_ro": "Piața deschide mixt, cu SPY în ușoară scădere (-0.02%) și QQQ în creștere modestă (+0.28%), în lipsa unor raportări financiare majore. Investitorii analizează știrile macroeconomice și geopolitice recente, inclusiv tensiunile legate de Cuba și incidentul din Golful Oman, dar lipsa unui catalizator direcțional puternic menține o prudență generală. Pentru deschidere, nu există o bias clară dominantă, dar atitudinea neutru-spre-usor pozitivă pe tehnologie (QQQ) favorizează o abordare flexibilă, cu atenție sporită la acțiunea prețului în primele minute.",
     "headlines": [
-      "Our top 10 things to watch in the stock market Tuesday",
-      "Starbucks to test new food items in 2027 as turnaround gains steam",
-      "Blackstone's global co-head of real estate David Levine on what he's buying now",
-      "Dollar pauses after rally as investors take Cuba strike in stride - Reuters",
-      "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
-      "Trump's Cuba strikes defy voters' midterm rebuke - Reuters"
+      "Our top 10 things to watch in the stock market Wednesday",
+      "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports - Reuters",
+      "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say - Reuters",
+      "Projectile hits vehicle carrier in Gulf of Oman, UKMTO says - Reuters",
+      "Trump's Cuba strikes raise stakes for Rubio in 2028",
+      "PODCAST: Cuba, Israeli intelligence and a holy Chow - Reuters"
     ],
     "earnings_today": [],
-    "opportunities": [
-      {
-        "action": "enter",
-        "symbol": "IONQ",
-        "direction": "long",
-        "price": 31.84,
-        "prev_close": 29.55,
-        "gap_pct": 7.75,
-        "change_pct": 7.75,
-        "stake_dollars": 20.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 31.36,
-        "target_price": 33.51,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
-        "headlines": [
-          "Company News for Dec 29, 2026",
-          "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Slip as Trump Faces Backlash on Cuba Attacks — IONQ and SKHY in Focus (UPDATED)",
-          "IonQ Stock Climbs as S&P MidCap 400 Entry Set for Jan. 4"
-        ],
-        "reason_ro": "IonQ înregistrează o creștere solidă de peste 7% susținută de anunțul oficial privind intrarea în indicele S&P MidCap 400 începând cu 4 ianuarie, oferind un catalizator fundamental puternic pentru continuarea trendului. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-29T20:28:02.402574+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "MRNA",
-        "direction": "long",
-        "price": 252.59,
-        "prev_close": 234.81,
-        "gap_pct": 7.57,
-        "change_pct": 7.57,
-        "stake_dollars": 20.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 248.8,
-        "target_price": 265.85,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
-        "headlines": [
-          "Sector Update: Healthcare Stocks Mixed in Afternoon Trading",
-          "Don't Judge Your Moderna Stock By One Bad Day",
-          "Moderna Prevails in Federal Circuit Appeal in Arbutus/Genevant Patent Litigation"
-        ],
-        "reason_ro": "Moderna a câștigat un apel federal important în litigiul de patent Arbutus/Genevant, evitând o plată contingentă masivă de 1,3 miliarde de dolari și propulsând acțiunea cu peste 7.5%. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-29T20:28:09.599410+00:00"
-      }
-    ],
+    "opportunities": [],
     "top_movers": [
       {
         "symbol": "IONQ",
-        "price": 31.84,
+        "price": 33.3,
         "prev_close": 29.55,
-        "gap_pct": 7.75,
+        "gap_pct": 12.69,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "MRNA",
-        "price": 252.59,
+        "price": 250.88,
         "prev_close": 234.81,
-        "gap_pct": 7.57,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "MARA",
-        "price": 4.71,
-        "prev_close": 4.94,
-        "gap_pct": -4.66,
+        "gap_pct": 6.84,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "UPST",
-        "price": 17.04,
+        "price": 17.06,
         "prev_close": 17.86,
-        "gap_pct": -4.59,
+        "gap_pct": -4.45,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "MU",
-        "price": 712.27,
+        "price": 718.09,
         "prev_close": 744.39,
-        "gap_pct": -4.31,
+        "gap_pct": -3.53,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "ARM",
-        "price": 180.36,
-        "prev_close": 187.07,
-        "gap_pct": -3.59,
+        "symbol": "MARA",
+        "price": 4.79,
+        "prev_close": 4.94,
+        "gap_pct": -3.04,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "UBER",
+        "price": 59.01,
+        "prev_close": 60.86,
+        "gap_pct": -3.04,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "AUC",
-        "price": 2.62,
+        "price": 2.45,
         "prev_close": 1.47,
-        "gap_pct": 77.89,
+        "gap_pct": 66.67,
         "source": "alpaca_movers"
       },
       {
         "symbol": "CSAI",
-        "price": 4.04,
+        "price": 4.07,
         "prev_close": 2.58,
-        "gap_pct": 56.59,
+        "gap_pct": 57.75,
         "source": "alpaca_movers"
       },
       {
         "symbol": "MAAS",
-        "price": 12.06,
+        "price": 12.07,
         "prev_close": 20.33,
-        "gap_pct": -40.68,
+        "gap_pct": -40.63,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "CRMX",
-        "price": 3.88,
-        "prev_close": 2.81,
-        "gap_pct": 37.9,
+        "symbol": "CCOI",
+        "price": 2.9,
+        "prev_close": 4.18,
+        "gap_pct": -30.5,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-29T20:28:00.540353+00:00",
-    "telegram_sent_date": "2026-12-29"
+    "last_scan_at": "2026-12-30T14:29:55.706340+00:00",
+    "telegram_sent_date": "2026-12-30"
   },
   "spy_start_price": 767.64,
   "weekend_briefing": {
