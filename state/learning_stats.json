@@ -1,10 +1,10 @@
 {
-  "meta_samples": 40,
+  "meta_samples": 42,
   "meta_active": true,
-  "updated_at": "2026-12-30T15:31:11.955223-05:00",
-  "total_trades_analyzed": 252,
+  "updated_at": "2026-12-31T15:30:06.190552-05:00",
+  "total_trades_analyzed": 260,
   "hourly_multipliers": {
-    "09:00": 0.985,
+    "09:00": 0.954,
     "10:00": 1.0,
     "11:00": 1.0,
     "12:00": 1.0,
@@ -14,13 +14,13 @@
   },
   "retrained_today": true,
   "last_lessons": [
-    "Deși intrarea pe CRWD a fost susținută de știri bune și pre-market optimist, prețul a lovit direct stop-loss-ul fără nicio mișcare favorabilă, învățândul-ne că entuziasmul inițial nu garantează o direcție câștigătoare.",
-    "Tranzacția pe ASTS a fost închisă prematur din cauza timpului, generând un profit minim de 0,17 $, reținând că trebuie să ajustăm durata de așteptare pentru a lăsa șansa unei reveniri de tip *oversold*.",
-    "Botul a închis tranzacția pe IONQ la limită de timp cu un profit mic de 0,76 $ (2,54R), reținând că vestea fundamentală puternică nu a generat mișcarea rapidă așteptată în piață.",
-    "Botul a cumpărat inversul QQQ (QID) pe baza unui semnal de scădere, dar deși a atins un profit maxim de 4.24R, a ieșit la limită de timp cu un profit mic de 1.96$ (2.368R), învățând că trebuia să securizeze o parte din profit înainte ca piața să inverseze.",
-    "Botul a cumpărat inversul pieței (SDS) bazat pe un semnal scurt pe SPY, dar a ieșit pe timp cu o pierdere mică de 0,21 $, deși a avansat favorabil la un moment dat; reținem că trebuia să marcheze profitul la MFE-ul de peste 1R în loc să aștepte expirarea timpului."
+    "Am pierdut 0,72$ (-1,04R) cumpărând inversul QQQ (QID) pe baza unui semnal bearish pe Daily, deoarece prețul a crescut în loc să scadă, lovind stop-loss-ul; reținem că pariurile contra tendinței principale pe indici sunt foarte riscante.",
+    "Botul a cumpărat acțiuni GE pe baza unei știri bune, dar a ieșit pe pierdere mică din cauza expirării timpului fără nicio mișcare a prețului; reținem că știrile pozitive nu garantează o revenire rapidă intraday.",
+    "Botul a închis prematur pe timp o poziție pe MRNA cu un profit minim de 0,21$, reținând că trebuie să ajustăm timpii de ieșire pentru a lăsa știrea fundamentală pozitivă să-și dezvolte potențialul.",
+    "Botul a închis tranzacția pe RKLB în timp util după ce prețul a stagnat, obținând un profit minor de 0,12 $, și reținem că lipsa de impuls inițial impune ajustarea timpului de așteptare la suport.",
+    "Tranzacția s-a închis singură după expirarea timpului fără nicio mișcare de preț, aducând un profit minim de 0,23 $, iar lecția este că trebuie să evităm acțiunile care stagnează pe loc după intrare."
   ],
-  "trained_samples": 40,
+  "trained_samples": 42,
   "new_samples_today": 0,
   "recent_win_rate": 0.325,
   "top_mistake_feature": "rv_30m",
