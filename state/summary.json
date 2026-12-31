@@ -9,7 +9,7 @@
   "today_pnl_pct": -0.11,
   "current_drawdown_pct": -0.26,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-31T10:00:39.458776-05:00",
+  "updated_at": "2026-12-31T10:01:47.161102-05:00",
   "positions": [
     {
       "symbol": "GE",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-31T09:40:37.350043-05:00",
       "qty": 0.0575,
       "entry_price": 343.09,
-      "current_price": 343.735,
+      "current_price": 343.685,
       "stop": 337.94,
       "initial_stop": 337.94,
-      "unrealized_pnl": 0.04,
-      "unrealized_r": 0.13,
+      "unrealized_pnl": 0.03,
+      "unrealized_r": 0.12,
       "entry_reason": "GE Aerospace a câștigat un contract militar de 170 milioane dolari pentru componente de motoare, oferind o oportunitate de revenire intraday după scăderea de 2.39% de la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: GE LONG -> BUY GE (miză ~19.71$, R:R 1:3.5)"
     }
   ],
@@ -78,76 +78,76 @@
     "top_movers": [
       {
         "symbol": "COIN",
-        "price": 96.27,
+        "price": 97.06,
         "prev_close": 93.31,
-        "gap_pct": 3.17,
+        "gap_pct": 4.01,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "LUNR",
-        "price": 8.9,
+        "price": 8.88,
         "prev_close": 9.18,
-        "gap_pct": -3.0,
+        "gap_pct": -3.27,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "APVO",
-        "price": 3.7,
+        "price": 3.46,
         "prev_close": 1.39,
-        "gap_pct": 165.52,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "CPOP",
-        "price": 2.5,
-        "prev_close": 1.72,
-        "gap_pct": 45.35,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "JEM",
-        "price": 4.38,
-        "prev_close": 3.36,
-        "gap_pct": 30.3,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "JLHL",
-        "price": 24.25,
-        "prev_close": 19.12,
-        "gap_pct": 26.83,
+        "gap_pct": 148.08,
         "source": "alpaca_movers"
       },
       {
         "symbol": "DFLI",
-        "price": 5.01,
+        "price": 5.08,
         "prev_close": 4.0,
-        "gap_pct": 25.25,
+        "gap_pct": 27.0,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "GUNN",
-        "price": 7.28,
-        "prev_close": 5.84,
-        "gap_pct": 24.67,
+        "symbol": "JEM",
+        "price": 4.2,
+        "prev_close": 3.36,
+        "gap_pct": 25.0,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "CPOP",
+        "price": 2.14,
+        "prev_close": 1.72,
+        "gap_pct": 24.52,
         "source": "alpaca_movers"
       },
       {
         "symbol": "RDW",
-        "price": 5.91,
+        "price": 5.92,
         "prev_close": 6.07,
-        "gap_pct": -2.64,
+        "gap_pct": -2.47,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "IONQ",
-        "price": 33.06,
-        "prev_close": 33.93,
-        "gap_pct": -2.56,
+        "symbol": "AFRM",
+        "price": 64.44,
+        "prev_close": 66.06,
+        "gap_pct": -2.45,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "SNOW",
+        "price": 313.92,
+        "prev_close": 306.96,
+        "gap_pct": 2.27,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "GE",
+        "price": 343.74,
+        "prev_close": 351.37,
+        "gap_pct": -2.17,
         "source": "watchlist_snapshot"
       }
     ],
-    "last_scan_at": "2026-12-31T14:51:45.642205+00:00",
+    "last_scan_at": "2026-12-31T15:01:47.161107+00:00",
     "telegram_sent_date": "2026-12-31"
   },
   "spy_start_price": 767.64,
