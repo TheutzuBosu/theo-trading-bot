@@ -35,7 +35,7 @@
       "initial_risk_dollars": 0.2961,
       "equity_at_entry": 523.57,
       "partial_done": false,
-      "last_price": 339.49,
+      "last_price": 339.61,
       "entry_reason": "GE Aerospace a câștigat un contract militar de 170 milioane dolari pentru componente de motoare, oferind o oportunitate de revenire intraday după scăderea de 2.39% de la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: GE LONG -> BUY GE (miză ~19.71$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 10.0,
@@ -75,7 +75,7 @@
       "initial_risk_dollars": 0.2249,
       "equity_at_entry": 522.97,
       "partial_done": false,
-      "last_price": 170.25,
+      "last_price": 170.32,
       "entry_reason": "Acțiunea SHOP scade cu 3.16% în ciuda menținerii sprijinului din partea analștilor de pe Wall Street, oferind o oportunitate atractivă de cumpărare (dip-buying) după filtrarea zgomotului de la deschidere. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: SHOP LONG -> BUY SHOP (miză ~14.99$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 52.0,
@@ -115,7 +115,7 @@
       "initial_risk_dollars": 0.2995,
       "equity_at_entry": 522.79,
       "partial_done": false,
-      "last_price": 51.545,
+      "last_price": 51.61,
       "entry_reason": "Cathie Wood a achiziționat recent peste 81.000 de acțiuni Rocket Lab, oferind un semnal puternic de încredere instituțională în timp ce acțiunea testează un nivel de suport după o corecție recentă. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: RKLB LONG -> BUY RKLB (miză ~20.00$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 116.0,
