@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 522.65,
-  "total_pnl": 22.65,
+  "equity": 522.66,
+  "total_pnl": 22.66,
   "total_pnl_pct": 4.53,
-  "today_pnl": -0.92,
-  "today_pnl_pct": -0.18,
+  "today_pnl": -0.91,
+  "today_pnl_pct": -0.17,
   "current_drawdown_pct": -0.33,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-31T13:42:26.036515-05:00",
+  "updated_at": "2026-12-31T13:43:33.157886-05:00",
   "positions": [
     {
       "symbol": "GE",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-31T09:40:37.350043-05:00",
       "qty": 0.0575,
       "entry_price": 343.09,
-      "current_price": 339.49,
+      "current_price": 339.395,
       "stop": 337.94,
       "initial_stop": 337.94,
       "unrealized_pnl": -0.21,
-      "unrealized_r": -0.7,
+      "unrealized_r": -0.72,
       "entry_reason": "GE Aerospace a câștigat un contract militar de 170 milioane dolari pentru componente de motoare, oferind o oportunitate de revenire intraday după scăderea de 2.39% de la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: GE LONG -> BUY GE (miză ~19.71$, R:R 1:3.5)"
     },
     {
@@ -30,11 +30,11 @@
       "entry_time": "2026-12-31T11:58:15.826695-05:00",
       "qty": 0.0597,
       "entry_price": 251.136,
-      "current_price": 249.7,
+      "current_price": 249.9399,
       "stop": 247.37,
       "initial_stop": 247.37,
-      "unrealized_pnl": -0.09,
-      "unrealized_r": -0.38,
+      "unrealized_pnl": -0.07,
+      "unrealized_r": -0.32,
       "entry_reason": "Moderna a obținut o victorie importantă în instanță privind brevetele, eliminând o potențială plată de 1,3 miliarde de dolari, ceea ce oferă un catalizator fundamental pozitiv în ciuda scăderii intraday de -3.29%. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MRNA LONG -> BUY MRNA (miză ~14.99$, R:R 1:3.5)"
     },
     {
@@ -94,101 +94,101 @@
         "action": "enter",
         "symbol": "RKLB",
         "direction": "long",
-        "price": 51.38,
+        "price": 51.37,
         "prev_close": 53.42,
-        "gap_pct": -3.82,
-        "change_pct": -3.82,
-        "stake_dollars": 20.0,
+        "gap_pct": -3.85,
+        "change_pct": -3.85,
+        "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 50.61,
-        "target_price": 54.08,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
+        "stop_price": 50.6,
+        "target_price": 54.07,
+        "expected_profit_dollars": 0.79,
+        "max_loss_dollars": 0.22,
         "headlines": [
-          "Rocket Lab Is Down 25% in 2026 as Investors Wait for Its First Neutron Launch. What Will It Take to Get RKLB Stock Back to $65?",
-          "Cathie Wood Buys 81,680 Rocket Lab Shares, Cuts Lunar Stock",
-          "Rocket Lab (RKLB) Launch Success Keeps Valuation Questions Front And Center"
+          "A 65-Year-Old Who Bought 1,000 AST SpaceMobile Shares at $8 Just Watched a Space-Stock Selloff Send It Down 4%. Here’s What’s Left of His $16,000 Gain",
+          "Beyond SpaceX. This Space Stock Is Building a Space Empire of Its Own.",
+          "Rocket Lab Is Down 25% in 2026 as Investors Wait for Its First Neutron Launch. What Will It Take to Get RKLB Stock Back to $65?"
         ],
-        "reason_ro": "Cathie Wood a achiziționat masiv 81.680 de acțiuni Rocket Lab, oferind un semnal puternic de încredere instituțională pe fondul scăderii recente de preț. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "Cathie Wood a cumpărat recent un pachet important de 81.680 acțiuni Rocket Lab, oferind un semnal puternic de încredere instituțională în ciuda scăderii recente de 3.85% din timpul ședinței. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-31T18:22:40.292474+00:00"
+        "evaluated_at": "2026-12-31T18:43:45.115012+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "LUNR",
-        "price": 8.78,
+        "price": 8.77,
         "prev_close": 9.18,
-        "gap_pct": -4.31,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "MRNA",
-        "price": 249.6,
-        "prev_close": 259.81,
-        "gap_pct": -3.93,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "RDW",
-        "price": 5.83,
-        "prev_close": 6.07,
-        "gap_pct": -3.87,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "RKLB",
-        "price": 51.46,
-        "prev_close": 53.42,
-        "gap_pct": -3.67,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "ASTS",
-        "price": 24.31,
-        "prev_close": 25.21,
-        "gap_pct": -3.57,
+        "gap_pct": -4.47,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "IONQ",
-        "price": 32.73,
+        "price": 32.56,
         "prev_close": 33.93,
-        "gap_pct": -3.55,
+        "gap_pct": -4.02,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "RKLB",
+        "price": 51.37,
+        "prev_close": 53.42,
+        "gap_pct": -3.85,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "ASTS",
+        "price": 24.25,
+        "prev_close": 25.21,
+        "gap_pct": -3.81,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "RDW",
+        "price": 5.84,
+        "prev_close": 6.07,
+        "gap_pct": -3.79,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "MRNA",
+        "price": 249.99,
+        "prev_close": 259.81,
+        "gap_pct": -3.78,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "WNW",
-        "price": 5.7,
+        "price": 4.45,
         "prev_close": 0.61,
-        "gap_pct": 837.35,
+        "gap_pct": 631.79,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "JEM",
+        "price": 7.16,
+        "prev_close": 3.36,
+        "gap_pct": 112.95,
         "source": "alpaca_movers"
       },
       {
         "symbol": "CPOP",
-        "price": 3.52,
+        "price": 3.44,
         "prev_close": 1.72,
-        "gap_pct": 104.42,
+        "gap_pct": 100.0,
         "source": "alpaca_movers"
       },
       {
         "symbol": "APVO",
         "price": 2.73,
-        "prev_close": 1.39,
-        "gap_pct": 95.7,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "JEM",
-        "price": 6.38,
-        "prev_close": 3.36,
-        "gap_pct": 89.88,
+        "prev_close": 1.4,
+        "gap_pct": 96.02,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-31T18:32:31.523817+00:00",
+    "last_scan_at": "2026-12-31T18:43:33.157891+00:00",
     "telegram_sent_date": "2026-12-31"
   },
   "spy_start_price": 767.64,
