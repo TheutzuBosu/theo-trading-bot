@@ -5,11 +5,11 @@
     "entry_time": "2026-12-31T09:40:37.350043-05:00",
     "qty": 0.0575,
     "entry_price": 343.09,
-    "current_price": 339.055,
+    "current_price": 339.305,
     "stop": 337.94,
     "initial_stop": 337.94,
-    "unrealized_pnl": -0.23,
-    "unrealized_r": -0.78,
+    "unrealized_pnl": -0.22,
+    "unrealized_r": -0.74,
     "entry_reason": "GE Aerospace a câștigat un contract militar de 170 milioane dolari pentru componente de motoare, oferind o oportunitate de revenire intraday după scăderea de 2.39% de la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: GE LONG -> BUY GE (miză ~19.71$, R:R 1:3.5)"
   },
   {
@@ -18,11 +18,11 @@
     "entry_time": "2026-12-31T11:58:15.826695-05:00",
     "qty": 0.0597,
     "entry_price": 251.136,
-    "current_price": 249.91,
+    "current_price": 249.745,
     "stop": 247.37,
     "initial_stop": 247.37,
-    "unrealized_pnl": -0.07,
-    "unrealized_r": -0.33,
+    "unrealized_pnl": -0.08,
+    "unrealized_r": -0.37,
     "entry_reason": "Moderna a obținut o victorie importantă în instanță privind brevetele, eliminând o potențială plată de 1,3 miliarde de dolari, ceea ce oferă un catalizator fundamental pozitiv în ciuda scăderii intraday de -3.29%. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: MRNA LONG -> BUY MRNA (miză ~14.99$, R:R 1:3.5)"
   },
   {
@@ -31,11 +31,11 @@
     "entry_time": "2026-12-31T11:26:49.416840-05:00",
     "qty": 0.386,
     "entry_price": 51.806,
-    "current_price": 51.4651,
+    "current_price": 51.5,
     "stop": 51.03,
     "initial_stop": 51.03,
-    "unrealized_pnl": -0.13,
-    "unrealized_r": -0.44,
+    "unrealized_pnl": -0.12,
+    "unrealized_r": -0.39,
     "entry_reason": "Cathie Wood a achiziționat recent peste 81.000 de acțiuni Rocket Lab, oferind un semnal puternic de încredere instituțională în timp ce acțiunea testează un nivel de suport după o corecție recentă. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: RKLB LONG -> BUY RKLB (miză ~20.00$, R:R 1:3.5)"
   },
   {
@@ -44,11 +44,11 @@
     "entry_time": "2026-12-31T10:22:51.121444-05:00",
     "qty": 0.088,
     "entry_price": 170.276,
-    "current_price": 171.82,
+    "current_price": 171.93,
     "stop": 167.72,
     "initial_stop": 167.72,
-    "unrealized_pnl": 0.14,
-    "unrealized_r": 0.6,
+    "unrealized_pnl": 0.15,
+    "unrealized_r": 0.65,
     "entry_reason": "Acțiunea SHOP scade cu 3.16% în ciuda menținerii sprijinului din partea analștilor de pe Wall Street, oferind o oportunitate atractivă de cumpărare (dip-buying) după filtrarea zgomotului de la deschidere. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: SHOP LONG -> BUY SHOP (miză ~14.99$, R:R 1:3.5)"
   }
 ]
