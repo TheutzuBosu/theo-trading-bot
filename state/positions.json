@@ -5,12 +5,25 @@
     "entry_time": "2026-12-31T09:40:37.350043-05:00",
     "qty": 0.1518,
     "entry_price": 97.396,
-    "current_price": 96.81,
+    "current_price": 96.11,
     "stop": 95.94,
     "initial_stop": 95.94,
-    "unrealized_pnl": -0.09,
-    "unrealized_r": -0.4,
+    "unrealized_pnl": -0.2,
+    "unrealized_r": -0.88,
     "entry_reason": "COIN înregistrează o creștere solidă de peste 4.8% premarket, susținută de revenirea Bitcoin peste pragul de 51.000$ și de sentimentul general pozitiv din piață. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: COIN LONG -> BUY COIN (miză ~14.78$, R:R 1:3.5)"
+  },
+  {
+    "symbol": "DFLI",
+    "direction": "long",
+    "entry_time": "2026-12-31T09:51:45.642200-05:00",
+    "qty": 3.0,
+    "entry_price": 5.03,
+    "current_price": 5.0258,
+    "stop": 4.95,
+    "initial_stop": 4.95,
+    "unrealized_pnl": -0.01,
+    "unrealized_r": -0.05,
+    "entry_reason": "DFLI înregistrează o creștere intraday solidă de +25.25% după ce a captat interesul investitorilor în știrile recente de după închiderea ședinței anterioare, depășind cu succes perioada de zgomot de la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: DFLI LONG -> BUY DFLI (miză ~15.00$, R:R 1:3.5)"
   },
   {
     "symbol": "GE",
@@ -18,11 +31,11 @@
     "entry_time": "2026-12-31T09:40:37.350043-05:00",
     "qty": 0.0575,
     "entry_price": 343.09,
-    "current_price": 343.59,
+    "current_price": 342.76,
     "stop": 337.94,
     "initial_stop": 337.94,
-    "unrealized_pnl": 0.03,
-    "unrealized_r": 0.1,
+    "unrealized_pnl": -0.02,
+    "unrealized_r": -0.06,
     "entry_reason": "GE Aerospace a câștigat un contract militar de 170 milioane dolari pentru componente de motoare, oferind o oportunitate de revenire intraday după scăderea de 2.39% de la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: GE LONG -> BUY GE (miză ~19.71$, R:R 1:3.5)"
   }
 ]
