@@ -12,122 +12,70 @@
   "updated_at": "2026-12-30T15:58:57.092326-05:00",
   "positions": [],
   "premarket": {
-    "updated_at": "2026-12-30T14:31:24.115454+00:00",
+    "updated_at": "2026-12-31T14:30:20.927896+00:00",
     "risk_regime": "NORMAL",
     "quotes": {
       "SPY": {
-        "price": 736.11,
-        "prev_close": 736.26,
-        "gap_pct": -0.02
+        "price": 727.8,
+        "prev_close": 729.58,
+        "gap_pct": -0.24
       },
       "QQQ": {
-        "price": 676.59,
-        "prev_close": 674.69,
-        "gap_pct": 0.28
+        "price": 667.78,
+        "prev_close": 669.51,
+        "gap_pct": -0.26
       }
     },
-    "explanation_ro": "Piața deschide mixt, cu SPY în ușoară scădere (-0.02%) și QQQ în creștere modestă (+0.28%), în lipsa unor raportări financiare majore. Investitorii analizează știrile macroeconomice și geopolitice recente, inclusiv tensiunile legate de Cuba și incidentul din Golful Oman, dar lipsa unui catalizator direcțional puternic menține o prudență generală. Pentru deschidere, nu există o bias clară dominantă, dar atitudinea neutru-spre-usor pozitivă pe tehnologie (QQQ) favorizează o abordare flexibilă, cu atenție sporită la acțiunea prețului în primele minute.",
+    "explanation_ro": "Piața deschide ușor în scădere, cu SPY și QQQ înregistrând gap-uri negative minore de aproximativ -0,24% și -0,26%, influențate în principal de creșterea prețului petrolului. Deși nu există raportări financiare majore astăzi, investitorii analizează știrile recente legate de sustenabilitatea acțiunilor din sectorul AI și evoluția sectorului de cibersecuritate. În aceste condiții, la deschidere este favorizată o prudență inițială, cu o ușoară preferință pentru poziții de tip Short pe termen scurt, până la clarificarea direcției intraday.",
     "headlines": [
-      "Our top 10 things to watch in the stock market Wednesday",
-      "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports - Reuters",
-      "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say - Reuters",
-      "Projectile hits vehicle carrier in Gulf of Oman, UKMTO says - Reuters",
-      "Trump's Cuba strikes raise stakes for Rubio in 2028",
-      "PODCAST: Cuba, Israeli intelligence and a holy Chow - Reuters"
+      "The S&P 500 Isn't as Passive as Most Investors Think. Here's What Happens Behind the Scenes.",
+      "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Oil Surge",
+      "Google AI Breach Echoes SolarWinds. Here’s What Cybersecurity Stocks Did in the Year After.",
+      "Google Stock At $282: What If Search Keeps Slowing?",
+      "Outlook For AI Stocks In 2027",
+      "Is The AI Bubble Actually A Bubble?"
     ],
     "earnings_today": [],
     "opportunities": [
       {
         "action": "enter",
-        "symbol": "IONQ",
-        "direction": "long",
-        "price": 34.01,
-        "prev_close": 32.07,
-        "gap_pct": 6.03,
-        "change_pct": 6.03,
-        "stake_dollars": 15.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 33.5,
-        "target_price": 35.8,
-        "expected_profit_dollars": 0.79,
-        "max_loss_dollars": 0.22,
-        "headlines": [
-          "Stock Market Today: Alphabet Hack (GOOGL), Micron Slide (MU) and a Death Cross (SPY) Weigh on Wall Street",
-          "IonQ's Biggest Opportunity Isn't Quantum Computing"
-        ],
-        "reason_ro": "IONQ înregistrează o creștere solidă de peste 6% în timpul sesiunii principale, susținută de interesul ridicat pentru perspectivele de business dincolo de calculul cuantic clasic. Trendul intraday este puternic, justificând o poziție long moderată. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-30T20:58:59.452845+00:00"
-      },
-      {
-        "action": "enter",
         "symbol": "RIOT",
         "direction": "short",
-        "price": 17.02,
+        "price": 17.01,
         "prev_close": 17.82,
-        "gap_pct": -4.43,
-        "change_pct": -4.43,
-        "stake_dollars": 15.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 17.28,
-        "target_price": 16.13,
-        "expected_profit_dollars": 0.79,
-        "max_loss_dollars": 0.22,
-        "headlines": [],
-        "reason_ro": "RIOT înregistrează o scădere intraday puternică de -4.43% pe volum ridicat, oferind un trend tehnic clar de continuare a momentumului negativ în sesiunea activă. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-30T20:59:28.815097+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "MRNA",
-        "direction": "long",
-        "price": 259.86,
-        "prev_close": 250.88,
-        "gap_pct": 3.58,
-        "change_pct": 3.58,
+        "gap_pct": -4.52,
+        "change_pct": -4.52,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 255.96,
-        "target_price": 273.5,
+        "stop_price": 17.27,
+        "target_price": 16.12,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
-          "Moderna secures $1.3bn reprieve in Covid vaccine patent dispute",
-          "Moderna Rises 2% as BofA Calls Its $1.3 Billion Patent Win the “Cleanest Outcome”",
-          "Moderna Stock Already Assumes A Lot Of Vaccine Success"
+          "Riot Platforms (RIOT) Stock Looks Overvalued On Extended Credit Line News",
+          "Riot Platforms (RIOT) Stock Dropped, So What Is Behind Its Latest Update?",
+          "AI Infrastructure Outlook 2027: Power And Cost Of Capital"
         ],
-        "reason_ro": "Moderna a obținut o victorie importantă într-un litigiu de patent pentru vaccinul COVID, primind o sumă de 1.3 miliarde dolari, catalogată de analiști drept un rezultat extrem de favorabil și susținută de creșteri de preț și volum. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "RIOT scade cu peste 4.5% în pre-deschidere pe fondul corecției Bitcoin și a îngrijorărilor legate de extinderea liniei de credit și evaluarea fundamentală ridicată. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-30T20:59:34.412820+00:00"
+        "evaluated_at": "2026-12-31T14:30:07.521409+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "IONQ",
-        "price": 34.01,
+        "price": 33.88,
         "prev_close": 32.07,
-        "gap_pct": 6.03,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "MARA",
-        "price": 4.46,
-        "prev_close": 4.75,
-        "gap_pct": -5.9,
+        "gap_pct": 5.64,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "ASTS",
-        "price": 25.15,
+        "price": 25.21,
         "prev_close": 26.49,
-        "gap_pct": -5.06,
+        "gap_pct": -4.83,
         "source": "watchlist_snapshot"
       },
       {
@@ -139,49 +87,56 @@
       },
       {
         "symbol": "RIOT",
-        "price": 17.02,
+        "price": 17.01,
         "prev_close": 17.82,
-        "gap_pct": -4.43,
+        "gap_pct": -4.52,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "MRNA",
-        "price": 259.86,
-        "prev_close": 250.88,
-        "gap_pct": 3.58,
+        "symbol": "MARA",
+        "price": 4.54,
+        "prev_close": 4.75,
+        "gap_pct": -4.32,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "NKE",
+        "price": 32.18,
+        "prev_close": 33.43,
+        "gap_pct": -3.74,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "DFLI",
-        "price": 3.98,
+        "price": 4.0,
         "prev_close": 1.46,
-        "gap_pct": 172.95,
+        "gap_pct": 173.97,
         "source": "alpaca_movers"
       },
       {
         "symbol": "CYCU",
-        "price": 2.11,
+        "price": 2.1,
         "prev_close": 0.91,
-        "gap_pct": 133.1,
+        "gap_pct": 131.99,
         "source": "alpaca_movers"
       },
       {
         "symbol": "JLHL",
-        "price": 19.26,
+        "price": 19.12,
         "prev_close": 10.8,
-        "gap_pct": 78.33,
+        "gap_pct": 77.04,
         "source": "alpaca_movers"
       },
       {
         "symbol": "NWGL",
-        "price": 2.75,
+        "price": 2.74,
         "prev_close": 1.72,
-        "gap_pct": 59.88,
+        "gap_pct": 59.3,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-30T20:58:57.092336+00:00",
-    "telegram_sent_date": "2026-12-30"
+    "last_scan_at": "2026-12-31T14:29:47.232849+00:00",
+    "telegram_sent_date": "2026-12-31"
   },
   "spy_start_price": 767.64,
   "weekend_briefing": {
