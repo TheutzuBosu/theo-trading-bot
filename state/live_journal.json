@@ -31,7 +31,7 @@
       "initial_risk_dollars": 0.221,
       "equity_at_entry": 523.57,
       "partial_done": false,
-      "last_price": 97.41,
+      "last_price": 96.81,
       "entry_reason": "COIN înregistrează o creștere solidă de peste 4.8% premarket, susținută de revenirea Bitcoin peste pragul de 51.000$ și de sentimentul general pozitiv din piață. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: COIN LONG -> BUY COIN (miză ~14.78$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 10.0,
@@ -71,7 +71,7 @@
       "initial_risk_dollars": 0.2961,
       "equity_at_entry": 523.57,
       "partial_done": false,
-      "last_price": 343.92,
+      "last_price": 343.405,
       "entry_reason": "GE Aerospace a câștigat un contract militar de 170 milioane dolari pentru componente de motoare, oferind o oportunitate de revenire intraday după scăderea de 2.39% de la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: GE LONG -> BUY GE (miză ~19.71$, R:R 1:3.5)",
       "features": {
         "minute_of_day": 10.0,
