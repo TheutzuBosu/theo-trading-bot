@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 523.52,
-  "total_pnl": 23.52,
-  "total_pnl_pct": 4.7,
-  "today_pnl": -0.05,
-  "today_pnl_pct": -0.01,
-  "current_drawdown_pct": -0.16,
+  "equity": 523.36,
+  "total_pnl": 23.36,
+  "total_pnl_pct": 4.67,
+  "today_pnl": -0.21,
+  "today_pnl_pct": -0.04,
+  "current_drawdown_pct": -0.19,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-31T09:50:37.269424-05:00",
+  "updated_at": "2026-12-31T09:51:45.642200-05:00",
   "positions": [
     {
       "symbol": "COIN",
@@ -17,12 +17,25 @@
       "entry_time": "2026-12-31T09:40:37.350043-05:00",
       "qty": 0.1518,
       "entry_price": 97.396,
-      "current_price": 96.81,
+      "current_price": 96.11,
       "stop": 95.94,
       "initial_stop": 95.94,
-      "unrealized_pnl": -0.09,
-      "unrealized_r": -0.4,
+      "unrealized_pnl": -0.2,
+      "unrealized_r": -0.88,
       "entry_reason": "COIN înregistrează o creștere solidă de peste 4.8% premarket, susținută de revenirea Bitcoin peste pragul de 51.000$ și de sentimentul general pozitiv din piață. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: COIN LONG -> BUY COIN (miză ~14.78$, R:R 1:3.5)"
+    },
+    {
+      "symbol": "DFLI",
+      "direction": "long",
+      "entry_time": "2026-12-31T09:51:45.642200-05:00",
+      "qty": 3.0,
+      "entry_price": 5.03,
+      "current_price": 5.0258,
+      "stop": 4.95,
+      "initial_stop": 4.95,
+      "unrealized_pnl": -0.01,
+      "unrealized_r": -0.05,
+      "entry_reason": "DFLI înregistrează o creștere intraday solidă de +25.25% după ce a captat interesul investitorilor în știrile recente de după închiderea ședinței anterioare, depășind cu succes perioada de zgomot de la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: DFLI LONG -> BUY DFLI (miză ~15.00$, R:R 1:3.5)"
     },
     {
       "symbol": "GE",
@@ -30,11 +43,11 @@
       "entry_time": "2026-12-31T09:40:37.350043-05:00",
       "qty": 0.0575,
       "entry_price": 343.09,
-      "current_price": 343.59,
+      "current_price": 342.76,
       "stop": 337.94,
       "initial_stop": 337.94,
-      "unrealized_pnl": 0.03,
-      "unrealized_r": 0.1,
+      "unrealized_pnl": -0.02,
+      "unrealized_r": -0.06,
       "entry_reason": "GE Aerospace a câștigat un contract militar de 170 milioane dolari pentru componente de motoare, oferind o oportunitate de revenire intraday după scăderea de 2.39% de la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: GE LONG -> BUY GE (miză ~19.71$, R:R 1:3.5)"
     }
   ],
@@ -66,151 +79,101 @@
     "opportunities": [
       {
         "action": "enter",
-        "symbol": "COIN",
+        "symbol": "DFLI",
         "direction": "long",
-        "price": 97.83,
-        "prev_close": 93.31,
-        "gap_pct": 4.84,
-        "change_pct": 4.84,
-        "stake_dollars": 15.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 96.36,
-        "target_price": 102.97,
-        "expected_profit_dollars": 0.79,
-        "max_loss_dollars": 0.22,
-        "headlines": [
-          "S&P 500 Premarket Movers for December 31: Energy Gains, Airlines Decline",
-          "How Much More Could You Lose In Coinbase Stock?",
-          "Better Buy in 2027: XRP, Solana, or Bitcoin?"
-        ],
-        "reason_ro": "COIN înregistrează o creștere solidă de peste 4.8% premarket, susținută de revenirea Bitcoin peste pragul de 51.000$ și de sentimentul general pozitiv din piață. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-31T14:40:38.479363+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "GE",
-        "direction": "long",
-        "price": 342.98,
-        "prev_close": 351.37,
-        "gap_pct": -2.39,
-        "change_pct": -2.39,
+        "price": 5.01,
+        "prev_close": 4.0,
+        "gap_pct": 25.25,
+        "change_pct": 25.25,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 337.84,
-        "target_price": 360.99,
+        "stop_price": 4.93,
+        "target_price": 5.27,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
-          "GE Aerospace Wins $170 Million Military Engine Components Deal",
-          "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
-          "3 Defense Stocks Investors Are Watching As Taiwan Strait Risks Rise"
+          "After-Hours Stock Movers: Gainers and Decliners After Today's US Market Close"
         ],
-        "reason_ro": "GE Aerospace a câștigat un contract militar de 170 milioane dolari pentru componente de motoare, oferind o oportunitate de revenire intraday după scăderea de 2.39% de la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-31T14:41:01.344192+00:00"
-      },
-      {
-        "action": "enter",
-        "symbol": "SHOP",
-        "direction": "short",
-        "price": 171.97,
-        "prev_close": 176.07,
-        "gap_pct": -2.33,
-        "change_pct": -2.33,
-        "stake_dollars": 15.0,
-        "rr_ratio": 3.5,
-        "stop_pct": 0.015,
-        "target_pct": 0.0525,
-        "stop_price": 174.55,
-        "target_price": 162.94,
-        "expected_profit_dollars": 0.79,
-        "max_loss_dollars": 0.22,
-        "headlines": [
-          "Wall Street Wrap: Analysts Back SPCX, SHOP and ANT– GEV, PANW, PEP Draw Downgrades"
-        ],
-        "reason_ro": "Acțiunea SHOP înregistrează o scădere de -2.33% susținută de menținerea interesului analștilor Wall Street, însă presiunea pe vânzare din pre-market și deschiderea recentă a sesiunii oferă un impuls tehnic favorabil pentru continuarea direcției descendente. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
-        "fractionable": true,
-        "evaluated_at": "2026-12-31T14:41:06.905238+00:00"
+        "reason_ro": "DFLI înregistrează o creștere intraday solidă de +25.25% după ce a captat interesul investitorilor în știrile recente de după închiderea ședinței anterioare, depășind cu succes perioada de zgomot de la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "fractionable": false,
+        "evaluated_at": "2026-12-31T14:52:01.418204+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "COIN",
-        "price": 97.83,
+        "price": 96.27,
         "prev_close": 93.31,
-        "gap_pct": 4.84,
+        "gap_pct": 3.17,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "CPOP",
-        "price": 2.59,
-        "prev_close": 1.72,
-        "gap_pct": 50.83,
-        "source": "alpaca_movers"
+        "symbol": "LUNR",
+        "price": 8.9,
+        "prev_close": 9.18,
+        "gap_pct": -3.0,
+        "source": "watchlist_snapshot"
       },
       {
         "symbol": "APVO",
-        "price": 2.05,
-        "prev_close": 1.4,
-        "gap_pct": 46.95,
+        "price": 3.7,
+        "prev_close": 1.39,
+        "gap_pct": 165.52,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "DFLI",
-        "price": 5.16,
-        "prev_close": 4.0,
-        "gap_pct": 29.0,
+        "symbol": "CPOP",
+        "price": 2.5,
+        "prev_close": 1.72,
+        "gap_pct": 45.35,
         "source": "alpaca_movers"
       },
       {
         "symbol": "JEM",
-        "price": 4.22,
+        "price": 4.38,
         "prev_close": 3.36,
-        "gap_pct": 25.6,
+        "gap_pct": 30.3,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "JLHL",
+        "price": 24.25,
+        "prev_close": 19.12,
+        "gap_pct": 26.83,
+        "source": "alpaca_movers"
+      },
+      {
+        "symbol": "DFLI",
+        "price": 5.01,
+        "prev_close": 4.0,
+        "gap_pct": 25.25,
         "source": "alpaca_movers"
       },
       {
         "symbol": "GUNN",
-        "price": 7.3,
+        "price": 7.28,
         "prev_close": 5.84,
-        "gap_pct": 25.0,
+        "gap_pct": 24.67,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "ZTG",
-        "price": 3.3,
-        "prev_close": 4.16,
-        "gap_pct": -20.73,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "MARA",
-        "price": 4.59,
-        "prev_close": 4.47,
-        "gap_pct": 2.8,
+        "symbol": "RDW",
+        "price": 5.91,
+        "prev_close": 6.07,
+        "gap_pct": -2.64,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "AFRM",
-        "price": 64.48,
-        "prev_close": 66.06,
-        "gap_pct": -2.39,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "GE",
-        "price": 342.98,
-        "prev_close": 351.37,
-        "gap_pct": -2.39,
+        "symbol": "IONQ",
+        "price": 33.06,
+        "prev_close": 33.93,
+        "gap_pct": -2.56,
         "source": "watchlist_snapshot"
       }
     ],
-    "last_scan_at": "2026-12-31T14:40:37.350048+00:00",
+    "last_scan_at": "2026-12-31T14:51:45.642205+00:00",
     "telegram_sent_date": "2026-12-31"
   },
   "spy_start_price": 767.64,
