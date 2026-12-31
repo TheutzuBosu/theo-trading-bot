@@ -2,15 +2,42 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 523.57,
-  "total_pnl": 23.57,
+  "equity": 523.54,
+  "total_pnl": 23.54,
   "total_pnl_pct": 4.71,
-  "today_pnl": 0.0,
-  "today_pnl_pct": 0.0,
-  "current_drawdown_pct": -0.15,
+  "today_pnl": -0.03,
+  "today_pnl_pct": -0.01,
+  "current_drawdown_pct": -0.16,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-31T09:39:32.765982-05:00",
-  "positions": [],
+  "updated_at": "2026-12-31T09:40:37.350043-05:00",
+  "positions": [
+    {
+      "symbol": "COIN",
+      "direction": "long",
+      "entry_time": "2026-12-31T09:40:37.350043-05:00",
+      "qty": 0.1518,
+      "entry_price": 97.396,
+      "current_price": 97.2601,
+      "stop": 95.94,
+      "initial_stop": 95.94,
+      "unrealized_pnl": -0.02,
+      "unrealized_r": -0.09,
+      "entry_reason": "COIN înregistrează o creștere solidă de peste 4.8% premarket, susținută de revenirea Bitcoin peste pragul de 51.000$ și de sentimentul general pozitiv din piață. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: COIN LONG -> BUY COIN (miză ~14.78$, R:R 1:3.5)"
+    },
+    {
+      "symbol": "GE",
+      "direction": "long",
+      "entry_time": "2026-12-31T09:40:37.350043-05:00",
+      "qty": 0.0575,
+      "entry_price": 343.09,
+      "current_price": 342.745,
+      "stop": 337.94,
+      "initial_stop": 337.94,
+      "unrealized_pnl": -0.02,
+      "unrealized_r": -0.07,
+      "entry_reason": "GE Aerospace a câștigat un contract militar de 170 milioane dolari pentru componente de motoare, oferind o oportunitate de revenire intraday după scăderea de 2.39% de la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: GE LONG -> BUY GE (miză ~19.71$, R:R 1:3.5)"
+    }
+  ],
   "premarket": {
     "updated_at": "2026-12-31T14:30:20.927896+00:00",
     "risk_regime": "NORMAL",
@@ -39,103 +66,151 @@
     "opportunities": [
       {
         "action": "enter",
-        "symbol": "RIOT",
-        "direction": "short",
-        "price": 17.01,
-        "prev_close": 17.82,
-        "gap_pct": -4.52,
-        "change_pct": -4.52,
+        "symbol": "COIN",
+        "direction": "long",
+        "price": 97.83,
+        "prev_close": 93.31,
+        "gap_pct": 4.84,
+        "change_pct": 4.84,
+        "stake_dollars": 15.0,
+        "rr_ratio": 3.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0525,
+        "stop_price": 96.36,
+        "target_price": 102.97,
+        "expected_profit_dollars": 0.79,
+        "max_loss_dollars": 0.22,
+        "headlines": [
+          "S&P 500 Premarket Movers for December 31: Energy Gains, Airlines Decline",
+          "How Much More Could You Lose In Coinbase Stock?",
+          "Better Buy in 2027: XRP, Solana, or Bitcoin?"
+        ],
+        "reason_ro": "COIN înregistrează o creștere solidă de peste 4.8% premarket, susținută de revenirea Bitcoin peste pragul de 51.000$ și de sentimentul general pozitiv din piață. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-31T14:40:38.479363+00:00"
+      },
+      {
+        "action": "enter",
+        "symbol": "GE",
+        "direction": "long",
+        "price": 342.98,
+        "prev_close": 351.37,
+        "gap_pct": -2.39,
+        "change_pct": -2.39,
         "stake_dollars": 20.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 17.27,
-        "target_price": 16.12,
+        "stop_price": 337.84,
+        "target_price": 360.99,
         "expected_profit_dollars": 1.05,
         "max_loss_dollars": 0.3,
         "headlines": [
-          "Riot Platforms (RIOT) Stock Looks Overvalued On Extended Credit Line News",
-          "Riot Platforms (RIOT) Stock Dropped, So What Is Behind Its Latest Update?",
-          "AI Infrastructure Outlook 2027: Power And Cost Of Capital"
+          "GE Aerospace Wins $170 Million Military Engine Components Deal",
+          "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
+          "3 Defense Stocks Investors Are Watching As Taiwan Strait Risks Rise"
         ],
-        "reason_ro": "RIOT scade cu peste 4.5% în pre-deschidere pe fondul corecției Bitcoin și a îngrijorărilor legate de extinderea liniei de credit și evaluarea fundamentală ridicată. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "GE Aerospace a câștigat un contract militar de 170 milioane dolari pentru componente de motoare, oferind o oportunitate de revenire intraday după scăderea de 2.39% de la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-31T14:30:07.521409+00:00"
+        "evaluated_at": "2026-12-31T14:41:01.344192+00:00"
+      },
+      {
+        "action": "enter",
+        "symbol": "SHOP",
+        "direction": "short",
+        "price": 171.97,
+        "prev_close": 176.07,
+        "gap_pct": -2.33,
+        "change_pct": -2.33,
+        "stake_dollars": 15.0,
+        "rr_ratio": 3.5,
+        "stop_pct": 0.015,
+        "target_pct": 0.0525,
+        "stop_price": 174.55,
+        "target_price": 162.94,
+        "expected_profit_dollars": 0.79,
+        "max_loss_dollars": 0.22,
+        "headlines": [
+          "Wall Street Wrap: Analysts Back SPCX, SHOP and ANT– GEV, PANW, PEP Draw Downgrades"
+        ],
+        "reason_ro": "Acțiunea SHOP înregistrează o scădere de -2.33% susținută de menținerea interesului analștilor Wall Street, însă presiunea pe vânzare din pre-market și deschiderea recentă a sesiunii oferă un impuls tehnic favorabil pentru continuarea direcției descendente. Intrare SHORT cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "fractionable": true,
+        "evaluated_at": "2026-12-31T14:41:06.905238+00:00"
       }
     ],
     "top_movers": [
       {
-        "symbol": "IONQ",
-        "price": 33.88,
-        "prev_close": 32.07,
-        "gap_pct": 5.64,
+        "symbol": "COIN",
+        "price": 97.83,
+        "prev_close": 93.31,
+        "gap_pct": 4.84,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "ASTS",
-        "price": 25.21,
-        "prev_close": 26.49,
-        "gap_pct": -4.83,
-        "source": "watchlist_snapshot"
+        "symbol": "CPOP",
+        "price": 2.59,
+        "prev_close": 1.72,
+        "gap_pct": 50.83,
+        "source": "alpaca_movers"
       },
       {
-        "symbol": "LCID",
-        "price": 2.69,
-        "prev_close": 2.83,
-        "gap_pct": -4.6,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "RIOT",
-        "price": 17.01,
-        "prev_close": 17.82,
-        "gap_pct": -4.52,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "MARA",
-        "price": 4.54,
-        "prev_close": 4.75,
-        "gap_pct": -4.32,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "NKE",
-        "price": 32.18,
-        "prev_close": 33.43,
-        "gap_pct": -3.74,
-        "source": "watchlist_snapshot"
+        "symbol": "APVO",
+        "price": 2.05,
+        "prev_close": 1.4,
+        "gap_pct": 46.95,
+        "source": "alpaca_movers"
       },
       {
         "symbol": "DFLI",
-        "price": 4.0,
-        "prev_close": 1.46,
-        "gap_pct": 173.97,
+        "price": 5.16,
+        "prev_close": 4.0,
+        "gap_pct": 29.0,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "CYCU",
-        "price": 2.1,
-        "prev_close": 0.91,
-        "gap_pct": 131.99,
+        "symbol": "JEM",
+        "price": 4.22,
+        "prev_close": 3.36,
+        "gap_pct": 25.6,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "JLHL",
-        "price": 19.12,
-        "prev_close": 10.8,
-        "gap_pct": 77.04,
+        "symbol": "GUNN",
+        "price": 7.3,
+        "prev_close": 5.84,
+        "gap_pct": 25.0,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "NWGL",
-        "price": 2.74,
-        "prev_close": 1.72,
-        "gap_pct": 59.3,
+        "symbol": "ZTG",
+        "price": 3.3,
+        "prev_close": 4.16,
+        "gap_pct": -20.73,
         "source": "alpaca_movers"
+      },
+      {
+        "symbol": "MARA",
+        "price": 4.59,
+        "prev_close": 4.47,
+        "gap_pct": 2.8,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "AFRM",
+        "price": 64.48,
+        "prev_close": 66.06,
+        "gap_pct": -2.39,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "GE",
+        "price": 342.98,
+        "prev_close": 351.37,
+        "gap_pct": -2.39,
+        "source": "watchlist_snapshot"
       }
     ],
-    "last_scan_at": "2026-12-31T14:29:47.232849+00:00",
+    "last_scan_at": "2026-12-31T14:40:37.350048+00:00",
     "telegram_sent_date": "2026-12-31"
   },
   "spy_start_price": 767.64,
