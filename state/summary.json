@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 522.95,
-  "total_pnl": 22.95,
+  "equity": 522.96,
+  "total_pnl": 22.96,
   "total_pnl_pct": 4.59,
-  "today_pnl": -0.62,
+  "today_pnl": -0.61,
   "today_pnl_pct": -0.12,
   "current_drawdown_pct": -0.27,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-31T10:53:42.228183-05:00",
+  "updated_at": "2026-12-31T10:54:47.931062-05:00",
   "positions": [
     {
       "symbol": "GE",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-31T09:40:37.350043-05:00",
       "qty": 0.0575,
       "entry_price": 343.09,
-      "current_price": 342.04,
+      "current_price": 342.01,
       "stop": 337.94,
       "initial_stop": 337.94,
       "unrealized_pnl": -0.06,
-      "unrealized_r": -0.2,
+      "unrealized_r": -0.21,
       "entry_reason": "GE Aerospace a câștigat un contract militar de 170 milioane dolari pentru componente de motoare, oferind o oportunitate de revenire intraday după scăderea de 2.39% de la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: GE LONG -> BUY GE (miză ~19.71$, R:R 1:3.5)"
     },
     {
@@ -30,11 +30,11 @@
       "entry_time": "2026-12-31T10:22:51.121444-05:00",
       "qty": 0.088,
       "entry_price": 170.276,
-      "current_price": 170.735,
+      "current_price": 170.825,
       "stop": 167.72,
       "initial_stop": 167.72,
-      "unrealized_pnl": 0.04,
-      "unrealized_r": 0.18,
+      "unrealized_pnl": 0.05,
+      "unrealized_r": 0.21,
       "entry_reason": "Acțiunea SHOP scade cu 3.16% în ciuda menținerii sprijinului din partea analștilor de pe Wall Street, oferind o oportunitate atractivă de cumpărare (dip-buying) după filtrarea zgomotului de la deschidere. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: SHOP LONG -> BUY SHOP (miză ~14.99$, R:R 1:3.5)"
     }
   ],
@@ -91,76 +91,76 @@
     "top_movers": [
       {
         "symbol": "IONQ",
-        "price": 32.61,
+        "price": 32.48,
         "prev_close": 33.93,
-        "gap_pct": -3.89,
+        "gap_pct": -4.26,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "LUNR",
-        "price": 8.88,
+        "price": 8.82,
         "prev_close": 9.18,
-        "gap_pct": -3.27,
-        "source": "watchlist_snapshot"
-      },
-      {
-        "symbol": "COIN",
-        "price": 96.36,
-        "prev_close": 93.31,
-        "gap_pct": 3.26,
+        "gap_pct": -3.81,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "RDW",
-        "price": 5.88,
+        "price": 5.86,
         "prev_close": 6.07,
-        "gap_pct": -3.13,
+        "gap_pct": -3.46,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "ASTS",
+        "price": 24.44,
+        "prev_close": 25.21,
+        "gap_pct": -3.05,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "AFRM",
+        "price": 64.08,
+        "prev_close": 66.06,
+        "gap_pct": -3.0,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "WNW",
-        "price": 3.26,
+        "price": 3.44,
         "prev_close": 0.61,
-        "gap_pct": 436.1,
+        "gap_pct": 465.7,
         "source": "alpaca_movers"
       },
       {
         "symbol": "APVO",
-        "price": 3.08,
+        "price": 3.27,
         "prev_close": 1.4,
-        "gap_pct": 120.75,
+        "gap_pct": 134.05,
         "source": "alpaca_movers"
       },
       {
         "symbol": "CPOP",
-        "price": 2.44,
+        "price": 2.5,
         "prev_close": 1.72,
-        "gap_pct": 41.86,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "JEM",
-        "price": 4.75,
-        "prev_close": 3.36,
-        "gap_pct": 41.52,
+        "gap_pct": 45.35,
         "source": "alpaca_movers"
       },
       {
         "symbol": "JLHL",
-        "price": 25.5,
+        "price": 27.65,
         "prev_close": 19.12,
-        "gap_pct": 33.37,
+        "gap_pct": 44.61,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "SHOP",
-        "price": 170.9,
-        "prev_close": 176.07,
-        "gap_pct": -2.94,
-        "source": "watchlist_snapshot"
+        "symbol": "JEM",
+        "price": 4.55,
+        "prev_close": 3.36,
+        "gap_pct": 35.42,
+        "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-31T15:44:14.123567+00:00",
+    "last_scan_at": "2026-12-31T15:54:47.931066+00:00",
     "telegram_sent_date": "2026-12-31"
   },
   "spy_start_price": 767.64,
