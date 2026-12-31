@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 522.94,
-  "total_pnl": 22.94,
+  "equity": 522.95,
+  "total_pnl": 22.95,
   "total_pnl_pct": 4.59,
-  "today_pnl": -0.63,
+  "today_pnl": -0.62,
   "today_pnl_pct": -0.12,
   "current_drawdown_pct": -0.27,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-31T11:03:46.758683-05:00",
+  "updated_at": "2026-12-31T11:04:55.391053-05:00",
   "positions": [
     {
       "symbol": "GE",
@@ -17,11 +17,11 @@
       "entry_time": "2026-12-31T09:40:37.350043-05:00",
       "qty": 0.0575,
       "entry_price": 343.09,
-      "current_price": 341.98,
+      "current_price": 342.05,
       "stop": 337.94,
       "initial_stop": 337.94,
       "unrealized_pnl": -0.06,
-      "unrealized_r": -0.22,
+      "unrealized_r": -0.2,
       "entry_reason": "GE Aerospace a câștigat un contract militar de 170 milioane dolari pentru componente de motoare, oferind o oportunitate de revenire intraday după scăderea de 2.39% de la deschidere. Intrare LONG cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $). · D33 Scanner: GE LONG -> BUY GE (miză ~19.71$, R:R 1:3.5)"
     },
     {
@@ -30,11 +30,11 @@
       "entry_time": "2026-12-31T10:22:51.121444-05:00",
       "qty": 0.088,
       "entry_price": 170.276,
-      "current_price": 170.6,
+      "current_price": 170.66,
       "stop": 167.72,
       "initial_stop": 167.72,
       "unrealized_pnl": 0.03,
-      "unrealized_r": 0.13,
+      "unrealized_r": 0.15,
       "entry_reason": "Acțiunea SHOP scade cu 3.16% în ciuda menținerii sprijinului din partea analștilor de pe Wall Street, oferind o oportunitate atractivă de cumpărare (dip-buying) după filtrarea zgomotului de la deschidere. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: SHOP LONG -> BUY SHOP (miză ~14.99$, R:R 1:3.5)"
     }
   ],
@@ -67,40 +67,40 @@
       {
         "action": "enter",
         "symbol": "SHOP",
-        "direction": "short",
-        "price": 170.9,
+        "direction": "long",
+        "price": 170.64,
         "prev_close": 176.07,
-        "gap_pct": -2.94,
-        "change_pct": -2.94,
-        "stake_dollars": 20.0,
+        "gap_pct": -3.08,
+        "change_pct": -3.08,
+        "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 173.46,
-        "target_price": 161.93,
-        "expected_profit_dollars": 1.05,
-        "max_loss_dollars": 0.3,
+        "stop_price": 168.08,
+        "target_price": 179.6,
+        "expected_profit_dollars": 0.79,
+        "max_loss_dollars": 0.22,
         "headlines": [
           "Wall Street Wrap: Analysts Back SPCX, SHOP and ANT– GEV, PANW, PEP Draw Downgrades"
         ],
-        "reason_ro": "SHOP înregistrează o scădere intraday de 2.94% pe fondul mențiunii pozitive din analizele Wall Street, dar acțiunea confirmă un momentum descendent puternic post-deschidere, oferind o oportunitate validă de sell pe continuarea trendului. Intrare SHORT cu miză 20 $, Risc:Reward 1:3.5 (risc -0.30 $ / țintă profit +1.05 $).",
+        "reason_ro": "SHOP este susținută de Wall Street printr-o recomandare pozitivă din partea analiștilor, iar scăderea intraday de -3.08% oferă un punct atractiv de intrare în sensul reluării trendului principal, evitând zgomotul de la deschidere. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-31T15:44:53.451126+00:00"
+        "evaluated_at": "2026-12-31T16:05:34.724347+00:00"
       }
     ],
     "top_movers": [
       {
         "symbol": "IONQ",
-        "price": 32.48,
+        "price": 32.4,
         "prev_close": 33.93,
-        "gap_pct": -4.26,
+        "gap_pct": -4.51,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "LUNR",
-        "price": 8.82,
+        "price": 8.81,
         "prev_close": 9.18,
-        "gap_pct": -3.81,
+        "gap_pct": -3.98,
         "source": "watchlist_snapshot"
       },
       {
@@ -112,16 +112,23 @@
       },
       {
         "symbol": "ASTS",
-        "price": 24.44,
+        "price": 24.34,
         "prev_close": 25.21,
-        "gap_pct": -3.05,
+        "gap_pct": -3.45,
         "source": "watchlist_snapshot"
       },
       {
-        "symbol": "AFRM",
-        "price": 64.08,
-        "prev_close": 66.06,
-        "gap_pct": -3.0,
+        "symbol": "RKLB",
+        "price": 51.73,
+        "prev_close": 53.42,
+        "gap_pct": -3.16,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "SHOP",
+        "price": 170.64,
+        "prev_close": 176.07,
+        "gap_pct": -3.08,
         "source": "watchlist_snapshot"
       },
       {
@@ -133,34 +140,27 @@
       },
       {
         "symbol": "APVO",
-        "price": 3.27,
-        "prev_close": 1.4,
-        "gap_pct": 134.05,
+        "price": 3.15,
+        "prev_close": 1.39,
+        "gap_pct": 125.81,
         "source": "alpaca_movers"
       },
       {
         "symbol": "CPOP",
-        "price": 2.5,
+        "price": 3.19,
         "prev_close": 1.72,
-        "gap_pct": 45.35,
+        "gap_pct": 85.47,
         "source": "alpaca_movers"
       },
       {
         "symbol": "JLHL",
-        "price": 27.65,
+        "price": 27.16,
         "prev_close": 19.12,
-        "gap_pct": 44.61,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "JEM",
-        "price": 4.55,
-        "prev_close": 3.36,
-        "gap_pct": 35.42,
+        "gap_pct": 42.05,
         "source": "alpaca_movers"
       }
     ],
-    "last_scan_at": "2026-12-31T15:54:47.931066+00:00",
+    "last_scan_at": "2026-12-31T16:04:55.391058+00:00",
     "telegram_sent_date": "2026-12-31"
   },
   "spy_start_price": 767.64,
