@@ -1,16 +1,8 @@
 {
   "processed_signals": [
-    "MOVER|COIN|2026-12-31|long",
-    "MOVER|DFLI|2026-12-31|long",
-    "MOVER|GE|2026-12-31|long",
-    "MOVER|MRNA|2026-12-31|long",
-    "MOVER|RKLB|2026-12-31|long",
-    "MOVER|SHOP|2026-12-31|long",
-    "QQQ|2026-12-30T11:43:00-05:00|short",
     "QQQ|2026-12-31T14:47:00-05:00|short",
-    "SPY|2026-12-30T14:01:00-05:00|short",
     "SPY|2026-12-31T14:47:00-05:00|short"
   ],
   "open_trades": {},
-  "last_eod_date": "2026-12-30"
+  "last_eod_date": "2026-12-31"
 }
