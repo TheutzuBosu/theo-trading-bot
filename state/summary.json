@@ -2,14 +2,14 @@
   "mode": "PAPER",
   "is_sample": false,
   "initial_capital": 500.0,
-  "equity": 522.95,
-  "total_pnl": 22.95,
+  "equity": 522.97,
+  "total_pnl": 22.97,
   "total_pnl_pct": 4.59,
-  "today_pnl": -0.62,
-  "today_pnl_pct": -0.12,
+  "today_pnl": -0.6,
+  "today_pnl_pct": -0.11,
   "current_drawdown_pct": -0.27,
   "max_drawdown_pct": -2.33,
-  "updated_at": "2026-12-31T10:32:42.678150-05:00",
+  "updated_at": "2026-12-31T10:33:49.216380-05:00",
   "positions": [
     {
       "symbol": "GE",
@@ -17,7 +17,7 @@
       "entry_time": "2026-12-31T09:40:37.350043-05:00",
       "qty": 0.0575,
       "entry_price": 343.09,
-      "current_price": 342.7,
+      "current_price": 342.695,
       "stop": 337.94,
       "initial_stop": 337.94,
       "unrealized_pnl": -0.02,
@@ -30,11 +30,11 @@
       "entry_time": "2026-12-31T10:22:51.121444-05:00",
       "qty": 0.088,
       "entry_price": 170.276,
-      "current_price": 170.29,
+      "current_price": 170.47,
       "stop": 167.72,
       "initial_stop": 167.72,
-      "unrealized_pnl": 0.0,
-      "unrealized_r": 0.01,
+      "unrealized_pnl": 0.02,
+      "unrealized_r": 0.08,
       "entry_reason": "Acțiunea SHOP scade cu 3.16% în ciuda menținerii sprijinului din partea analștilor de pe Wall Street, oferind o oportunitate atractivă de cumpărare (dip-buying) după filtrarea zgomotului de la deschidere. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $). · D33 Scanner: SHOP LONG -> BUY SHOP (miză ~14.99$, R:R 1:3.5)"
     }
   ],
@@ -68,60 +68,74 @@
         "action": "enter",
         "symbol": "SHOP",
         "direction": "long",
-        "price": 170.5,
+        "price": 170.25,
         "prev_close": 176.07,
-        "gap_pct": -3.16,
-        "change_pct": -3.16,
+        "gap_pct": -3.31,
+        "change_pct": -3.31,
         "stake_dollars": 15.0,
         "rr_ratio": 3.5,
         "stop_pct": 0.015,
         "target_pct": 0.0525,
-        "stop_price": 167.94,
-        "target_price": 179.45,
+        "stop_price": 167.7,
+        "target_price": 179.19,
         "expected_profit_dollars": 0.79,
         "max_loss_dollars": 0.22,
         "headlines": [
           "Wall Street Wrap: Analysts Back SPCX, SHOP and ANT– GEV, PANW, PEP Draw Downgrades"
         ],
-        "reason_ro": "Acțiunea SHOP scade cu 3.16% în ciuda menținerii sprijinului din partea analștilor de pe Wall Street, oferind o oportunitate atractivă de cumpărare (dip-buying) după filtrarea zgomotului de la deschidere. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
+        "reason_ro": "Shopify (SHOP) înregistrează o corecție de -3.31% dar beneficiază de sprijinul analștilor pe Wall Street, oferind o oportunitate atractivă de cumpărare (dip buying) pe suport după filtrarea zgomotului de la deschidere. Intrare LONG cu miză 15 $, Risc:Reward 1:3.5 (risc -0.22 $ / țintă profit +0.79 $).",
         "fractionable": true,
-        "evaluated_at": "2026-12-31T15:23:00.039246+00:00"
+        "evaluated_at": "2026-12-31T15:34:04.227294+00:00"
       }
     ],
     "top_movers": [
       {
+        "symbol": "IONQ",
+        "price": 32.73,
+        "prev_close": 33.93,
+        "gap_pct": -3.54,
+        "source": "watchlist_snapshot"
+      },
+      {
         "symbol": "COIN",
-        "price": 96.59,
+        "price": 96.48,
         "prev_close": 93.31,
-        "gap_pct": 3.51,
+        "gap_pct": 3.39,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "SHOP",
-        "price": 170.5,
+        "price": 170.25,
         "prev_close": 176.07,
-        "gap_pct": -3.16,
+        "gap_pct": -3.31,
+        "source": "watchlist_snapshot"
+      },
+      {
+        "symbol": "LUNR",
+        "price": 8.88,
+        "prev_close": 9.18,
+        "gap_pct": -3.22,
         "source": "watchlist_snapshot"
       },
       {
         "symbol": "WNW",
-        "price": 2.41,
+        "price": 2.9,
         "prev_close": 0.61,
-        "gap_pct": 296.32,
+        "gap_pct": 376.9,
         "source": "alpaca_movers"
       },
       {
         "symbol": "APVO",
-        "price": 3.26,
+        "price": 3.32,
         "prev_close": 1.4,
-        "gap_pct": 133.67,
+        "gap_pct": 137.99,
         "source": "alpaca_movers"
       },
       {
-        "symbol": "WTF",
-        "price": 2.96,
-        "prev_close": 2.21,
-        "gap_pct": 34.1,
+        "symbol": "JEM",
+        "price": 4.68,
+        "prev_close": 3.36,
+        "gap_pct": 39.29,
         "source": "alpaca_movers"
       },
       {
@@ -132,35 +146,21 @@
         "source": "alpaca_movers"
       },
       {
-        "symbol": "JEM",
-        "price": 4.35,
-        "prev_close": 3.36,
-        "gap_pct": 29.46,
+        "symbol": "WTF",
+        "price": 2.94,
+        "prev_close": 2.21,
+        "gap_pct": 33.03,
         "source": "alpaca_movers"
       },
       {
         "symbol": "JLHL",
-        "price": 24.52,
+        "price": 25.16,
         "prev_close": 19.12,
-        "gap_pct": 28.23,
+        "gap_pct": 31.59,
         "source": "alpaca_movers"
-      },
-      {
-        "symbol": "GUNN",
-        "price": 7.39,
-        "prev_close": 5.84,
-        "gap_pct": 26.54,
-        "source": "alpaca_movers"
-      },
-      {
-        "symbol": "IONQ",
-        "price": 32.96,
-        "prev_close": 33.93,
-        "gap_pct": -2.86,
-        "source": "watchlist_snapshot"
       }
     ],
-    "last_scan_at": "2026-12-31T15:22:51.121450+00:00",
+    "last_scan_at": "2026-12-31T15:33:49.216385+00:00",
     "telegram_sent_date": "2026-12-31"
   },
   "spy_start_price": 767.64,
